@@ -43,5 +43,27 @@
    "ZIP"
   ],
   "loosened": false
+ },
+ {
+  "date": "2026-12-01",
+  "matches": [
+   "360",
+   "APE",
+   "CIA",
+   "CYL",
+   "DRO",
+   "DVP",
+   "GDG",
+   "GQG",
+   "MAF",
+   "OCL",
+   "PXA",
+   "SKS",
+   "SNZ",
+   "TPW",
+   "TUA",
+   "ZIP"
+  ],
+  "loosened": false
  }
 ]
