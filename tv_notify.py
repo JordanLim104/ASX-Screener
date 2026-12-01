@@ -115,29 +115,44 @@ def send(sub: dict, message: dict, private_key: str) -> int:
     return requests.post(sub["endpoint"], data=body, headers=headers, timeout=20).status_code
 
 
-def main(data_dir="docs/data"):
+def main(data_dir="docs/data", test=False):
     doc = json.load(open(Path(data_dir) / "latest.json"))
     message = build_message(doc)
+    if test:
+        # Fixed message to check the secrets and the device; run_at is unique so it is never de-duplicated.
+        message = {"title": "Test alert from Wounded Mid-Caps",
+                   "body": "Alerts are set up. You'll get one like this when a refresh adds a stock.",
+                   "tickers": [], "run_at": f"test-{int(time.time())}", "url": "./"}
     if not message:
         print("No stocks added this refresh; no notification.")
         return
     print(f"Notification: {message['title']} | {message['body']}")
-    key, subs_raw = os.environ.get("VAPID_PRIVATE_KEY"), os.environ.get("PUSH_SUBSCRIPTIONS")
+    key, subs_raw = os.environ.get("VAPID_PRIVATE_KEY", "").strip(), os.environ.get("PUSH_SUBSCRIPTIONS", "").strip()
     if not key or not subs_raw:
+        if test:
+            sys.exit("Test failed: add both secrets, VAPID_PRIVATE_KEY and PUSH_SUBSCRIPTIONS, then run it again.")
         print("VAPID_PRIVATE_KEY or PUSH_SUBSCRIPTIONS not set; skipping push "
               "(the installed app's background check can still notify).")
         return
-    subs = json.loads(subs_raw)
+    try:
+        subs = json.loads(subs_raw)
+    except ValueError:
+        sys.exit("PUSH_SUBSCRIPTIONS isn't valid JSON. Copy the device code again with the app's Copy code button.")
     subs = subs if isinstance(subs, list) else [subs]
+    ok = 0
     for i, sub in enumerate(subs, 1):
         try:
             status = send(sub, message, key)
+            ok += status in (200, 201)
             note = {201: "sent", 410: "subscription expired; re-copy it from the app",
                     404: "subscription not found; re-copy it from the app"}.get(status, "")
             print(f"  subscription {i}: HTTP {status} {note}")
         except Exception as e:
             print(f"  subscription {i}: failed ({e})", file=sys.stderr)
+    if test and not ok:
+        sys.exit("Test failed: no device accepted the alert (see the lines above).")
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:])
+    args = [a for a in sys.argv[1:] if a != "--test"]
+    main(*args, test="--test" in sys.argv)
