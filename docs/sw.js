@@ -2,10 +2,9 @@
    "new stock added" notifications.
    App files: cache first, refreshed in the background.
    Screen data and price history: network first, cached copy when offline.
-   Notifications arrive two ways, de-duplicated by the refresh's run time:
-     - push: sent by the daily workflow right after a refresh (tv_notify.py)
-     - periodicsync: Chrome wakes the installed app now and then to check. */
-const VERSION = "v4";
+   Notifications come from a periodic background check: Chrome wakes the
+   installed app now and then, and it notifies once per refresh that added stocks. */
+const VERSION = "v5";
 const SHELL = ["./", "index.html", "logos.js", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png"];
 const STATE = "state-store";          // not versioned: survives app updates
 const STATE_KEY = "./__notify-state";
@@ -52,7 +51,7 @@ async function setState(s) {
   await (await caches.open(STATE)).put(STATE_KEY, new Response(JSON.stringify(s), { headers: { "Content-Type": "application/json" } }));
 }
 
-/* Same headline rules as tv_notify.py: name one or two tickers, otherwise give the count. */
+/* Headline: name one or two tickers, otherwise give the count. */
 function messageFor(doc) {
   const added = (doc.changes && doc.changes.added) || [];
   if (!added.length) return null;
@@ -68,7 +67,7 @@ function messageFor(doc) {
 async function notifyOnce(msg) {
   if (!msg) return;
   const st = await getState();
-  if (msg.run_at && st.lastNotifiedRun === msg.run_at) return;   // already shown for this refresh
+  if (msg.run_at && st.lastNotifiedRun === msg.run_at) return;   // never announce the same refresh twice
   st.lastNotifiedRun = msg.run_at; st.lastSeenRun = msg.run_at;
   await setState(st);
   await self.registration.showNotification(msg.title, {
@@ -76,12 +75,6 @@ async function notifyOnce(msg) {
     tag: "screen-added", renotify: true, data: { url: msg.url || "./" },
   });
 }
-
-self.addEventListener("push", e => {
-  let msg = null;
-  try { msg = e.data ? e.data.json() : null; } catch (err) {}
-  e.waitUntil(notifyOnce(msg));
-});
 
 /* Background check: only notify for a refresh this device hasn't seen yet. */
 async function checkForNewRun() {

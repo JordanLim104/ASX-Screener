@@ -30,6 +30,12 @@ for a detail sheet with what the company does, a price chart (1D, 1W, 1M, 3M,
 6M, 1Y, 5Y; drag across the chart to read prices), fundamentals, flags and
 recent headlines.
 
+**Alerts:** in the installed app, tap *Get alerts for new stocks* at the bottom of
+the page. Android then wakes the app now and then (periodic background sync) and
+it notifies you once per refresh that adds stocks, naming one or two tickers or
+giving the count. There is no server push, so nothing to configure, but Android
+picks the timing and an alert can come some hours after the refresh.
+
 Local preview:
 ```bash
 python tv_screen.py && python tv_bars.py && python tv_details.py && python -m http.server -d docs 8000
