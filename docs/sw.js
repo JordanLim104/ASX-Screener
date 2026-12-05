@@ -4,7 +4,7 @@
    Screen data and price history: network first, cached copy when offline.
    Notifications come from a periodic background check: Chrome wakes the
    installed app now and then, and it notifies once per refresh that added stocks. */
-const VERSION = "v5";
+const VERSION = "v6";
 const SHELL = ["./", "index.html", "logos.js", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png"];
 const STATE = "state-store";          // not versioned: survives app updates
 const STATE_KEY = "./__notify-state";

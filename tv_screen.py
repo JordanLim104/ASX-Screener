@@ -47,7 +47,7 @@ COLUMNS = [
     "price_52_week_high", "price_52_week_high_date", "price_52_week_low",
     "High.6M", "High.3M",
     "market_cap_basic",
-    "total_revenue_fy_h", "ebitda_fy_h", "fiscal_period_end_fy",
+    "total_revenue_fy_h", "ebitda_fy_h", "earnings_per_share_basic_fy_h", "fiscal_period_end_fy",
     "sector", "industry", "earnings_release_next_date",
     "Perf.W", "Perf.1M", "Perf.3M", "Perf.6M", "Perf.Y",
     "type", "subtype", "is_primary", "exchange",
@@ -206,6 +206,8 @@ def evaluate(row: dict, cfg: dict, today: datetime) -> dict:
         "revenue_yoy_pct": [round(g, 2) if g is not None else None for g in yoy] if yoy else None,
         "ebitda_fy": ebitda,
         "ebitda_fy_hist": list(reversed(ebh[:4])) if ebh else None,
+        # Basic EPS (A$ per share), oldest -> newest, aligned with revenue_fy.
+        "eps_fy_hist": list(reversed((row.get("earnings_per_share_basic_fy_h") or [])[:4])) or None,
         "fy_end": datetime.fromtimestamp(fy_end, tz=timezone.utc).date().isoformat() if fy_end else None,
         "next_earnings": datetime.fromtimestamp(nxt, tz=timezone.utc).date().isoformat() if nxt else None,
         "perf": {k: row.get(f"Perf.{k}") for k in ("W", "1M", "3M", "6M", "Y")},

@@ -307,12 +307,20 @@ function newsBlock(m) {
     : `<p>No recent headlines on TradingView.</p>`}</section>`;
 }
 
+/* EPS in cents per share, the way ASX results report it. */
+const cents = v => { if (v == null) return "–"; const c = v * 100, a = Math.abs(c); return `${c < 0 ? "−" : ""}${a < 10 ? a.toFixed(1) : a.toFixed(0)}c`; };
+function epsCell(m, i, n) {
+  const h = m.eps_fy_hist || [];
+  const v = h.length >= n ? h[h.length - n + i] : null;   // align to the same fiscal years as revenue
+  return `<td class="${v != null && v < 0 ? "neg" : ""}">${cents(v)}</td>`;
+}
+
 /* ---------------- detail sheet ---------------- */
 let currentRange = "1Y", openTicker = null;
 async function openSheet(m) {
   openTicker = m.ticker;
   const yoy = m.revenue_yoy_pct || [];
-  const rows = (m.revenue_fy||[]).map((v,i,a)=>`<tr><td>${fyLabel(m,i,a.length)}</td><td>${money(v)}</td><td class="${i&&yoy[i-1]<=0?"neg":""}">${i?spct(yoy[i-1]):"–"}</td><td>${m.ebitda_fy_hist&&m.ebitda_fy_hist[i]!=null?money(m.ebitda_fy_hist[i]):"–"}</td></tr>`).join("");
+  const rows = (m.revenue_fy||[]).map((v,i,a)=>`<tr><td>${fyLabel(m,i,a.length)}</td><td>${money(v)}</td><td class="${i&&yoy[i-1]<=0?"neg":""}">${i?spct(yoy[i-1]):"–"}</td>${epsCell(m,i,a.length)}<td>${m.ebitda_fy_hist&&m.ebitda_fy_hist[i]!=null?money(m.ebitda_fy_hist[i]):"–"}</td></tr>`).join("");
   const notes = [];
   if (m.fragile) notes.push(`<div class="note"><b>Fragile pass.</b> The 52-week high (${dShort(m.high_52w_date)}) was set at the start of the window and rolls off within days. Against the 6-month high the drawdown is ${pct(m.drawdown_vs_6m_high_pct)}${m.drawdown_vs_6m_high_pct!=null&&m.drawdown_vs_6m_high_pct<D.criteria.drawdown_min_pct?", which would fail the drawdown rule.":", which would still pass."}</div>`);
   if (m.fails && m.fails.length) notes.push(`<div class="note"><b>Misses:</b> ${m.fails.map(f=>`${RULE[f.rule]}, ${esc(f.detail)}`).join("; ")}.</div>`);
@@ -332,7 +340,7 @@ async function openSheet(m) {
       <div><span>Status</span><b>${esc(m.status)}</b></div>
       <div><span>Next results</span><b>${dShort(m.next_earnings)}</b></div>
     </div>
-    <table><thead><tr><th>Fiscal year</th><th>Revenue</th><th>YoY</th><th>EBITDA</th></tr></thead><tbody>${rows}</tbody></table>
+    <table><thead><tr><th>Fiscal year</th><th>Revenue</th><th>YoY</th><th title="Basic earnings per share, cents">EPS</th><th>EBITDA</th></tr></thead><tbody>${rows}</tbody></table>
     ${notes.join("")}
     <a class="tv" href="${m.tv_url}" target="_blank" rel="noopener">Open ${esc(m.ticker)} in TradingView ↗</a>
     ${newsBlock(m)}`;
