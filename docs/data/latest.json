@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-04T16:19:40+00:00",
+ "run_at": "2026-12-05T13:26:13+00:00",
  "source": "TradingView screener (scanner.tradingview.com), delayed/end-of-day",
  "criteria": {
   "market_cap_min": 500000000,
@@ -10,7 +10,7 @@
   "ebitda_threshold": 0
  },
  "loosened": false,
- "universe_count": 347,
+ "universe_count": 341,
  "matches": [
   {
    "ticker": "TUA",
@@ -25,7 +25,7 @@
    "low_52w": 1.092,
    "drawdown_pct": 80.91,
    "drawdown_vs_6m_high_pct": 46.21,
-   "market_cap": 866465921,
+   "market_cap": 817110312,
    "revenue_fy": [
     94265468.1001959,
     132461195.93674502,
@@ -43,6 +43,12 @@
     56281730,
     80235400,
     95695710
+   ],
+   "eps_fy_hist": [
+    -0.0361,
+    -0.0106,
+    0.0172,
+    0.0546
    ],
    "fy_end": "2026-07-31",
    "next_earnings": "2027-03-25",
@@ -193,7 +199,7 @@
    "low_52w": 1.612,
    "drawdown_pct": 72.63,
    "drawdown_vs_6m_high_pct": 57.04,
-   "market_cap": 1030486314,
+   "market_cap": 1024885849.9999999,
    "revenue_fy": [
     1542380216.86662,
     1718336407.12478,
@@ -211,6 +217,12 @@
     623161220,
     517219889.99999994,
     485907280
+   ],
+   "eps_fy_hist": [
+    0.4292,
+    0.5101,
+    0.3022,
+    0.3482
    ],
    "fy_end": "2026-03-31",
    "next_earnings": "2027-01-28",
@@ -361,7 +373,7 @@
    "low_52w": 0.51,
    "drawdown_pct": 72.01,
    "drawdown_vs_6m_high_pct": 64.05,
-   "market_cap": 1641690625,
+   "market_cap": 1626900634,
    "revenue_fy": [
     630133358.649439,
     779770432.4563301,
@@ -379,6 +391,12 @@
     582703960,
     884439130,
     967809960
+   ],
+   "eps_fy_hist": [
+    0.1162,
+    0.146,
+    0.2242,
+    0.2422
    ],
    "fy_end": "2025-12-31",
    "next_earnings": "2027-02-18",
@@ -529,7 +547,7 @@
    "low_52w": 1.01,
    "drawdown_pct": 69.75,
    "drawdown_vs_6m_high_pct": 51.58,
-   "market_cap": 1342540211,
+   "market_cap": 1347606138,
    "revenue_fy": [
     16806723.000158597,
     54088928.0000321,
@@ -547,6 +565,12 @@
     4113909.9999999995,
     -9885000,
     6536000
+   ],
+   "eps_fy_hist": [
+    -0.0022,
+    0.0201,
+    -0.0021,
+    0.0038
    ],
    "fy_end": "2025-12-31",
    "next_earnings": "2027-02-23",
@@ -697,7 +721,7 @@
    "low_52w": 2.325,
    "drawdown_pct": 68.88,
    "drawdown_vs_6m_high_pct": 68.88,
-   "market_cap": 833562794,
+   "market_cap": 778208989,
    "revenue_fy": [
     67755184,
     147229949,
@@ -715,6 +739,12 @@
     12899580,
     26064000,
     39017000
+   ],
+   "eps_fy_hist": [
+    -0.1069,
+    -0.0536,
+    0.2685,
+    0.0248
    ],
    "fy_end": "2026-06-30",
    "next_earnings": "2027-03-15",
@@ -865,7 +895,7 @@
    "low_52w": 4.75,
    "drawdown_pct": 68.23,
    "drawdown_vs_6m_high_pct": 47.41,
-   "market_cap": 567803741,
+   "market_cap": 577267128,
    "revenue_fy": [
     108919000,
     114804000,
@@ -883,6 +913,12 @@
     42321000,
     44146000,
     50633000
+   ],
+   "eps_fy_hist": [
+    0.222,
+    0.3292,
+    0.3717,
+    0.3889
    ],
    "fy_end": "2026-06-30",
    "next_earnings": "2027-02-24",
@@ -1033,7 +1069,7 @@
    "low_52w": 4.51,
    "drawdown_pct": 61.7,
    "drawdown_vs_6m_high_pct": 37.09,
-   "market_cap": 1122374597.2232254,
+   "market_cap": 1098451893.8329732,
    "revenue_fy": [
     220778057.42673066,
     250952808.7781662,
@@ -1051,6 +1087,12 @@
     20891550.897499926,
     31157676.467260413,
     27798810.595728736
+   ],
+   "eps_fy_hist": [
+    1.086919400049898,
+    1.6950554040953023,
+    1.2775171739376403,
+    0.9325785477707006
    ],
    "fy_end": "2025-12-31",
    "next_earnings": "2027-02-24",
@@ -1201,7 +1243,7 @@
    "low_52w": 3.97,
    "drawdown_pct": 61.43,
    "drawdown_vs_6m_high_pct": 40.57,
-   "market_cap": 847035157,
+   "market_cap": 856573787,
    "revenue_fy": [
     778148000,
     916890000,
@@ -1219,6 +1261,12 @@
     177555000,
     318057000,
     533640000
+   ],
+   "eps_fy_hist": [
+    0.2796,
+    0.178,
+    0.2595,
+    0.0624
    ],
    "fy_end": "2025-12-31",
    "next_earnings": "2027-02-25",
@@ -1388,6 +1436,12 @@
     380225000,
     403760000
    ],
+   "eps_fy_hist": [
+    0.0229,
+    0.0297,
+    0.1079,
+    0.0801
+   ],
    "fy_end": "2026-06-30",
    "next_earnings": "2027-02-24",
    "perf": {
@@ -1537,7 +1591,7 @@
    "low_52w": 1.485,
    "drawdown_pct": 59.89,
    "drawdown_vs_6m_high_pct": 25.0,
-   "market_cap": 508641605,
+   "market_cap": 511507223,
    "revenue_fy": [
     16545000.000000002,
     33080000,
@@ -1555,6 +1609,12 @@
     4375000,
     38820000,
     146243000
+   ],
+   "eps_fy_hist": [
+    -0.0144,
+    -0.0098,
+    0.0105,
+    0.2406
    ],
    "fy_end": "2025-12-31",
    "next_earnings": null,
@@ -1595,7 +1655,7 @@
    "status": "Pass",
    "fails": [],
    "tv_url": "https://www.tradingview.com/symbols/ASX-FML/",
-   "is_new": true,
+   "is_new": false,
    "spark": [
     2.9,
     3.45,
@@ -1705,7 +1765,7 @@
    "low_52w": 6.15,
    "drawdown_pct": 59.44,
    "drawdown_vs_6m_high_pct": 43.49,
-   "market_cap": 1143585320,
+   "market_cap": 1145344722,
    "revenue_fy": [
     281688000,
     340057000,
@@ -1723,6 +1783,12 @@
     105540000,
     132827000,
     151891000
+   ],
+   "eps_fy_hist": [
+    -0.1232,
+    -0.1016,
+    -0.4296,
+    -0.0903
    ],
    "fy_end": "2026-06-30",
    "next_earnings": "2027-02-25",
@@ -1873,7 +1939,7 @@
    "low_52w": 3.4,
    "drawdown_pct": 53.37,
    "drawdown_vs_6m_high_pct": 35.63,
-   "market_cap": 1185281288,
+   "market_cap": 1206399992,
    "revenue_fy": [
     63944000,
     241951000,
@@ -1891,6 +1957,12 @@
     53959000,
     157302000,
     345386000
+   ],
+   "eps_fy_hist": [
+    -0.1266,
+    0.1069,
+    0.461,
+    0.6625
    ],
    "fy_end": "2026-06-30",
    "next_earnings": "2027-03-16",
@@ -2041,7 +2113,7 @@
    "low_52w": 13.45,
    "drawdown_pct": 51.44,
    "drawdown_vs_6m_high_pct": 44.01,
-   "market_cap": 3858992033,
+   "market_cap": 4020254806,
    "revenue_fy": [
     8541502000,
     9851681000,
@@ -2059,6 +2131,12 @@
     681850000,
     688098000,
     767019000
+   ],
+   "eps_fy_hist": [
+    1.1867,
+    1.0832,
+    0.7848,
+    0.8712
    ],
    "fy_end": "2025-12-31",
    "next_earnings": "2027-02-24",
@@ -2209,7 +2287,7 @@
    "low_52w": 4.03,
    "drawdown_pct": 51.19,
    "drawdown_vs_6m_high_pct": 4.44,
-   "market_cap": 813496231,
+   "market_cap": 803007007,
    "revenue_fy": [
     395513000,
     497841000,
@@ -2227,6 +2305,12 @@
     10856000,
     18791000,
     21905000
+   ],
+   "eps_fy_hist": [
+    0.0682,
+    0.015,
+    0.0952,
+    0.0362
    ],
    "fy_end": "2026-06-30",
    "next_earnings": "2027-02-15",
@@ -2377,7 +2461,7 @@
    "low_52w": 1.29,
    "drawdown_pct": 51.14,
    "drawdown_vs_6m_high_pct": 34.85,
-   "market_cap": 1321576348.750668,
+   "market_cap": 1296796717.8139334,
    "revenue_fy": [
     524249554.22587883,
     596264640.0858763,
@@ -2395,6 +2479,12 @@
     -56260425.85493023,
     -33919031.2815338,
     20641018.583750095
+   ],
+   "eps_fy_hist": [
+    0.43363771129394163,
+    -0.20980452384603587,
+    -0.6578997004789133,
+    -0.14045983764586506
    ],
    "fy_end": "2026-03-31",
    "next_earnings": "2027-05-14",
@@ -2435,7 +2525,7 @@
    "status": "Pass",
    "fails": [],
    "tv_url": "https://www.tradingview.com/symbols/ASX-RYM/",
-   "is_new": true,
+   "is_new": false,
    "spark": [
     2.53,
     2.56,
@@ -2545,7 +2635,7 @@
    "low_52w": 2.47,
    "drawdown_pct": 50.85,
    "drawdown_vs_6m_high_pct": 27.83,
-   "market_cap": 921901690,
+   "market_cap": 899347542,
    "revenue_fy": [
     151384000,
     190673000,
@@ -2563,6 +2653,12 @@
     316000,
     15441000,
     27517000
+   ],
+   "eps_fy_hist": [
+    -0.189,
+    -0.095,
+    -0.0912,
+    -0.0418
    ],
    "fy_end": "2026-06-30",
    "next_earnings": "2027-03-03",
@@ -2603,7 +2699,7 @@
    "status": "Pass (fragile)",
    "fails": [],
    "tv_url": "https://www.tradingview.com/symbols/ASX-SDR/",
-   "is_new": true,
+   "is_new": false,
    "spark": [
     6.39,
     6.12,
@@ -2715,7 +2811,7 @@
    "low_52w": 2.375,
    "drawdown_pct": 70.76,
    "drawdown_vs_6m_high_pct": 52.57,
-   "market_cap": 861455445,
+   "market_cap": 822425137,
    "revenue_fy": [
     6838804,
     6868445,
@@ -2733,6 +2829,12 @@
     -8919500,
     -11870880,
     -3985500
+   ],
+   "eps_fy_hist": [
+    -0.0809,
+    -0.0963,
+    -0.1792,
+    -0.1417
    ],
    "fy_end": "2026-06-30",
    "next_earnings": "2027-02-24",
@@ -2887,7 +2989,7 @@
    "low_52w": 1.825,
    "drawdown_pct": 69.14,
    "drawdown_vs_6m_high_pct": 54.13,
-   "market_cap": 1490506019,
+   "market_cap": 1406023835,
    "revenue_fy": [
     718581,
     3754256,
@@ -2905,6 +3007,12 @@
     -44158450,
     -42173560,
     -52001350
+   ],
+   "eps_fy_hist": [
+    -0.1049,
+    -0.0971,
+    -0.0709,
+    -0.381
    ],
    "fy_end": "2026-06-30",
    "next_earnings": "2027-02-26",
@@ -3059,7 +3167,7 @@
    "low_52w": 0.31,
    "drawdown_pct": 62.57,
    "drawdown_vs_6m_high_pct": 60.67,
-   "market_cap": 516269611.00000006,
+   "market_cap": 508998215,
    "revenue_fy": [
     16148,
     44055,
@@ -3077,6 +3185,12 @@
     -27834050,
     -39542620,
     -41773030
+   ],
+   "eps_fy_hist": [
+    -0.0187,
+    -0.0271,
+    -0.0287,
+    -0.0342
    ],
    "fy_end": "2026-06-30",
    "next_earnings": "2027-03-03",
@@ -3231,7 +3345,7 @@
    "low_52w": 5.125,
    "drawdown_pct": 49.82,
    "drawdown_vs_6m_high_pct": 41.8,
-   "market_cap": 2205348632,
+   "market_cap": 2382274908,
    "revenue_fy": [
     671582000,
     874022000,
@@ -3249,6 +3363,12 @@
     -8992000,
     91613000,
     194803000
+   ],
+   "eps_fy_hist": [
+    -2.6634,
+    0.0577,
+    0.3098,
+    0.4578
    ],
    "fy_end": "2026-06-30",
    "next_earnings": "2027-02-19",
@@ -3403,7 +3523,7 @@
    "low_52w": 1.24,
    "drawdown_pct": 48.03,
    "drawdown_vs_6m_high_pct": 12.72,
-   "market_cap": 515795034,
+   "market_cap": 514295596.00000006,
    "revenue_fy": [
     196945000,
     219047000,
@@ -3421,6 +3541,12 @@
     97111000,
     173545000,
     93259000
+   ],
+   "eps_fy_hist": [
+    -0.25,
+    -0.469,
+    -0.1692,
+    -0.0958
    ],
    "fy_end": "2026-06-30",
    "next_earnings": "2027-03-01",
@@ -3575,7 +3701,7 @@
    "low_52w": 3.31,
    "drawdown_pct": 47.79,
    "drawdown_vs_6m_high_pct": 47.79,
-   "market_cap": 716915158,
+   "market_cap": 696135029,
    "revenue_fy": [
     83268128,
     136309155,
@@ -3593,6 +3719,12 @@
     8804440,
     22697640,
     41656160
+   ],
+   "eps_fy_hist": [
+    0.0058,
+    0.0604,
+    0.1249,
+    0.2364
    ],
    "fy_end": "2026-06-30",
    "next_earnings": "2027-02-23",
@@ -3747,7 +3879,7 @@
    "low_52w": 2.5,
    "drawdown_pct": 47.37,
    "drawdown_vs_6m_high_pct": 35.9,
-   "market_cap": 803938410,
+   "market_cap": 773017731,
    "revenue_fy": [
     123380949.169184,
     152059668.658023,
@@ -3765,6 +3897,12 @@
     13698500,
     28717640,
     23525400
+   ],
+   "eps_fy_hist": [
+    -0.1964,
+    -0.1059,
+    -0.0524,
+    -0.1346
    ],
    "fy_end": "2026-03-31",
    "next_earnings": "2027-05-26",
@@ -3919,7 +4057,7 @@
    "low_52w": 0.06,
    "drawdown_pct": 46.79,
    "drawdown_vs_6m_high_pct": 46.79,
-   "market_cap": 1611885730,
+   "market_cap": 1507893047,
    "revenue_fy": [
     5039906,
     26480740,
@@ -3937,6 +4075,12 @@
     -21682740,
     -14683000,
     36055000
+   ],
+   "eps_fy_hist": [
+    -0.0026,
+    -0.0163,
+    -0.017,
+    0.0018
    ],
    "fy_end": "2026-06-30",
    "next_earnings": "2027-03-12",
@@ -4091,7 +4235,7 @@
    "low_52w": 8.45,
    "drawdown_pct": 46.61,
    "drawdown_vs_6m_high_pct": 43.28,
-   "market_cap": 7488635654.245119,
+   "market_cap": 7213079667.062011,
    "revenue_fy": [
     1869542597.52742,
     2027086313.9482799,
@@ -4109,6 +4253,12 @@
     321881500,
     743993060,
     1517530170
+   ],
+   "eps_fy_hist": [
+    0.2818,
+    -0.2209,
+    0.1674,
+    0.6425
    ],
    "fy_end": "2025-12-31",
    "next_earnings": "2027-02-25",
@@ -4263,7 +4413,7 @@
    "low_52w": 16.9,
    "drawdown_pct": 46.24,
    "drawdown_vs_6m_high_pct": 31.78,
-   "market_cap": 5138948139.032749,
+   "market_cap": 4926625369.551103,
    "revenue_fy": [
     329334649.89987,
     458773211.26140904,
@@ -4281,6 +4431,12 @@
     -24068730,
     3465740,
     52418260
+   ],
+   "eps_fy_hist": [
+    -0.7082,
+    -0.2119,
+    -0.0319,
+    1.0093
    ],
    "fy_end": "2025-12-31",
    "next_earnings": "2027-02-24",
@@ -4385,6 +4541,18 @@
    "about": "Life360, Inc. engages in the development of location sharing mobile applications.",
    "news": [
     {
+     "title": "Life360 - Enters AWS Private Pricing Addendum With Amazon Web Services - SEC Filing",
+     "source": "Reuters",
+     "published": 1796423063,
+     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47F1YK:0-life360-enters-aws-private-pricing-addendum-with-amazon-web-services-sec-filing/"
+    },
+    {
+     "title": "Life360 Commits $260.4 Million to AWS Through 2031 for Discounted Cloud Services",
+     "source": "TradingView",
+     "published": 1796422981,
+     "url": "https://www.tradingview.com/news/tradingview:f1a6232c52df2:0-life360-commits-260-4-million-to-aws-through-2031-for-discounted-cloud-services/"
+    },
+    {
      "title": "LIF: Subscriptions, advertising, and new use cases widen the growth and margin runway",
      "source": "Quartr",
      "published": 1796171469,
@@ -4407,18 +4575,6 @@
      "source": "TradingView",
      "published": 1795443783,
      "url": "https://www.tradingview.com/news/tradingview:9c2098a1091df:0-life360-s-chris-hulls-to-retire-as-executive-chairman-mark-goines-to-chair-board/"
-    },
-    {
-     "title": "Life360: Hulls to Step Dn Beginning Dec 31 >LIF",
-     "source": "Dow Jones Newswires",
-     "published": 1795443420,
-     "url": "https://www.tradingview.com/news/DJN_DN20261123005045_20261123005095:0-life360-hulls-to-step-dn-beginning-dec-31-lif/"
-    },
-    {
-     "title": "Life360: Hulls to Remain on Bd as a Director >LIF",
-     "source": "Dow Jones Newswires",
-     "published": 1795443360,
-     "url": "https://www.tradingview.com/news/DJN_DN20261123005045_20261123005081:0-life360-hulls-to-remain-on-bd-as-a-director-lif/"
     }
    ]
   },
@@ -4453,6 +4609,12 @@
     25640000,
     119833000,
     199014000
+   ],
+   "eps_fy_hist": [
+    0.0747,
+    0.0063,
+    0.2244,
+    0.3713
    ],
    "fy_end": "2025-12-31",
    "next_earnings": "2027-02-25",
@@ -4607,7 +4769,7 @@
    "low_52w": 2.05,
    "drawdown_pct": 45.22,
    "drawdown_vs_6m_high_pct": 44.21,
-   "market_cap": 1091263381,
+   "market_cap": 1096435241,
    "revenue_fy": [
     322174000,
     416625000,
@@ -4625,6 +4787,12 @@
     45723000,
     80041000,
     107008000
+   ],
+   "eps_fy_hist": [
+    -0.0901,
+    -0.0308,
+    0.0024,
+    0.0341
    ],
    "fy_end": "2026-06-30",
    "next_earnings": "2027-02-23",
@@ -4779,7 +4947,7 @@
    "low_52w": 1.715,
    "drawdown_pct": 44.98,
    "drawdown_vs_6m_high_pct": 4.36,
-   "market_cap": 1248041233,
+   "market_cap": 1271224639,
    "revenue_fy": [
     98544119,
     229431930,
@@ -4797,6 +4965,12 @@
     22805520,
     184463800,
     266924800
+   ],
+   "eps_fy_hist": [
+    -0.6234,
+    -0.1593,
+    0.148,
+    0.2876
    ],
    "fy_end": "2026-06-30",
    "next_earnings": "2027-03-15",
@@ -4951,7 +5125,7 @@
    "low_52w": 2.38,
    "drawdown_pct": 43.69,
    "drawdown_vs_6m_high_pct": 43.69,
-   "market_cap": 1225062918,
+   "market_cap": 1201042099,
    "revenue_fy": [
     168954000,
     227777000,
@@ -4969,6 +5143,12 @@
     22585000,
     24274000,
     16329999.999999998
+   ],
+   "eps_fy_hist": [
+    0.0186,
+    0.0445,
+    0.1186,
+    -0.0091
    ],
    "fy_end": "2026-06-30",
    "next_earnings": "2027-02-19",
@@ -5123,7 +5303,7 @@
    "low_52w": 3.41,
    "drawdown_pct": 42.37,
    "drawdown_vs_6m_high_pct": 30.2,
-   "market_cap": 1113589560,
+   "market_cap": 1126910061,
    "revenue_fy": [
     27337000,
     133091000.00000001,
@@ -5141,6 +5321,12 @@
     -15538000,
     95191000,
     284871000
+   ],
+   "eps_fy_hist": [
+    0.0206,
+    0.775,
+    0.1143,
+    1.0623
    ],
    "fy_end": "2026-06-30",
    "next_earnings": "2027-03-18",
@@ -5284,14 +5470,8 @@
   }
  ],
  "changes": {
-  "since": "2026-12-03T09:21:35+00:00",
-  "added": [
-   "FML",
-   "RYM",
-   "SDR"
-  ],
-  "removed": [
-   "ZIP"
-  ]
+  "since": "2026-12-04T16:19:40+00:00",
+  "added": [],
+  "removed": []
  }
 }
