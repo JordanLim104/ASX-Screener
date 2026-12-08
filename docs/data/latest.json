@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-07T20:57:56+00:00",
+ "run_at": "2026-12-08T19:42:05+00:00",
  "source": "TradingView screener (scanner.tradingview.com), delayed/end-of-day",
  "criteria": {
   "market_cap_min": 500000000,
@@ -10,7 +10,7 @@
   "ebitda_threshold": 0
  },
  "loosened": false,
- "universe_count": 341,
+ "universe_count": 343,
  "matches": [
   {
    "ticker": "TUA",
@@ -18,14 +18,14 @@
    "name": "Tuas Ltd.",
    "sector": "Communications",
    "industry": "Wireless Telecommunications",
-   "price": 1.435,
-   "change_pct": -3.691275167785231,
+   "price": 1.46,
+   "change_pct": 1.7421602787456383,
    "high_52w": 7.805,
    "high_52w_date": "2026-01-26",
    "low_52w": 1.092,
-   "drawdown_pct": 81.61,
-   "drawdown_vs_6m_high_pct": 48.19,
-   "market_cap": 817110312,
+   "drawdown_pct": 81.29,
+   "drawdown_vs_6m_high_pct": 47.29,
+   "market_cap": 786948486,
    "revenue_fy": [
     94265468.1001959,
     132461195.93674502,
@@ -53,24 +53,24 @@
    "fy_end": "2026-07-31",
    "next_earnings": "2027-03-25",
    "perf": {
-    "W": -14.583333333333327,
-    "1M": 2.50000000000001,
-    "3M": -31.990521327014214,
-    "6M": -43.725490196078425,
-    "Y": -79.55840455840455
+    "W": -5.501618122977344,
+    "1M": 4.28571428571429,
+    "3M": -28.780487804878046,
+    "6M": -43.84615384615385,
+    "Y": -78.84057971014492
    },
    "ladder": [
     {
      "t": "1Y",
-     "p": 7.02
+     "p": 6.9
     },
     {
      "t": "6M",
-     "p": 2.55
+     "p": 2.6
     },
     {
      "t": "3M",
-     "p": 2.11
+     "p": 2.05
     },
     {
      "t": "1M",
@@ -78,11 +78,11 @@
     },
     {
      "t": "1W",
-     "p": 1.68
+     "p": 1.545
     },
     {
      "t": "Now",
-     "p": 1.435
+     "p": 1.46
     }
    ],
    "fragile": false,
@@ -143,7 +143,8 @@
     1.51,
     1.36,
     1.55,
-    1.435
+    1.435,
+    1.46
    ],
    "has_bars": true,
    "about": "Tuas Ltd. engages in the operation of a mobile network and the provision of mobile telecommunications services.",
@@ -192,14 +193,14 @@
    "name": "GQG Partners, Inc. Shs Chess Depository Interests Repr 1 Sh",
    "sector": "Finance",
    "industry": "Investment Managers",
-   "price": 0.51,
-   "change_pct": -7.272727272727278,
+   "price": 0.49,
+   "change_pct": -3.921568627450984,
    "high_52w": 1.965,
    "high_52w_date": "2026-03-05",
-   "low_52w": 0.505,
-   "drawdown_pct": 74.05,
-   "drawdown_vs_6m_high_pct": 66.67,
-   "market_cap": 1626900634,
+   "low_52w": 0.485,
+   "drawdown_pct": 75.06,
+   "drawdown_vs_6m_high_pct": 67.97,
+   "market_cap": 1508580527,
    "revenue_fy": [
     630133358.649439,
     779770432.4563301,
@@ -227,24 +228,24 @@
    "fy_end": "2025-12-31",
    "next_earnings": "2027-02-18",
    "perf": {
-    "W": -13.5593220338983,
-    "1M": -47.422680412371136,
-    "3M": -58.196721311475414,
-    "6M": -64.58333333333334,
-    "Y": -71.58774373259054
+    "W": -13.274336283185834,
+    "1M": -49.48453608247423,
+    "3M": -59.16666666666667,
+    "6M": -66.20689655172414,
+    "Y": -72.77777777777777
    },
    "ladder": [
     {
      "t": "1Y",
-     "p": 1.795
+     "p": 1.8
     },
     {
      "t": "6M",
-     "p": 1.44
+     "p": 1.45
     },
     {
      "t": "3M",
-     "p": 1.22
+     "p": 1.2
     },
     {
      "t": "1M",
@@ -252,11 +253,11 @@
     },
     {
      "t": "1W",
-     "p": 0.59
+     "p": 0.565
     },
     {
      "t": "Now",
-     "p": 0.51
+     "p": 0.49
     }
    ],
    "fragile": false,
@@ -317,46 +318,47 @@
     0.66,
     0.515,
     0.56,
-    0.51
+    0.51,
+    0.49
    ],
    "has_bars": true,
    "about": "GQG Partners, Inc. is a holding company, which engages in the provision of investment services through its subsidiary.",
    "news": [
     {
-     "title": "GQG Partners ASX-listed shares recover some lost ground on Nvidia-linked developments",
+     "title": "GQG is said to sell Adani Power shares worth $1.35 billion",
+     "source": "Business Line",
+     "published": 1796745718,
+     "url": "https://www.tradingview.com/news/moodys:f12ad2a75feba:0-gqg-is-said-to-sell-adani-power-shares-worth-1-35-billion/"
+    },
+    {
+     "title": "GQG exiting. India takes over Adani.",
+     "source": "Businessworld",
+     "published": 1796731291,
+     "url": "https://www.tradingview.com/news/moodys:12c6342cb96ee:0-gqg-exiting-india-takes-over-adani/"
+    },
+    {
+     "title": "GQG Is Said To Sell Adani Power Shares Worth $1.35 Billion - Bloomberg News",
      "source": "Reuters",
-     "published": 1795493146,
-     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N475062:0-gqg-partners-asx-listed-shares-recover-some-lost-ground-on-nvidia-linked-developments/"
+     "published": 1796723499,
+     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47J018:0-gqg-is-said-to-sell-adani-power-shares-worth-1-35-billion-bloomberg-news/"
     },
     {
-     "title": "GQG Loses Bull as Outflows Raise Longer-Term Risks \u2014 Market Talk",
-     "source": "Dow Jones Newswires",
-     "published": 1795480500,
-     "url": "https://www.tradingview.com/news/DJN_DN20261123010097:0-gqg-loses-bull-as-outflows-raise-longer-term-risks-market-talk/"
+     "title": "GQG Partners sells 3% stake in Adani Power for \u20b910,153 crore: Exclusive",
+     "source": "CNBC TV18",
+     "published": 1796702592,
+     "url": "https://www.tradingview.com/news/cnbctv:91aa7020e094b:0/"
     },
     {
-     "title": "GQG Partners Cut to Neutral From Buy by UBS >GQG.AU",
+     "title": "GQG's New Bear Warns Outflows Could Accelerate \u2014 Market Talk",
      "source": "Dow Jones Newswires",
-     "published": 1795470420,
-     "url": "https://www.tradingview.com/news/DJN_DN20261123009200_20261123009200:0-gqg-partners-cut-to-neutral-from-buy-by-ubs-gqg-au/"
+     "published": 1796690100,
+     "url": "https://www.tradingview.com/news/DJN_DN20261207008356:0-gqg-s-new-bear-warns-outflows-could-accelerate-market-talk/"
     },
     {
-     "title": "GQG Partners Target Price Cut 73% to A$0.49/Share by UBS>GQG.AU",
+     "title": "GQG Partners Cut to Underperform From Neutral by Macquarie >GQG.AU",
      "source": "Dow Jones Newswires",
-     "published": 1795470420,
-     "url": "https://www.tradingview.com/news/DJN_DN20261123009200_20261123009201:0-gqg-partners-target-price-cut-73-to-a-0-49-share-by-ubs-gqg-au/"
-    },
-    {
-     "title": "GQG Partners Target Price Cut 36% to A$0.70/Share by Macquarie>GQG.AU",
-     "source": "Dow Jones Newswires",
-     "published": 1794781320,
-     "url": "https://www.tradingview.com/news/DJN_DN20261115000921_20261115000921:0-gqg-partners-target-price-cut-36-to-a-0-70-share-by-macquarie-gqg-au/"
-    },
-    {
-     "title": "GQG Partners Price Target Cut 17% to A$1.25/Share by Jarden",
-     "source": "Dow Jones Newswires",
-     "published": 1794443820,
-     "url": "https://www.tradingview.com/news/DJN_DN20261111009411_20261111009411:0-gqg-partners-price-target-cut-17-to-a-1-25-share-by-jarden/"
+     "published": 1796682840,
+     "url": "https://www.tradingview.com/news/DJN_DN20261207007851_20261207007851:0-gqg-partners-cut-to-underperform-from-neutral-by-macquarie-gqg-au/"
     }
    ]
   },
@@ -366,14 +368,14 @@
    "name": "DroneShield Limited",
    "sector": "Electronic Technology",
    "industry": "Aerospace & Defense",
-   "price": 1.29,
-   "change_pct": -11.34020618556701,
+   "price": 1.25,
+   "change_pct": -3.1007751937984525,
    "high_52w": 4.81,
    "high_52w_date": "2026-01-19",
    "low_52w": 1.01,
-   "drawdown_pct": 73.18,
-   "drawdown_vs_6m_high_pct": 57.07,
-   "market_cap": 1347606138,
+   "drawdown_pct": 74.01,
+   "drawdown_vs_6m_high_pct": 58.4,
+   "market_cap": 1194784753,
    "revenue_fy": [
     16806723.000158597,
     54088928.0000321,
@@ -401,24 +403,24 @@
    "fy_end": "2025-12-31",
    "next_earnings": "2027-02-23",
    "perf": {
-    "W": 12.663755458515285,
-    "1M": 2.788844621513956,
-    "3M": -27.11864406779661,
-    "6M": -53.59712230215827,
-    "Y": -34.51776649746193
+    "W": 2.4590163934426252,
+    "1M": -0.3984063745019836,
+    "3M": -28.571428571428573,
+    "6M": -54.21245421245421,
+    "Y": -34.210526315789465
    },
    "ladder": [
     {
      "t": "1Y",
-     "p": 1.97
+     "p": 1.9
     },
     {
      "t": "6M",
-     "p": 2.78
+     "p": 2.73
     },
     {
      "t": "3M",
-     "p": 1.77
+     "p": 1.75
     },
     {
      "t": "1M",
@@ -426,11 +428,11 @@
     },
     {
      "t": "1W",
-     "p": 1.145
+     "p": 1.22
     },
     {
      "t": "Now",
-     "p": 1.29
+     "p": 1.25
     }
    ],
    "fragile": false,
@@ -491,7 +493,8 @@
     1.12,
     1.07,
     1.205,
-    1.29
+    1.29,
+    1.25
    ],
    "has_bars": true,
    "about": "DroneShield Ltd. engages in the development and commercialisation of hardware and software technology for drone detection and security.",
@@ -540,14 +543,14 @@
    "name": "Champion Iron Ltd.",
    "sector": "Non-Energy Minerals",
    "industry": "Steel",
-   "price": 1.89,
-   "change_pct": 3.2786885245901543,
+   "price": 1.97,
+   "change_pct": 4.232804232804237,
    "high_52w": 6.685,
    "high_52w_date": "2026-01-15",
    "low_52w": 1.612,
-   "drawdown_pct": 71.73,
-   "drawdown_vs_6m_high_pct": 55.63,
-   "market_cap": 1024885849.9999999,
+   "drawdown_pct": 70.53,
+   "drawdown_vs_6m_high_pct": 53.76,
+   "market_cap": 1058488701,
    "revenue_fy": [
     1542380216.86662,
     1718336407.12478,
@@ -575,24 +578,24 @@
    "fy_end": "2026-03-31",
    "next_earnings": "2027-01-28",
    "perf": {
-    "W": 4.999999999999992,
-    "1M": -6.4356435643564405,
-    "3M": -46.760563380281695,
-    "6M": -53.21782178217823,
-    "Y": -68.70860927152319
+    "W": 10.055865921787705,
+    "1M": -2.4752475247524774,
+    "3M": -43.22766570605188,
+    "6M": -49.357326478149105,
+    "Y": -67.11185308848081
    },
    "ladder": [
     {
      "t": "1Y",
-     "p": 6.04
+     "p": 5.99
     },
     {
      "t": "6M",
-     "p": 4.04
+     "p": 3.89
     },
     {
      "t": "3M",
-     "p": 3.55
+     "p": 3.47
     },
     {
      "t": "1M",
@@ -600,11 +603,11 @@
     },
     {
      "t": "1W",
-     "p": 1.8
+     "p": 1.79
     },
     {
      "t": "Now",
-     "p": 1.89
+     "p": 1.97
     }
    ],
    "fragile": false,
@@ -665,7 +668,8 @@
     1.98,
     1.69,
     1.77,
-    1.89
+    1.89,
+    1.97
    ],
    "has_bars": true,
    "about": "Champion Iron Ltd. engages in the production, exploration, and development of iron ore properties.",
@@ -714,14 +718,14 @@
    "name": "Develop Global Limited",
    "sector": "Non-Energy Minerals",
    "industry": "Other Metals/Minerals",
-   "price": 2.45,
-   "change_pct": 2.510460251046027,
+   "price": 2.47,
+   "change_pct": 0.8163265306122455,
    "high_52w": 7.68,
    "high_52w_date": "2026-06-16",
    "low_52w": 2.325,
-   "drawdown_pct": 68.1,
-   "drawdown_vs_6m_high_pct": 68.1,
-   "market_cap": 778208989,
+   "drawdown_pct": 67.84,
+   "drawdown_vs_6m_high_pct": 67.84,
+   "market_cap": 797745676,
    "revenue_fy": [
     67755184,
     147229949,
@@ -749,24 +753,24 @@
    "fy_end": "2026-06-30",
    "next_earnings": "2027-03-15",
    "perf": {
-    "W": -6.844106463878316,
-    "1M": -33.78378378378378,
-    "3M": -52.702702702702695,
-    "6M": -62.878787878787875,
-    "Y": -43.67816091954022
+    "W": -4.263565891472863,
+    "1M": -33.24324324324324,
+    "3M": -54.08921933085501,
+    "6M": -58.62646566164153,
+    "Y": -44.11764705882352
    },
    "ladder": [
     {
      "t": "1Y",
-     "p": 4.35
+     "p": 4.42
     },
     {
      "t": "6M",
-     "p": 6.6
+     "p": 5.97
     },
     {
      "t": "3M",
-     "p": 5.18
+     "p": 5.38
     },
     {
      "t": "1M",
@@ -774,11 +778,11 @@
     },
     {
      "t": "1W",
-     "p": 2.63
+     "p": 2.58
     },
     {
      "t": "Now",
-     "p": 2.45
+     "p": 2.47
     }
    ],
    "fragile": false,
@@ -839,7 +843,8 @@
     3.33,
     2.66,
     2.56,
-    2.45
+    2.45,
+    2.47
    ],
    "has_bars": true,
    "about": "Develop Global Ltd. engages in the exploration and production of mine base and precious metal resources.",
@@ -888,14 +893,14 @@
    "name": "Objective Corporation Limited",
    "sector": "Technology Services",
    "industry": "Packaged Software",
-   "price": 6.2,
-   "change_pct": 1.6393442622950907,
+   "price": 6.75,
+   "change_pct": 8.87096774193548,
    "high_52w": 19.2,
    "high_52w_date": "2025-12-21",
    "low_52w": 4.75,
-   "drawdown_pct": 67.71,
-   "drawdown_vs_6m_high_pct": 46.55,
-   "market_cap": 577267128,
+   "drawdown_pct": 64.84,
+   "drawdown_vs_6m_high_pct": 39.95,
+   "market_cap": 586730515,
    "revenue_fy": [
     108919000,
     114804000,
@@ -923,24 +928,24 @@
    "fy_end": "2026-06-30",
    "next_earnings": "2027-02-24",
    "perf": {
-    "W": 6.896551724137938,
-    "1M": -4.907975460122691,
-    "3M": -2.8213166144200583,
-    "6M": -44.83985765124555,
-    "Y": -66.17566830332788
+    "W": 16.179001721170405,
+    "1M": 3.527607361963197,
+    "3M": 12.5,
+    "6M": -41.810344827586206,
+    "Y": -60.84686774941994
    },
    "ladder": [
     {
      "t": "1Y",
-     "p": 18.33
+     "p": 17.24
     },
     {
      "t": "6M",
-     "p": 11.24
+     "p": 11.6
     },
     {
      "t": "3M",
-     "p": 6.38
+     "p": 6.0
     },
     {
      "t": "1M",
@@ -948,15 +953,15 @@
     },
     {
      "t": "1W",
-     "p": 5.8
+     "p": 5.81
     },
     {
      "t": "Now",
-     "p": 6.2
+     "p": 6.75
     }
    ],
-   "fragile": false,
-   "status": "Pass",
+   "fragile": true,
+   "status": "Pass (fragile)",
    "fails": [],
    "tv_url": "https://www.tradingview.com/symbols/ASX-OCL/",
    "is_new": false,
@@ -1013,11 +1018,18 @@
     6.42,
     5.57,
     5.87,
-    6.2
+    6.2,
+    6.75
    ],
    "has_bars": true,
    "about": "Objective Corp. Ltd. engages in the supply of information technology software and services.",
    "news": [
+    {
+     "title": "Objective Corp Raised to Overweight From Equalweight by Morgan Stanley >OCL.AU",
+     "source": "Dow Jones Newswires",
+     "published": 1796686080,
+     "url": "https://www.tradingview.com/news/DJN_DN20261207008148_20261207008148:0-objective-corp-raised-to-overweight-from-equalweight-by-morgan-stanley-ocl-au/"
+    },
     {
      "title": "OCL: FY2026 growth and a $40m+ FY2027 EBITDA outlook anchor strategy focused on trusted GovTech and AI",
      "source": "Quartr",
@@ -1047,186 +1059,6 @@
      "source": "Quartr",
      "published": 1787789512,
      "url": "https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4079455:0-ocl-fy2026-revenue-rose-9-to-135m-with-saas-up-22-and-arr-at-121m-strong-outlook-for-fy2027/"
-    },
-    {
-     "title": "OCL: Revenue up 9% and net profit up 5%, but future revenue faces headwinds from contract loss",
-     "source": "Quartr",
-     "published": 1787788377,
-     "url": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:4079424:0-ocl-revenue-up-9-and-net-profit-up-5-but-future-revenue-faces-headwinds-from-contract-loss/"
-    }
-   ]
-  },
-  {
-   "ticker": "MAF",
-   "symbol": "ASX:MAF",
-   "name": "MA Financial Group Limited",
-   "sector": "Finance",
-   "industry": "Investment Managers",
-   "price": 4.41,
-   "change_pct": -1.7817371937639215,
-   "high_52w": 11.64,
-   "high_52w_date": "2026-01-04",
-   "low_52w": 3.97,
-   "drawdown_pct": 62.11,
-   "drawdown_vs_6m_high_pct": 41.63,
-   "market_cap": 856573787,
-   "revenue_fy": [
-    778148000,
-    916890000,
-    1209271000,
-    1789514000
-   ],
-   "revenue_yoy_pct": [
-    17.83,
-    31.89,
-    47.98
-   ],
-   "ebitda_fy": 533640000,
-   "ebitda_fy_hist": [
-    118715000,
-    177555000,
-    318057000,
-    533640000
-   ],
-   "eps_fy_hist": [
-    0.2796,
-    0.178,
-    0.2595,
-    0.0624
-   ],
-   "fy_end": "2025-12-31",
-   "next_earnings": "2027-02-25",
-   "perf": {
-    "W": -1.7817371937639213,
-    "1M": -16.31878557874762,
-    "3M": -18.02973977695167,
-    "6M": -27.467105263157894,
-    "Y": -54.34782608695652
-   },
-   "ladder": [
-    {
-     "t": "1Y",
-     "p": 9.66
-    },
-    {
-     "t": "6M",
-     "p": 6.08
-    },
-    {
-     "t": "3M",
-     "p": 5.38
-    },
-    {
-     "t": "1M",
-     "p": 5.27
-    },
-    {
-     "t": "1W",
-     "p": 4.49
-    },
-    {
-     "t": "Now",
-     "p": 4.41
-    }
-   ],
-   "fragile": false,
-   "status": "Pass",
-   "fails": [],
-   "tv_url": "https://www.tradingview.com/symbols/ASX-MAF/",
-   "is_new": false,
-   "spark": [
-    10.09,
-    10.36,
-    10.83,
-    10.88,
-    10.95,
-    10.95,
-    10.88,
-    11.33,
-    10.52,
-    10.36,
-    10.42,
-    9.1,
-    9.0,
-    7.62,
-    7.23,
-    7.04,
-    6.93,
-    7.01,
-    7.14,
-    7.26,
-    6.93,
-    6.93,
-    6.84,
-    6.31,
-    6.41,
-    6.28,
-    6.0,
-    6.29,
-    6.65,
-    6.05,
-    6.44,
-    6.35,
-    6.27,
-    5.75,
-    5.6,
-    6.06,
-    6.07,
-    6.68,
-    6.05,
-    5.4,
-    5.16,
-    4.94,
-    4.72,
-    4.63,
-    4.69,
-    4.68,
-    4.53,
-    4.73,
-    4.95,
-    4.66,
-    4.03,
-    4.48,
-    4.41
-   ],
-   "has_bars": true,
-   "about": "MA Financial Group Ltd. operates as a diversified financial services group.",
-   "news": [
-    {
-     "title": "MA Financial Bull Says Residential Lending Earnings Underappreciated \u2014 Market Talk",
-     "source": "Dow Jones Newswires",
-     "published": 1796334360,
-     "url": "https://www.tradingview.com/news/DJN_DN20261203009703:0-ma-financial-bull-says-residential-lending-earnings-underappreciated-market-talk/"
-    },
-    {
-     "title": "MA Financial Initiated at Buy/High Risk by Citi",
-     "source": "Dow Jones Newswires",
-     "published": 1796333640,
-     "url": "https://www.tradingview.com/news/DJN_DN20261203009462_20261203009462:0-ma-financial-initiated-at-buy-high-risk-by-citi/"
-    },
-    {
-     "title": "MA Financial Initiated with A$5.90/Share Price Target by Citi",
-     "source": "Dow Jones Newswires",
-     "published": 1796333640,
-     "url": "https://www.tradingview.com/news/DJN_DN20261203009462_20261203009471:0-ma-financial-initiated-with-a-5-90-share-price-target-by-citi/"
-    },
-    {
-     "title": "MA Financial Initiated at Neutral by Macquarie",
-     "source": "Dow Jones Newswires",
-     "published": 1794868680,
-     "url": "https://www.tradingview.com/news/DJN_DN20261116011297_20261116011297:0-ma-financial-initiated-at-neutral-by-macquarie/"
-    },
-    {
-     "title": "MA Financial Initiated with A$5.10/Share Price Target by Macquarie",
-     "source": "Dow Jones Newswires",
-     "published": 1794868680,
-     "url": "https://www.tradingview.com/news/DJN_DN20261116011297_20261116011299:0-ma-financial-initiated-with-a-5-10-share-price-target-by-macquarie/"
-    },
-    {
-     "title": "MA Financial Price Target Cut 2.2% to A$8.47/Share by Morgans",
-     "source": "Dow Jones Newswires",
-     "published": 1792708140,
-     "url": "https://www.tradingview.com/news/DJN_DN20261022013806_20261022013806:0-ma-financial-price-target-cut-2-2-to-a-8-47-share-by-morgans/"
     }
    ]
   },
@@ -1243,7 +1075,7 @@
    "low_52w": 4.51,
    "drawdown_pct": 61.7,
    "drawdown_vs_6m_high_pct": 37.09,
-   "market_cap": 1102777570.2649217,
+   "market_cap": 1111058382.010275,
    "revenue_fy": [
     220778057.42673066,
     250952808.7781662,
@@ -1273,8 +1105,8 @@
    "perf": {
     "W": -6.46464646464647,
     "1M": -9.2156862745098,
-    "3M": -31.610044313146233,
-    "6M": -31.911764705882355,
+    "3M": -31.71091445427729,
+    "6M": -31.40740740740741,
     "Y": -58.40071877807728
    },
    "ladder": [
@@ -1284,11 +1116,11 @@
     },
     {
      "t": "6M",
-     "p": 6.8
+     "p": 6.75
     },
     {
      "t": "3M",
-     "p": 6.77
+     "p": 6.78
     },
     {
      "t": "1M",
@@ -1361,6 +1193,7 @@
     5.11,
     4.62,
     4.95,
+    4.63,
     4.63
    ],
    "has_bars": true,
@@ -1405,176 +1238,177 @@
    ]
   },
   {
-   "ticker": "PXA",
-   "symbol": "ASX:PXA",
-   "name": "PEXA Group Limited",
+   "ticker": "MAF",
+   "symbol": "ASX:MAF",
+   "name": "MA Financial Group Limited",
    "sector": "Finance",
-   "industry": "Real Estate Development",
-   "price": 6.43,
-   "change_pct": -1.2288786482334881,
-   "high_52w": 16.05,
-   "high_52w_date": "2026-03-30",
-   "low_52w": 6.15,
-   "drawdown_pct": 59.94,
-   "drawdown_vs_6m_high_pct": 44.18,
-   "market_cap": 1145344722,
+   "industry": "Investment Managers",
+   "price": 4.5,
+   "change_pct": 2.040816326530609,
+   "high_52w": 11.64,
+   "high_52w_date": "2026-01-04",
+   "low_52w": 3.97,
+   "drawdown_pct": 61.34,
+   "drawdown_vs_6m_high_pct": 40.44,
+   "market_cap": 841311907,
    "revenue_fy": [
-    281688000,
-    340057000,
-    379507000,
-    406884000
+    778148000,
+    916890000,
+    1209271000,
+    1789514000
    ],
    "revenue_yoy_pct": [
-    20.72,
-    11.6,
-    7.21
+    17.83,
+    31.89,
+    47.98
    ],
-   "ebitda_fy": 151891000,
+   "ebitda_fy": 533640000,
    "ebitda_fy_hist": [
-    88247000,
-    105540000,
-    132827000,
-    151891000
+    118715000,
+    177555000,
+    318057000,
+    533640000
    ],
    "eps_fy_hist": [
-    -0.1232,
-    -0.1016,
-    -0.4296,
-    -0.0903
+    0.2796,
+    0.178,
+    0.2595,
+    0.0624
    ],
-   "fy_end": "2026-06-30",
+   "fy_end": "2025-12-31",
    "next_earnings": "2027-02-25",
    "perf": {
-    "W": -1.0769230769230813,
-    "1M": -14.266666666666671,
-    "3M": -14.608233731739714,
-    "6M": -39.737582005623246,
-    "Y": -54.94043447792572
+    "W": -2.386117136659443,
+    "1M": -14.611005692599614,
+    "3M": -15.094339622641508,
+    "6M": -23.59932088285229,
+    "Y": -54.081632653061234
    },
    "ladder": [
     {
      "t": "1Y",
-     "p": 14.27
+     "p": 9.8
     },
     {
      "t": "6M",
-     "p": 10.67
+     "p": 5.89
     },
     {
      "t": "3M",
-     "p": 7.53
+     "p": 5.3
     },
     {
      "t": "1M",
-     "p": 7.5
+     "p": 5.27
     },
     {
      "t": "1W",
-     "p": 6.5
+     "p": 4.61
     },
     {
      "t": "Now",
-     "p": 6.43
+     "p": 4.5
     }
    ],
    "fragile": false,
    "status": "Pass",
    "fails": [],
-   "tv_url": "https://www.tradingview.com/symbols/ASX-PXA/",
+   "tv_url": "https://www.tradingview.com/symbols/ASX-MAF/",
    "is_new": false,
    "spark": [
-    14.69,
-    14.04,
-    13.8,
-    13.66,
-    13.4,
-    13.37,
-    14.12,
-    14.13,
-    13.81,
-    13.98,
-    13.87,
-    14.37,
-    15.58,
-    15.32,
-    15.11,
-    15.11,
-    15.36,
-    12.09,
-    11.64,
-    12.61,
-    12.3,
-    12.7,
-    12.92,
-    12.07,
-    11.48,
-    10.55,
-    10.76,
-    10.58,
-    11.16,
-    10.54,
-    8.73,
-    7.99,
-    7.51,
-    7.24,
-    7.42,
-    8.01,
-    7.85,
-    7.9,
-    7.31,
-    7.55,
-    6.86,
-    7.0,
-    6.54,
-    6.34,
-    6.36,
-    6.56,
-    6.77,
-    7.17,
-    7.3,
-    7.12,
-    6.51,
+    10.09,
+    10.36,
+    10.83,
+    10.88,
+    10.95,
+    10.95,
+    10.88,
+    11.33,
+    10.52,
+    10.36,
+    10.42,
+    9.1,
+    9.0,
+    7.62,
+    7.23,
+    7.04,
+    6.93,
+    7.01,
+    7.14,
+    7.26,
+    6.93,
+    6.93,
+    6.84,
+    6.31,
+    6.41,
+    6.28,
+    6.0,
+    6.29,
+    6.65,
+    6.05,
+    6.44,
     6.35,
-    6.43
+    6.27,
+    5.75,
+    5.6,
+    6.06,
+    6.07,
+    6.68,
+    6.05,
+    5.4,
+    5.16,
+    4.94,
+    4.72,
+    4.63,
+    4.69,
+    4.68,
+    4.53,
+    4.73,
+    4.95,
+    4.66,
+    4.03,
+    4.48,
+    4.41,
+    4.5
    ],
    "has_bars": true,
-   "about": "PEXA Group Ltd. engages in the development and provision of electronic conveyancing system.",
+   "about": "MA Financial Group Ltd. operates as a diversified financial services group.",
    "news": [
     {
-     "title": "Pexa Price Target Raised 2.7% to A$7.50/Share by Jefferies",
+     "title": "MA Financial Bull Says Residential Lending Earnings Underappreciated \u2014 Market Talk",
      "source": "Dow Jones Newswires",
-     "published": 1795036440,
-     "url": "https://www.tradingview.com/news/DJN_DN20261118007660_20261118007660:0-pexa-price-target-raised-2-7-to-a-7-50-share-by-jefferies/"
+     "published": 1796334360,
+     "url": "https://www.tradingview.com/news/DJN_DN20261203009703:0-ma-financial-bull-says-residential-lending-earnings-underappreciated-market-talk/"
     },
     {
-     "title": "Pexa Group Says IPart Recommends 16% Reduction In Pexa Exchange Regulated Revenue Requirement From FY28",
-     "source": "Reuters",
-     "published": 1794964568,
-     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUE5DVXW1:0-pexa-group-says-ipart-recommends-16-reduction-in-pexa-exchange-regulated-revenue-requirement-from-fy28/"
-    },
-    {
-     "title": "PXA: Fee cuts target ~$50m in annual savings while preserving strong modelled financial headroom",
-     "source": "Quartr",
-     "published": 1794952398,
-     "url": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:4667679:0-pxa-fee-cuts-target-50m-in-annual-savings-while-preserving-strong-modelled-financial-headroom/"
-    },
-    {
-     "title": "PXA: IPART\u2019s proposed fee cut could constrain platform investment and put jobs at risk",
-     "source": "Quartr",
-     "published": 1794878524,
-     "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4672048:0-pxa-ipart-s-proposed-fee-cut-could-constrain-platform-investment-and-put-jobs-at-risk/"
-    },
-    {
-     "title": "Pexa Price Target Cut 1.4% to A$7.30/Share by Jefferies",
+     "title": "MA Financial Initiated at Buy/High Risk by Citi",
      "source": "Dow Jones Newswires",
-     "published": 1794469320,
-     "url": "https://www.tradingview.com/news/DJN_DN20261112003009_20261112003009:0-pexa-price-target-cut-1-4-to-a-7-30-share-by-jefferies/"
+     "published": 1796333640,
+     "url": "https://www.tradingview.com/news/DJN_DN20261203009462_20261203009462:0-ma-financial-initiated-at-buy-high-risk-by-citi/"
     },
     {
-     "title": "Pexa Price Target Cut 2.9% to A$6.70/Share by Jarden",
+     "title": "MA Financial Initiated with A$5.90/Share Price Target by Citi",
      "source": "Dow Jones Newswires",
-     "published": 1794444060,
-     "url": "https://www.tradingview.com/news/DJN_DN20261111009441_20261111009441:0-pexa-price-target-cut-2-9-to-a-6-70-share-by-jarden/"
+     "published": 1796333640,
+     "url": "https://www.tradingview.com/news/DJN_DN20261203009462_20261203009471:0-ma-financial-initiated-with-a-5-90-share-price-target-by-citi/"
+    },
+    {
+     "title": "MA Financial Initiated at Neutral by Macquarie",
+     "source": "Dow Jones Newswires",
+     "published": 1794868680,
+     "url": "https://www.tradingview.com/news/DJN_DN20261116011297_20261116011297:0-ma-financial-initiated-at-neutral-by-macquarie/"
+    },
+    {
+     "title": "MA Financial Initiated with A$5.10/Share Price Target by Macquarie",
+     "source": "Dow Jones Newswires",
+     "published": 1794868680,
+     "url": "https://www.tradingview.com/news/DJN_DN20261116011297_20261116011299:0-ma-financial-initiated-with-a-5-10-share-price-target-by-macquarie/"
+    },
+    {
+     "title": "MA Financial Price Target Cut 2.2% to A$8.47/Share by Morgans",
+     "source": "Dow Jones Newswires",
+     "published": 1792708140,
+     "url": "https://www.tradingview.com/news/DJN_DN20261022013806_20261022013806:0-ma-financial-price-target-cut-2-2-to-a-8-47-share-by-morgans/"
     }
    ]
   },
@@ -1585,13 +1419,13 @@
    "sector": "Non-Energy Minerals",
    "industry": "Precious Metals",
    "price": 1.8,
-   "change_pct": 0.8403361344537886,
+   "change_pct": 0,
    "high_52w": 4.45,
    "high_52w_date": "2026-01-28",
    "low_52w": 1.485,
    "drawdown_pct": 59.55,
    "drawdown_vs_6m_high_pct": 24.37,
-   "market_cap": 511507223,
+   "market_cap": 515805565,
    "revenue_fy": [
     16545000.000000002,
     33080000,
@@ -1619,24 +1453,24 @@
    "fy_end": "2025-12-31",
    "next_earnings": null,
    "perf": {
-    "W": 4.956268221574342,
+    "W": 0.5586592178770955,
     "1M": -2.702702702702705,
-    "3M": -13.043478260869556,
-    "6M": 1.983002832861198,
-    "Y": -40.397350993377486
+    "3M": -15.094339622641511,
+    "6M": 7.784431137724558,
+    "Y": -42.67515923566879
    },
    "ladder": [
     {
      "t": "1Y",
-     "p": 3.02
+     "p": 3.14
     },
     {
      "t": "6M",
-     "p": 1.765
+     "p": 1.67
     },
     {
      "t": "3M",
-     "p": 2.07
+     "p": 2.12
     },
     {
      "t": "1M",
@@ -1644,7 +1478,7 @@
     },
     {
      "t": "1W",
-     "p": 1.715
+     "p": 1.79
     },
     {
      "t": "Now",
@@ -1709,6 +1543,7 @@
     1.745,
     1.56,
     1.8,
+    1.8,
     1.8
    ],
    "has_bars": true,
@@ -1758,14 +1593,14 @@
    "name": "Generation Development Group Limited",
    "sector": "Finance",
    "industry": "Investment Managers",
-   "price": 2.59,
-   "change_pct": 3.1872509960159396,
+   "price": 2.6,
+   "change_pct": 0.38610038610039504,
    "high_52w": 6.33,
    "high_52w_date": "2026-01-19",
    "low_52w": 2.45,
-   "drawdown_pct": 59.08,
-   "drawdown_vs_6m_high_pct": 46.49,
-   "market_cap": 1012834020,
+   "drawdown_pct": 58.93,
+   "drawdown_vs_6m_high_pct": 46.28,
+   "market_cap": 1045115551.0000001,
    "revenue_fy": [
     46816000,
     109161000,
@@ -1793,24 +1628,24 @@
    "fy_end": "2026-06-30",
    "next_earnings": "2027-02-24",
    "perf": {
-    "W": -1.5209125475285186,
-    "1M": -19.062500000000007,
-    "3M": -23.145400593471816,
-    "6M": -36.51960784313726,
-    "Y": -56.833333333333336
+    "W": -1.886792452830182,
+    "1M": -18.75,
+    "3M": -21.92192192192192,
+    "6M": -33.33333333333333,
+    "Y": -57.23684210526316
    },
    "ladder": [
     {
      "t": "1Y",
-     "p": 6.0
+     "p": 6.08
     },
     {
      "t": "6M",
-     "p": 4.08
+     "p": 3.9
     },
     {
      "t": "3M",
-     "p": 3.37
+     "p": 3.33
     },
     {
      "t": "1M",
@@ -1818,11 +1653,11 @@
     },
     {
      "t": "1W",
-     "p": 2.63
+     "p": 2.65
     },
     {
      "t": "Now",
-     "p": 2.59
+     "p": 2.6
     }
    ],
    "fragile": false,
@@ -1883,7 +1718,8 @@
     3.05,
     2.7,
     2.6,
-    2.59
+    2.59,
+    2.6
    ],
    "has_bars": true,
    "about": "Generation Development Group Ltd. engages in the provision of development capital to financial sector businesses.",
@@ -1927,19 +1763,194 @@
    ]
   },
   {
+   "ticker": "PXA",
+   "symbol": "ASX:PXA",
+   "name": "PEXA Group Limited",
+   "sector": "Finance",
+   "industry": "Real Estate Development",
+   "price": 6.69,
+   "change_pct": 4.043545878693634,
+   "high_52w": 16.05,
+   "high_52w_date": "2026-03-30",
+   "low_52w": 6.15,
+   "drawdown_pct": 58.32,
+   "drawdown_vs_6m_high_pct": 41.93,
+   "market_cap": 1131269755,
+   "revenue_fy": [
+    281688000,
+    340057000,
+    379507000,
+    406884000
+   ],
+   "revenue_yoy_pct": [
+    20.72,
+    11.6,
+    7.21
+   ],
+   "ebitda_fy": 151891000,
+   "ebitda_fy_hist": [
+    88247000,
+    105540000,
+    132827000,
+    151891000
+   ],
+   "eps_fy_hist": [
+    -0.1232,
+    -0.1016,
+    -0.4296,
+    -0.0903
+   ],
+   "fy_end": "2026-06-30",
+   "next_earnings": "2027-02-25",
+   "perf": {
+    "W": 5.354330708661429,
+    "1M": -10.799999999999994,
+    "3M": -9.83827493261455,
+    "6M": -38.05555555555556,
+    "Y": -53.314724354501045
+   },
+   "ladder": [
+    {
+     "t": "1Y",
+     "p": 14.33
+    },
+    {
+     "t": "6M",
+     "p": 10.8
+    },
+    {
+     "t": "3M",
+     "p": 7.42
+    },
+    {
+     "t": "1M",
+     "p": 7.5
+    },
+    {
+     "t": "1W",
+     "p": 6.35
+    },
+    {
+     "t": "Now",
+     "p": 6.69
+    }
+   ],
+   "fragile": false,
+   "status": "Pass",
+   "fails": [],
+   "tv_url": "https://www.tradingview.com/symbols/ASX-PXA/",
+   "is_new": false,
+   "spark": [
+    14.69,
+    14.04,
+    13.8,
+    13.66,
+    13.4,
+    13.37,
+    14.12,
+    14.13,
+    13.81,
+    13.98,
+    13.87,
+    14.37,
+    15.58,
+    15.32,
+    15.11,
+    15.11,
+    15.36,
+    12.09,
+    11.64,
+    12.61,
+    12.3,
+    12.7,
+    12.92,
+    12.07,
+    11.48,
+    10.55,
+    10.76,
+    10.58,
+    11.16,
+    10.54,
+    8.73,
+    7.99,
+    7.51,
+    7.24,
+    7.42,
+    8.01,
+    7.85,
+    7.9,
+    7.31,
+    7.55,
+    6.86,
+    7.0,
+    6.54,
+    6.34,
+    6.36,
+    6.56,
+    6.77,
+    7.17,
+    7.3,
+    7.12,
+    6.51,
+    6.35,
+    6.43,
+    6.69
+   ],
+   "has_bars": true,
+   "about": "PEXA Group Ltd. engages in the development and provision of electronic conveyancing system.",
+   "news": [
+    {
+     "title": "Pexa Price Target Raised 2.7% to A$7.50/Share by Jefferies",
+     "source": "Dow Jones Newswires",
+     "published": 1795036440,
+     "url": "https://www.tradingview.com/news/DJN_DN20261118007660_20261118007660:0-pexa-price-target-raised-2-7-to-a-7-50-share-by-jefferies/"
+    },
+    {
+     "title": "Pexa Group Says IPart Recommends 16% Reduction In Pexa Exchange Regulated Revenue Requirement From FY28",
+     "source": "Reuters",
+     "published": 1794964568,
+     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUE5DVXW1:0-pexa-group-says-ipart-recommends-16-reduction-in-pexa-exchange-regulated-revenue-requirement-from-fy28/"
+    },
+    {
+     "title": "PXA: Fee cuts target ~$50m in annual savings while preserving strong modelled financial headroom",
+     "source": "Quartr",
+     "published": 1794952398,
+     "url": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:4667679:0-pxa-fee-cuts-target-50m-in-annual-savings-while-preserving-strong-modelled-financial-headroom/"
+    },
+    {
+     "title": "PXA: IPART\u2019s proposed fee cut could constrain platform investment and put jobs at risk",
+     "source": "Quartr",
+     "published": 1794878524,
+     "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4672048:0-pxa-ipart-s-proposed-fee-cut-could-constrain-platform-investment-and-put-jobs-at-risk/"
+    },
+    {
+     "title": "Pexa Price Target Cut 1.4% to A$7.30/Share by Jefferies",
+     "source": "Dow Jones Newswires",
+     "published": 1794469320,
+     "url": "https://www.tradingview.com/news/DJN_DN20261112003009_20261112003009:0-pexa-price-target-cut-1-4-to-a-7-30-share-by-jefferies/"
+    },
+    {
+     "title": "Pexa Price Target Cut 2.9% to A$6.70/Share by Jarden",
+     "source": "Dow Jones Newswires",
+     "published": 1794444060,
+     "url": "https://www.tradingview.com/news/DJN_DN20261111009441_20261111009441:0-pexa-price-target-cut-2-9-to-a-6-70-share-by-jarden/"
+    }
+   ]
+  },
+  {
    "ticker": "TPW",
    "symbol": "ASX:TPW",
    "name": "Temple & Webster Group Ltd",
    "sector": "Retail Trade",
    "industry": "Specialty Stores",
-   "price": 6.55,
-   "change_pct": -4.934687953555876,
+   "price": 6.45,
+   "change_pct": -1.526717557251903,
    "high_52w": 14.085,
    "high_52w_date": "2025-12-21",
    "low_52w": 4.03,
-   "drawdown_pct": 53.5,
-   "drawdown_vs_6m_high_pct": 9.15,
-   "market_cap": 803007007,
+   "drawdown_pct": 54.21,
+   "drawdown_vs_6m_high_pct": 10.54,
+   "market_cap": 763381154,
    "revenue_fy": [
     395513000,
     497841000,
@@ -1967,24 +1978,24 @@
    "fy_end": "2026-06-30",
    "next_earnings": "2027-02-15",
    "perf": {
-    "W": -2.9629629629629655,
-    "1M": 9.166666666666664,
-    "3M": 33.67346938775509,
-    "6M": 32.32323232323232,
-    "Y": -53.14735336194564
+    "W": -7.593123209169058,
+    "1M": 7.500000000000003,
+    "3M": 35.789473684210535,
+    "6M": 29.518072289156617,
+    "Y": -53.1590413943355
    },
    "ladder": [
     {
      "t": "1Y",
-     "p": 13.98
+     "p": 13.77
     },
     {
      "t": "6M",
-     "p": 4.95
+     "p": 4.98
     },
     {
      "t": "3M",
-     "p": 4.9
+     "p": 4.75
     },
     {
      "t": "1M",
@@ -1992,15 +2003,15 @@
     },
     {
      "t": "1W",
-     "p": 6.75
+     "p": 6.98
     },
     {
      "t": "Now",
-     "p": 6.55
+     "p": 6.45
     }
    ],
-   "fragile": false,
-   "status": "Pass",
+   "fragile": true,
+   "status": "Pass (fragile)",
    "fails": [],
    "tv_url": "https://www.tradingview.com/symbols/ASX-TPW/",
    "is_new": false,
@@ -2057,7 +2068,8 @@
     6.52,
     6.16,
     6.81,
-    6.55
+    6.55,
+    6.45
    ],
    "has_bars": true,
    "about": "Temple & Webster Group Ltd. operates as an online retailer of furniture and homewares.",
@@ -2101,193 +2113,19 @@
    ]
   },
   {
-   "ticker": "CYL",
-   "symbol": "ASX:CYL",
-   "name": "Catalyst Metals Limited",
-   "sector": "Non-Energy Minerals",
-   "industry": "Precious Metals",
-   "price": 4.75,
-   "change_pct": 3.9387308533916783,
-   "high_52w": 9.8,
-   "high_52w_date": "2026-01-26",
-   "low_52w": 3.4,
-   "drawdown_pct": 51.53,
-   "drawdown_vs_6m_high_pct": 33.1,
-   "market_cap": 1206399992,
-   "revenue_fy": [
-    63944000,
-    241951000,
-    361412000,
-    631938000
-   ],
-   "revenue_yoy_pct": [
-    278.38,
-    49.37,
-    74.85
-   ],
-   "ebitda_fy": 345386000,
-   "ebitda_fy_hist": [
-    -1563000,
-    53959000,
-    157302000,
-    345386000
-   ],
-   "eps_fy_hist": [
-    -0.1266,
-    0.1069,
-    0.461,
-    0.6625
-   ],
-   "fy_end": "2026-06-30",
-   "next_earnings": "2027-03-16",
-   "perf": {
-    "W": 15.853658536585375,
-    "1M": 18.75,
-    "3M": -28.139183055975796,
-    "6M": 1.0638297872340388,
-    "Y": -26.923076923076923
-   },
-   "ladder": [
-    {
-     "t": "1Y",
-     "p": 6.5
-    },
-    {
-     "t": "6M",
-     "p": 4.7
-    },
-    {
-     "t": "3M",
-     "p": 6.61
-    },
-    {
-     "t": "1M",
-     "p": 4.0
-    },
-    {
-     "t": "1W",
-     "p": 4.1
-    },
-    {
-     "t": "Now",
-     "p": 4.75
-    }
-   ],
-   "fragile": false,
-   "status": "Pass",
-   "fails": [],
-   "tv_url": "https://www.tradingview.com/symbols/ASX-CYL/",
-   "is_new": false,
-   "spark": [
-    6.6,
-    6.52,
-    7.67,
-    7.6,
-    7.36,
-    7.18,
-    9.64,
-    9.45,
-    7.93,
-    7.66,
-    7.55,
-    8.28,
-    8.73,
-    6.67,
-    6.15,
-    5.63,
-    5.95,
-    6.12,
-    6.59,
-    6.63,
-    6.29,
-    5.4,
-    5.38,
-    5.46,
-    5.53,
-    5.35,
-    5.19,
-    5.63,
-    6.1,
-    5.17,
-    6.07,
-    5.77,
-    5.44,
-    5.97,
-    5.76,
-    6.54,
-    6.55,
-    6.78,
-    6.52,
-    6.6,
-    6.77,
-    6.75,
-    5.66,
-    5.58,
-    5.67,
-    5.55,
-    4.94,
-    3.63,
-    4.44,
-    4.27,
-    3.64,
-    4.18,
-    4.75
-   ],
-   "has_bars": true,
-   "about": "Catalyst Metals Ltd. engages in the acquisition, exploration, and development of mineral properties.",
-   "news": [
-    {
-     "title": "Catalyst Metals Target Price Cut 8.0% to A$5.75/Share by UBS>CYL.AU",
-     "source": "Dow Jones Newswires",
-     "published": 1796169180,
-     "url": "https://www.tradingview.com/news/DJN_DN20261201009639_20261201009639:0-catalyst-metals-target-price-cut-8-0-to-a-5-75-share-by-ubs-cyl-au/"
-    },
-    {
-     "title": "Catalyst Metals Price Target Cut 15% to A$9.66/Share by Morgans",
-     "source": "Dow Jones Newswires",
-     "published": 1793834100,
-     "url": "https://www.tradingview.com/news/DJN_DN20261104020357_20261104020357:0-catalyst-metals-price-target-cut-15-to-a-9-66-share-by-morgans/"
-    },
-    {
-     "title": "Catalyst Metals Announces Appointment Of Ben Mackinnon As CFO",
-     "source": "Reuters",
-     "published": 1793756791,
-     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUE5YHZY2:0-catalyst-metals-announces-appointment-of-ben-mackinnon-as-cfo/"
-    },
-    {
-     "title": "Catalyst Metals Price Target Cut 17% to A$9.75/Share by Canaccord Genuity",
-     "source": "Dow Jones Newswires",
-     "published": 1793596080,
-     "url": "https://www.tradingview.com/news/DJN_DN20261102000069_20261102000069:0-catalyst-metals-price-target-cut-17-to-a-9-75-share-by-canaccord-genuity/"
-    },
-    {
-     "title": "Catalyst Metals Price Target Cut 33% to A$6.50/Share by UBS",
-     "source": "Dow Jones Newswires",
-     "published": 1793574420,
-     "url": "https://www.tradingview.com/news/DJN_DN20261101001020_20261101001020:0-catalyst-metals-price-target-cut-33-to-a-6-50-share-by-ubs/"
-    },
-    {
-     "title": "Catalyst Metals QTRLY Gold Sold 27,229Oz",
-     "source": "Reuters",
-     "published": 1793322521,
-     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN46F3E6:0-catalyst-metals-qtrly-gold-sold-27-229oz/"
-    }
-   ]
-  },
-  {
    "ticker": "SDR",
    "symbol": "ASX:SDR",
    "name": "SiteMinder Limited",
    "sector": "Technology Services",
    "industry": "Internet Software/Services",
-   "price": 3.16,
-   "change_pct": -0.940438871473348,
+   "price": 3.12,
+   "change_pct": -1.2658227848101276,
    "high_52w": 6.49,
    "high_52w_date": "2025-12-10",
    "low_52w": 2.47,
-   "drawdown_pct": 51.31,
-   "drawdown_vs_6m_high_pct": 28.51,
-   "market_cap": 899347542,
+   "drawdown_pct": 51.93,
+   "drawdown_vs_6m_high_pct": 29.41,
+   "market_cap": 890889736,
    "revenue_fy": [
     151384000,
     190673000,
@@ -2315,24 +2153,24 @@
    "fy_end": "2026-06-30",
    "next_earnings": "2027-03-03",
    "perf": {
-    "W": 1.9354838709677435,
-    "1M": -9.19540229885057,
-    "3M": 9.342560553633218,
-    "6M": -14.594594594594595,
-    "Y": -50.77881619937695
+    "W": -0.9523809523809462,
+    "1M": -10.344827586206893,
+    "3M": 7.586206896551731,
+    "6M": -12.35955056179775,
+    "Y": -50.23923444976076
    },
    "ladder": [
     {
      "t": "1Y",
-     "p": 6.42
+     "p": 6.27
     },
     {
      "t": "6M",
-     "p": 3.7
+     "p": 3.56
     },
     {
      "t": "3M",
-     "p": 2.89
+     "p": 2.9
     },
     {
      "t": "1M",
@@ -2340,11 +2178,11 @@
     },
     {
      "t": "1W",
-     "p": 3.1
+     "p": 3.15
     },
     {
      "t": "Now",
-     "p": 3.16
+     "p": 3.12
     }
    ],
    "fragile": true,
@@ -2405,7 +2243,8 @@
     3.55,
     3.15,
     3.15,
-    3.16
+    3.16,
+    3.12
    ],
    "has_bars": true,
    "about": "SiteMinder Ltd. is an open hotel commerce platform, which engages in the hotels and accommodation providers a comprehensive range of products and solutions to manage and streamline the distribution of rooms across a wide selection of\u2026",
@@ -2449,176 +2288,177 @@
    ]
   },
   {
-   "ticker": "ZIP",
-   "symbol": "ASX:ZIP",
-   "name": "Zip Co Ltd.",
-   "sector": "Finance",
-   "industry": "Finance/Rental/Leasing",
-   "price": 9.4,
-   "change_pct": -1.673640167364018,
-   "high_52w": 19.05,
-   "high_52w_date": "2026-01-11",
-   "low_52w": 5.125,
-   "drawdown_pct": 50.66,
-   "drawdown_vs_6m_high_pct": 42.77,
-   "market_cap": 2382274908,
+   "ticker": "RYM",
+   "symbol": "ASX:RYM",
+   "name": "Ryman Healthcare Ltd.",
+   "sector": "Health Services",
+   "industry": "Medical/Nursing Services",
+   "price": 1.295,
+   "change_pct": -2.264150943396228,
+   "high_52w": 2.64,
+   "high_52w_date": "2026-01-12",
+   "low_52w": 1.29,
+   "drawdown_pct": 50.95,
+   "drawdown_vs_6m_high_pct": 34.6,
+   "market_cap": 1290286931.360956,
    "revenue_fy": [
-    671582000,
-    874022000,
-    1096583000,
-    1345577000
+    524249554.22587883,
+    596264640.0858763,
+    649166204.731472,
+    664819641.1538742
    ],
    "revenue_yoy_pct": [
-    30.14,
-    25.46,
-    22.71
+    13.74,
+    8.87,
+    2.41
    ],
-   "ebitda_fy": 194803000,
+   "ebitda_fy": 20641018.583750095,
    "ebitda_fy_hist": [
-    -159906000,
-    -8992000,
-    91613000,
-    194803000
+    25113173.82198953,
+    -56260425.85493023,
+    -33919031.2815338,
+    20641018.583750095
    ],
    "eps_fy_hist": [
-    -2.6634,
-    0.0577,
-    0.3098,
-    0.4578
+    0.43363771129394163,
+    -0.20980452384603587,
+    -0.6578997004789133,
+    -0.14045983764586506
    ],
-   "fy_end": "2026-06-30",
-   "next_earnings": "2027-02-19",
+   "fy_end": "2026-03-31",
+   "next_earnings": "2027-05-14",
    "perf": {
-    "W": 2.1739130434782727,
-    "1M": -6.9306930693069235,
-    "3M": -21.008403361344538,
-    "6M": -24.799999999999997,
-    "Y": -37.333333333333336
+    "W": -4.779411764705895,
+    "1M": -9.756097560975618,
+    "3M": -21.987951807228917,
+    "6M": -29.810298102981033,
+    "Y": -48.81422924901186
    },
    "ladder": [
     {
      "t": "1Y",
-     "p": 15.0
+     "p": 2.53
     },
     {
      "t": "6M",
-     "p": 12.5
+     "p": 1.845
     },
     {
      "t": "3M",
-     "p": 11.9
+     "p": 1.66
     },
     {
      "t": "1M",
-     "p": 10.1
+     "p": 1.435
     },
     {
      "t": "1W",
-     "p": 9.2
+     "p": 1.36
     },
     {
      "t": "Now",
-     "p": 9.4
+     "p": 1.295
     }
    ],
    "fragile": false,
    "status": "Pass",
    "fails": [],
-   "tv_url": "https://www.tradingview.com/symbols/ASX-ZIP/",
+   "tv_url": "https://www.tradingview.com/symbols/ASX-RYM/",
    "is_new": true,
    "spark": [
-    15.75,
-    15.15,
-    16.2,
-    16.6,
-    15.8,
-    17.75,
-    15.3,
-    15.2,
-    13.6,
-    12.35,
-    12.55,
-    8.55,
-    8.75,
-    8.475,
-    7.975,
-    7.55,
-    7.425,
-    7.875,
-    8.85,
-    12.55,
-    12.05,
-    12.3,
-    13.0,
-    11.15,
-    11.25,
-    12.1,
-    11.9,
-    14.15,
-    14.5,
-    15.65,
-    16.1,
-    15.2,
-    14.35,
-    13.2,
-    12.8,
-    14.05,
-    13.5,
-    12.6,
-    12.5,
-    11.9,
-    10.5,
-    11.1,
-    9.95,
-    10.25,
-    11.4,
-    10.85,
-    8.1,
-    9.075,
-    10.2,
-    9.95,
-    7.81,
-    9.24,
-    9.4
+    2.53,
+    2.56,
+    2.52,
+    2.55,
+    2.57,
+    2.58,
+    2.49,
+    2.55,
+    2.44,
+    2.39,
+    2.1,
+    2.05,
+    2.06,
+    1.83,
+    1.9,
+    1.8,
+    1.745,
+    1.86,
+    1.65,
+    1.625,
+    1.9,
+    1.8,
+    1.83,
+    1.72,
+    1.82,
+    1.875,
+    1.845,
+    1.93,
+    1.865,
+    1.87,
+    1.8,
+    1.78,
+    1.7,
+    1.88,
+    1.78,
+    1.745,
+    1.735,
+    1.765,
+    1.77,
+    1.685,
+    1.595,
+    1.59,
+    1.585,
+    1.45,
+    1.41,
+    1.475,
+    1.455,
+    1.4,
+    1.5,
+    1.535,
+    1.43,
+    1.36,
+    1.325,
+    1.295
    ],
    "has_bars": true,
-   "about": "Zip Co. Ltd. is a digital financial services company, which engages in the offering of point-of-sale credit and payment services.",
+   "about": "Ryman Healthcare Ltd. engages in the development and management of integrated retirement villages for the elderly.",
    "news": [
     {
-     "title": "Weekly Wrap: Resources And Banks Lift ASX As Small Caps Outperform",
+     "title": "Ryman Healthcare Price Target Cut 4.2% to NZ$2.30/Share by Forsyth Barr",
+     "source": "Dow Jones Newswires",
+     "published": 1795676520,
+     "url": "https://www.tradingview.com/news/DJN_DN20261126000730_20261126000730:0-ryman-healthcare-price-target-cut-4-2-to-nz-2-30-share-by-forsyth-barr/"
+    },
+    {
+     "title": "Ryman Healthcare Raised to Overweight From Neutral by Jarden >RYM.NZ",
+     "source": "Dow Jones Newswires",
+     "published": 1795654320,
+     "url": "https://www.tradingview.com/news/DJN_DN20261125008448_20261125008448:0-ryman-healthcare-raised-to-overweight-from-neutral-by-jarden-rym-nz/"
+    },
+    {
+     "title": "Ryman Healthcare Target Price Cut 21% to NZ$2.03/Share by Jarden>RYM.NZ",
+     "source": "Dow Jones Newswires",
+     "published": 1795654320,
+     "url": "https://www.tradingview.com/news/DJN_DN20261125008448_20261125008449:0-ryman-healthcare-target-price-cut-21-to-nz-2-03-share-by-jarden-rym-nz/"
+    },
+    {
+     "title": "Ryman Heathcare Target Price Cut 36% to NZ$2.25/Share by UBS>RYM.NZ",
+     "source": "Dow Jones Newswires",
+     "published": 1795644600,
+     "url": "https://www.tradingview.com/news/DJN_DN20261125007885_20261125007885:0-ryman-heathcare-target-price-cut-36-to-nz-2-25-share-by-ubs-rym-nz/"
+    },
+    {
+     "title": "Ryman Healthcare Lifts 1H27 Operating Earnings 56% as Aged Care Business Rebounds",
      "source": "Small Caps",
-     "published": 1796369956,
-     "url": "https://smallcaps.com.au/article/weekly-wrap-2026-12-04-47029a3f-fc27-429f-b22c-6019308b4760"
+     "published": 1795562283,
+     "url": "https://smallcaps.com.au/article/ryman-healthcare-lifts-1h27-operating-earnings-56percent-as-aged-care-business-rebounds"
     },
     {
-     "title": "Zip Bull Sees U.S. Buy-Now-Pay-Later Tailwinds \u2014 Market Talk",
+     "title": "Ryman Healthcare 1H Aged Care Profitability Per Bed Increased 59% to NZ$24,300",
      "source": "Dow Jones Newswires",
-     "published": 1796354700,
-     "url": "https://www.tradingview.com/news/DJN_DN20261203011109:0-zip-bull-sees-u-s-buy-now-pay-later-tailwinds-market-talk/"
-    },
-    {
-     "title": "Zip's U.S. Volume Growth Eases Concerns for Bull \u2014 Market Talk",
-     "source": "Dow Jones Newswires",
-     "published": 1796342340,
-     "url": "https://www.tradingview.com/news/DJN_DN20261203010635:0-zip-s-u-s-volume-growth-eases-concerns-for-bull-market-talk/"
-    },
-    {
-     "title": "Zip Target Price Raised 4.1% to A$4.05/Share by Citi>ZIP.AU",
-     "source": "Dow Jones Newswires",
-     "published": 1796341560,
-     "url": "https://www.tradingview.com/news/DJN_DN20261203010617_20261203010617:0-zip-target-price-raised-4-1-to-a-4-05-share-by-citi-zip-au/"
-    },
-    {
-     "title": "Zip's Bull Says Demerger Could Unlock Value \u2014 Market Talk",
-     "source": "Dow Jones Newswires",
-     "published": 1796258040,
-     "url": "https://www.tradingview.com/news/DJN_DN20261202009164:0-zip-s-bull-says-demerger-could-unlock-value-market-talk/"
-    },
-    {
-     "title": "Zip Price Target Raised to A$17.70/Share by Macquarie",
-     "source": "Dow Jones Newswires",
-     "published": 1796248980,
-     "url": "https://www.tradingview.com/news/DJN_DN20261202008358_20261202008358:0-zip-price-target-raised-to-a-17-70-share-by-macquarie/"
+     "published": 1795560480,
+     "url": "https://www.tradingview.com/news/DJN_DN20261124008799_20261124008818:0-ryman-healthcare-1h-aged-care-profitability-per-bed-increased-59-to-nz-24-300/"
     }
    ]
   },
@@ -2628,14 +2468,14 @@
    "name": "Eagers Automotive Limited",
    "sector": "Retail Trade",
    "industry": "Specialty Stores",
-   "price": 14.53,
-   "change_pct": 2.2519352568613544,
+   "price": 14.6,
+   "change_pct": 0.4817618719889903,
    "high_52w": 29.26,
    "high_52w_date": "2026-01-22",
    "low_52w": 13.45,
-   "drawdown_pct": 50.34,
-   "drawdown_vs_6m_high_pct": 42.75,
-   "market_cap": 4020254806,
+   "drawdown_pct": 50.1,
+   "drawdown_vs_6m_high_pct": 42.47,
+   "market_cap": 4110238414.0000005,
    "revenue_fy": [
     8541502000,
     9851681000,
@@ -2663,24 +2503,24 @@
    "fy_end": "2025-12-31",
    "next_earnings": "2027-02-24",
    "perf": {
-    "W": 2.3239436619718314,
-    "1M": -9.751552795031067,
-    "3M": -31.267738883632926,
-    "6M": -33.89444949954505,
-    "Y": -47.52618273745035
+    "W": 4.885057471264366,
+    "1M": -9.316770186335413,
+    "3M": -29.29782082324455,
+    "6M": -32.687874596588294,
+    "Y": -44.94720965309201
    },
    "ladder": [
     {
      "t": "1Y",
-     "p": 27.69
+     "p": 26.52
     },
     {
      "t": "6M",
-     "p": 21.98
+     "p": 21.69
     },
     {
      "t": "3M",
-     "p": 21.14
+     "p": 20.65
     },
     {
      "t": "1M",
@@ -2688,11 +2528,11 @@
     },
     {
      "t": "1W",
-     "p": 14.2
+     "p": 13.92
     },
     {
      "t": "Now",
-     "p": 14.53
+     "p": 14.6
     }
    ],
    "fragile": false,
@@ -2753,7 +2593,8 @@
     14.9,
     13.95,
     13.97,
-    14.53
+    14.53,
+    14.6
    ],
    "has_bars": true,
    "about": "Eagers Automotive Ltd. engages in the management of automotive dealerships.",
@@ -2804,14 +2645,14 @@
    "name": "Silex Systems Limited",
    "sector": "Electronic Technology",
    "industry": "Semiconductors",
-   "price": 2.92,
-   "change_pct": -1.0169491525423813,
+   "price": 2.89,
+   "change_pct": -1.027397260273966,
    "high_52w": 10.09,
    "high_52w_date": "2026-01-04",
    "low_52w": 2.375,
-   "drawdown_pct": 71.06,
-   "drawdown_vs_6m_high_pct": 53.05,
-   "market_cap": 822425137,
+   "drawdown_pct": 71.36,
+   "drawdown_vs_6m_high_pct": 53.54,
+   "market_cap": 814061500,
    "revenue_fy": [
     6838804,
     6868445,
@@ -2839,24 +2680,24 @@
    "fy_end": "2026-06-30",
    "next_earnings": "2027-02-24",
    "perf": {
-    "W": 11.450381679389306,
-    "1M": -2.666666666666669,
-    "3M": -43.30097087378642,
-    "6M": -46.90909090909091,
-    "Y": -67.98245614035088
+    "W": -7.073954983922822,
+    "1M": -3.6666666666666625,
+    "3M": -43.66471734892787,
+    "6M": -42.77227722772277,
+    "Y": -67.23356009070295
    },
    "ladder": [
     {
      "t": "1Y",
-     "p": 9.12
+     "p": 8.82
     },
     {
      "t": "6M",
-     "p": 5.5
+     "p": 5.05
     },
     {
      "t": "3M",
-     "p": 5.15
+     "p": 5.13
     },
     {
      "t": "1M",
@@ -2864,11 +2705,11 @@
     },
     {
      "t": "1W",
-     "p": 2.62
+     "p": 3.11
     },
     {
      "t": "Now",
-     "p": 2.92
+     "p": 2.89
     }
    ],
    "fragile": false,
@@ -2933,7 +2774,8 @@
     2.93,
     2.44,
     2.72,
-    2.92
+    2.92,
+    2.89
    ],
    "has_bars": true,
    "about": "Silex Systems Ltd. engages in the development and commercialization of laser uranium enrichment technology.",
@@ -2982,14 +2824,14 @@
    "name": "4DMedical Ltd.",
    "sector": "Technology Services",
    "industry": "Information Technology Services",
-   "price": 2.19,
-   "change_pct": -6.0085836909871295,
+   "price": 2.2,
+   "change_pct": 0.4566210045662206,
    "high_52w": 7.55,
    "high_52w_date": "2026-03-26",
-   "low_52w": 1.825,
-   "drawdown_pct": 70.99,
-   "drawdown_vs_6m_high_pct": 56.89,
-   "market_cap": 1406023835,
+   "low_52w": 2.02,
+   "drawdown_pct": 70.86,
+   "drawdown_vs_6m_high_pct": 56.69,
+   "market_cap": 1321541794,
    "revenue_fy": [
     718581,
     3754256,
@@ -3017,11 +2859,11 @@
    "fy_end": "2026-06-30",
    "next_earnings": "2027-02-26",
    "perf": {
-    "W": -5.603448275862065,
-    "1M": -4.7826086956521685,
-    "3M": -36.15160349854228,
-    "6M": -45.6575682382134,
-    "Y": 18.37837837837837
+    "W": -3.930131004366806,
+    "1M": -4.347826086956506,
+    "3M": -34.328358208955216,
+    "6M": -37.32193732193732,
+    "Y": 18.918918918918923
    },
    "ladder": [
     {
@@ -3030,11 +2872,11 @@
     },
     {
      "t": "6M",
-     "p": 4.03
+     "p": 3.51
     },
     {
      "t": "3M",
-     "p": 3.43
+     "p": 3.35
     },
     {
      "t": "1M",
@@ -3042,11 +2884,11 @@
     },
     {
      "t": "1W",
-     "p": 2.32
+     "p": 2.29
     },
     {
      "t": "Now",
-     "p": 2.19
+     "p": 2.2
     }
    ],
    "fragile": false,
@@ -3111,7 +2953,8 @@
     2.19,
     2.03,
     2.24,
-    2.19
+    2.19,
+    2.2
    ],
    "has_bars": true,
    "about": "4DMedical Ltd. is a software technology company, which commercializes four-dimensional lung imaging platform called XV Technology.",
@@ -3160,14 +3003,14 @@
    "name": "Alpha HPA Limited",
    "sector": "Non-Energy Minerals",
    "industry": "Other Metals/Minerals",
-   "price": 0.345,
-   "change_pct": -1.42857142857143,
+   "price": 0.35,
+   "change_pct": 1.449275362318842,
    "high_52w": 0.935,
    "high_52w_date": "2026-01-21",
    "low_52w": 0.31,
-   "drawdown_pct": 63.1,
-   "drawdown_vs_6m_high_pct": 61.24,
-   "market_cap": 508998215,
+   "drawdown_pct": 62.57,
+   "drawdown_vs_6m_high_pct": 60.67,
+   "market_cap": 501726819,
    "revenue_fy": [
     16148,
     44055,
@@ -3195,24 +3038,24 @@
    "fy_end": "2026-06-30",
    "next_earnings": "2027-03-03",
    "perf": {
-    "W": -4.1666666666666705,
-    "1M": -11.538461538461547,
-    "3M": -43.442622950819676,
-    "6M": -54.90196078431374,
-    "Y": -52.41379310344828
+    "W": -2.7777777777777803,
+    "1M": -10.256410256410264,
+    "3M": -44.88188976377953,
+    "6M": -52.054794520547944,
+    "Y": -52.38095238095238
    },
    "ladder": [
     {
      "t": "1Y",
-     "p": 0.725
+     "p": 0.735
     },
     {
      "t": "6M",
-     "p": 0.765
+     "p": 0.73
     },
     {
      "t": "3M",
-     "p": 0.61
+     "p": 0.635
     },
     {
      "t": "1M",
@@ -3224,7 +3067,7 @@
     },
     {
      "t": "Now",
-     "p": 0.345
+     "p": 0.35
     }
    ],
    "fragile": false,
@@ -3289,7 +3132,8 @@
     0.395,
     0.325,
     0.355,
-    0.345
+    0.345,
+    0.35
    ],
    "has_bars": true,
    "about": "Alpha HPA Ltd. engages in the development and production of high-purity aluminium products using its Smart SX technology.",
@@ -3333,254 +3177,76 @@
    ]
   },
   {
-   "ticker": "RYM",
-   "symbol": "ASX:RYM",
-   "name": "Ryman Healthcare Ltd.",
-   "sector": "Health Services",
-   "industry": "Medical/Nursing Services",
-   "price": 1.325,
-   "change_pct": 2.713178294573637,
-   "high_52w": 2.64,
-   "high_52w_date": "2026-01-12",
-   "low_52w": 1.29,
-   "drawdown_pct": 49.81,
-   "drawdown_vs_6m_high_pct": 33.08,
-   "market_cap": 1301903471.2646482,
+   "ticker": "ZIP",
+   "symbol": "ASX:ZIP",
+   "name": "Zip Co Ltd.",
+   "sector": "Finance",
+   "industry": "Finance/Rental/Leasing",
+   "price": 9.58,
+   "change_pct": 1.9148936170212734,
+   "high_52w": 19.05,
+   "high_52w_date": "2026-01-11",
+   "low_52w": 5.125,
+   "drawdown_pct": 49.71,
+   "drawdown_vs_6m_high_pct": 41.67,
+   "market_cap": 2342404000,
    "revenue_fy": [
-    524249554.22587883,
-    596264640.0858763,
-    649166204.731472,
-    664819641.1538742
+    671582000,
+    874022000,
+    1096583000,
+    1345577000
    ],
    "revenue_yoy_pct": [
-    13.74,
-    8.87,
-    2.41
+    30.14,
+    25.46,
+    22.71
    ],
-   "ebitda_fy": 20641018.583750095,
+   "ebitda_fy": 194803000,
    "ebitda_fy_hist": [
-    25113173.82198953,
-    -56260425.85493023,
-    -33919031.2815338,
-    20641018.583750095
+    -159906000,
+    -8992000,
+    91613000,
+    194803000
    ],
    "eps_fy_hist": [
-    0.43363771129394163,
-    -0.20980452384603587,
-    -0.6578997004789133,
-    -0.14045983764586506
-   ],
-   "fy_end": "2026-03-31",
-   "next_earnings": "2027-05-14",
-   "perf": {
-    "W": -1.8518518518518616,
-    "1M": -7.665505226480843,
-    "3M": -19.93957703927493,
-    "6M": -28.571428571428573,
-    "Y": -47.211155378486055
-   },
-   "ladder": [
-    {
-     "t": "1Y",
-     "p": 2.51
-    },
-    {
-     "t": "6M",
-     "p": 1.855
-    },
-    {
-     "t": "3M",
-     "p": 1.655
-    },
-    {
-     "t": "1M",
-     "p": 1.435
-    },
-    {
-     "t": "1W",
-     "p": 1.35
-    },
-    {
-     "t": "Now",
-     "p": 1.325
-    }
-   ],
-   "fragile": false,
-   "status": "Borderline",
-   "fails": [
-    {
-     "rule": "drawdown",
-     "detail": "49.8% below high, needs 50% (0.2 pts short)"
-    }
-   ],
-   "tv_url": "https://www.tradingview.com/symbols/ASX-RYM/",
-   "spark": [
-    2.53,
-    2.56,
-    2.52,
-    2.55,
-    2.57,
-    2.58,
-    2.49,
-    2.55,
-    2.44,
-    2.39,
-    2.1,
-    2.05,
-    2.06,
-    1.83,
-    1.9,
-    1.8,
-    1.745,
-    1.86,
-    1.65,
-    1.625,
-    1.9,
-    1.8,
-    1.83,
-    1.72,
-    1.82,
-    1.875,
-    1.845,
-    1.93,
-    1.865,
-    1.87,
-    1.8,
-    1.78,
-    1.7,
-    1.88,
-    1.78,
-    1.745,
-    1.735,
-    1.765,
-    1.77,
-    1.685,
-    1.595,
-    1.59,
-    1.585,
-    1.45,
-    1.41,
-    1.475,
-    1.455,
-    1.4,
-    1.5,
-    1.535,
-    1.43,
-    1.36,
-    1.325
-   ],
-   "has_bars": true,
-   "about": "Ryman Healthcare Ltd. engages in the development and management of integrated retirement villages for the elderly.",
-   "news": [
-    {
-     "title": "Ryman Healthcare Price Target Cut 4.2% to NZ$2.30/Share by Forsyth Barr",
-     "source": "Dow Jones Newswires",
-     "published": 1795676520,
-     "url": "https://www.tradingview.com/news/DJN_DN20261126000730_20261126000730:0-ryman-healthcare-price-target-cut-4-2-to-nz-2-30-share-by-forsyth-barr/"
-    },
-    {
-     "title": "Ryman Healthcare Raised to Overweight From Neutral by Jarden >RYM.NZ",
-     "source": "Dow Jones Newswires",
-     "published": 1795654320,
-     "url": "https://www.tradingview.com/news/DJN_DN20261125008448_20261125008448:0-ryman-healthcare-raised-to-overweight-from-neutral-by-jarden-rym-nz/"
-    },
-    {
-     "title": "Ryman Healthcare Target Price Cut 21% to NZ$2.03/Share by Jarden>RYM.NZ",
-     "source": "Dow Jones Newswires",
-     "published": 1795654320,
-     "url": "https://www.tradingview.com/news/DJN_DN20261125008448_20261125008449:0-ryman-healthcare-target-price-cut-21-to-nz-2-03-share-by-jarden-rym-nz/"
-    },
-    {
-     "title": "Ryman Heathcare Target Price Cut 36% to NZ$2.25/Share by UBS>RYM.NZ",
-     "source": "Dow Jones Newswires",
-     "published": 1795644600,
-     "url": "https://www.tradingview.com/news/DJN_DN20261125007885_20261125007885:0-ryman-heathcare-target-price-cut-36-to-nz-2-25-share-by-ubs-rym-nz/"
-    },
-    {
-     "title": "Ryman Healthcare Lifts 1H27 Operating Earnings 56% as Aged Care Business Rebounds",
-     "source": "Small Caps",
-     "published": 1795562283,
-     "url": "https://smallcaps.com.au/article/ryman-healthcare-lifts-1h27-operating-earnings-56percent-as-aged-care-business-rebounds"
-    },
-    {
-     "title": "Ryman Healthcare 1H Aged Care Profitability Per Bed Increased 59% to NZ$24,300",
-     "source": "Dow Jones Newswires",
-     "published": 1795560480,
-     "url": "https://www.tradingview.com/news/DJN_DN20261124008799_20261124008818:0-ryman-healthcare-1h-aged-care-profitability-per-bed-increased-59-to-nz-24-300/"
-    }
-   ]
-  },
-  {
-   "ticker": "SLC",
-   "symbol": "ASX:SLC",
-   "name": "Superloop Ltd.",
-   "sector": "Industrial Services",
-   "industry": "Engineering & Construction",
-   "price": 2.02,
-   "change_pct": -4.7169811320754755,
-   "high_52w": 3.87,
-   "high_52w_date": "2026-06-02",
-   "low_52w": 1.99,
-   "drawdown_pct": 47.8,
-   "drawdown_vs_6m_high_pct": 46.84,
-   "market_cap": 1096435241,
-   "revenue_fy": [
-    322174000,
-    416625000,
-    546464000,
-    664304000
-   ],
-   "revenue_yoy_pct": [
-    29.32,
-    31.16,
-    21.56
-   ],
-   "ebitda_fy": 107008000,
-   "ebitda_fy_hist": [
-    28978000,
-    45723000,
-    80041000,
-    107008000
-   ],
-   "eps_fy_hist": [
-    -0.0901,
-    -0.0308,
-    0.0024,
-    0.0341
+    -2.6634,
+    0.0577,
+    0.3098,
+    0.4578
    ],
    "fy_end": "2026-06-30",
-   "next_earnings": "2027-02-23",
+   "next_earnings": "2027-02-19",
    "perf": {
-    "W": -3.809523809523813,
-    "1M": -28.368794326241133,
-    "3M": -26.545454545454547,
-    "6M": -44.505494505494504,
-    "Y": -26.007326007326007
+    "W": 4.5851528384279465,
+    "1M": -5.148514851485144,
+    "3M": -17.768240343347642,
+    "6M": -18.46808510638298,
+    "Y": -35.48821548821549
    },
    "ladder": [
     {
      "t": "1Y",
-     "p": 2.73
+     "p": 14.85
     },
     {
      "t": "6M",
-     "p": 3.64
+     "p": 11.75
     },
     {
      "t": "3M",
-     "p": 2.75
+     "p": 11.65
     },
     {
      "t": "1M",
-     "p": 2.82
+     "p": 10.1
     },
     {
      "t": "1W",
-     "p": 2.1
+     "p": 9.16
     },
     {
      "t": "Now",
-     "p": 2.02
+     "p": 9.58
     }
    ],
    "fragile": false,
@@ -3588,459 +3254,104 @@
    "fails": [
     {
      "rule": "drawdown",
-     "detail": "47.8% below high, needs 50% (2.2 pts short)"
+     "detail": "49.7% below high, needs 50% (0.3 pts short)"
     }
    ],
-   "tv_url": "https://www.tradingview.com/symbols/ASX-SLC/",
+   "tv_url": "https://www.tradingview.com/symbols/ASX-ZIP/",
    "spark": [
-    2.68,
-    2.53,
-    2.56,
-    2.53,
-    2.45,
-    2.45,
-    2.37,
-    2.42,
-    2.36,
-    2.33,
-    2.4,
-    2.73,
-    2.93,
-    2.86,
-    3.1,
-    3.17,
-    3.21,
-    3.12,
-    3.23,
-    3.4,
-    3.35,
-    3.45,
-    3.45,
-    3.51,
-    3.47,
-    3.5,
-    3.57,
-    3.62,
-    3.41,
-    3.28,
-    3.09,
-    3.1,
-    3.11,
-    3.04,
-    3.15,
-    3.19,
-    3.16,
-    2.97,
-    2.88,
-    2.74,
-    2.73,
-    2.7,
-    2.51,
-    2.54,
-    2.46,
-    2.64,
-    2.69,
-    2.74,
-    2.75,
-    2.55,
-    2.21,
-    2.08,
-    2.02
+    15.75,
+    15.15,
+    16.2,
+    16.6,
+    15.8,
+    17.75,
+    15.3,
+    15.2,
+    13.6,
+    12.35,
+    12.55,
+    8.55,
+    8.75,
+    8.475,
+    7.975,
+    7.55,
+    7.425,
+    7.875,
+    8.85,
+    12.55,
+    12.05,
+    12.3,
+    13.0,
+    11.15,
+    11.25,
+    12.1,
+    11.9,
+    14.15,
+    14.5,
+    15.65,
+    16.1,
+    15.2,
+    14.35,
+    13.2,
+    12.8,
+    14.05,
+    13.5,
+    12.6,
+    12.5,
+    11.9,
+    10.5,
+    11.1,
+    9.95,
+    10.25,
+    11.4,
+    10.85,
+    8.1,
+    9.075,
+    10.2,
+    9.95,
+    7.81,
+    9.24,
+    9.4,
+    9.58
    ],
    "has_bars": true,
-   "about": "Superloop Ltd. engages in the provision of connectivity services in the Asia Pacific region.",
+   "about": "Zip Co. Ltd. is a digital financial services company, which engages in the offering of point-of-sale credit and payment services.",
    "news": [
     {
-     "title": "SLC: Profitability surged as SuperCharge29 targets over AUD 1bn revenue by FY2029",
-     "source": "Quartr",
-     "published": 1795064458,
-     "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4697625:0-slc-profitability-surged-as-supercharge29-targets-over-aud-1bn-revenue-by-fy2029/"
-    },
-    {
-     "title": "SLC: FY26 growth and FY27 guidance support ambitious, non-guidance FY29 targets",
-     "source": "Quartr",
-     "published": 1795043882,
-     "url": "https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4328341:0-slc-fy26-growth-and-fy27-guidance-support-ambitious-non-guidance-fy29-targets/"
-    },
-    {
-     "title": "Weekly Wrap: Financials Cushion ASX As Small Caps And Miners Fall",
+     "title": "Weekly Wrap: Resources And Banks Lift ASX As Small Caps Outperform",
      "source": "Small Caps",
-     "published": 1794564093,
-     "url": "https://smallcaps.com.au/article/weekly-wrap-2026-11-13-5a448530-7f72-4575-8407-9efae2f1f140"
+     "published": 1796369956,
+     "url": "https://smallcaps.com.au/article/weekly-wrap-2026-12-04-47029a3f-fc27-429f-b22c-6019308b4760"
     },
     {
-     "title": "Superloop Price Target Cut 6% to A$3.90/Share by UBS",
+     "title": "Zip Bull Sees U.S. Buy-Now-Pay-Later Tailwinds \u2014 Market Talk",
      "source": "Dow Jones Newswires",
-     "published": 1794436920,
-     "url": "https://www.tradingview.com/news/DJN_DN20261111009012_20261111009012:0-superloop-price-target-cut-6-to-a-3-90-share-by-ubs/"
+     "published": 1796354700,
+     "url": "https://www.tradingview.com/news/DJN_DN20261203011109:0-zip-bull-sees-u-s-buy-now-pay-later-tailwinds-market-talk/"
     },
     {
-     "title": "Superloop Price Target Cut 0.3% to A$2.96/Share by Ord Minnett",
+     "title": "Zip's U.S. Volume Growth Eases Concerns for Bull \u2014 Market Talk",
      "source": "Dow Jones Newswires",
-     "published": 1794371580,
-     "url": "https://www.tradingview.com/news/DJN_DN20261110013989_20261110013989:0-superloop-price-target-cut-0-3-to-a-2-96-share-by-ord-minnett/"
+     "published": 1796342340,
+     "url": "https://www.tradingview.com/news/DJN_DN20261203010635:0-zip-s-u-s-volume-growth-eases-concerns-for-bull-market-talk/"
     },
     {
-     "title": "Superloop Adds Bull After Sustained Share-Price Weakness \u2014 Market Talk",
+     "title": "Zip Target Price Raised 4.1% to A$4.05/Share by Citi>ZIP.AU",
      "source": "Dow Jones Newswires",
-     "published": 1794350040,
-     "url": "https://www.tradingview.com/news/DJN_DN20261110012989:0-superloop-adds-bull-after-sustained-share-price-weakness-market-talk/"
-    }
-   ]
-  },
-  {
-   "ticker": "360",
-   "symbol": "ASX:360",
-   "name": "Life360, Inc. Shs Chess Depository Interests Repr 3 Sh",
-   "sector": "Technology Services",
-   "industry": "Packaged Software",
-   "price": 19.72,
-   "change_pct": -4.503631961259079,
-   "high_52w": 37.66,
-   "high_52w_date": "2025-12-09",
-   "low_52w": 16.9,
-   "drawdown_pct": 47.64,
-   "drawdown_vs_6m_high_pct": 34.85,
-   "market_cap": 4959273351.268372,
-   "revenue_fy": [
-    329334649.89987,
-    458773211.26140904,
-    563196888.5954131,
-    759104675.514506
-   ],
-   "revenue_yoy_pct": [
-    39.3,
-    22.76,
-    34.78
-   ],
-   "ebitda_fy": 52418260,
-   "ebitda_fy_hist": [
-    -123322520,
-    -24068730,
-    3465740,
-    52418260
-   ],
-   "eps_fy_hist": [
-    -0.7082,
-    -0.2119,
-    -0.0319,
-    1.0093
-   ],
-   "fy_end": "2025-12-31",
-   "next_earnings": "2027-02-24",
-   "perf": {
-    "W": -0.40404040404041336,
-    "1M": -10.363636363636369,
-    "3M": -1.7928286852589614,
-    "6M": -10.404361653793742,
-    "Y": -48.71261378413525
-   },
-   "ladder": [
-    {
-     "t": "1Y",
-     "p": 38.45
+     "published": 1796341560,
+     "url": "https://www.tradingview.com/news/DJN_DN20261203010617_20261203010617:0-zip-target-price-raised-4-1-to-a-4-05-share-by-citi-zip-au/"
     },
     {
-     "t": "6M",
-     "p": 22.01
-    },
-    {
-     "t": "3M",
-     "p": 20.08
-    },
-    {
-     "t": "1M",
-     "p": 22.0
-    },
-    {
-     "t": "1W",
-     "p": 19.8
-    },
-    {
-     "t": "Now",
-     "p": 19.72
-    }
-   ],
-   "fragile": true,
-   "status": "Borderline",
-   "fails": [
-    {
-     "rule": "drawdown",
-     "detail": "47.6% below high, needs 50% (2.4 pts short)"
-    }
-   ],
-   "tv_url": "https://www.tradingview.com/symbols/ASX-360/",
-   "spark": [
-    37.83,
-    34.7,
-    33.04,
-    33.18,
-    31.97,
-    31.64,
-    27.04,
-    33.79,
-    27.52,
-    25.74,
-    23.51,
-    22.75,
-    24.72,
-    20.4,
-    19.39,
-    18.81,
-    18.14,
-    18.7,
-    17.91,
-    22.48,
-    21.09,
-    21.23,
-    20.11,
-    18.21,
-    18.97,
-    20.37,
-    22.0,
-    22.08,
-    23.19,
-    26.27,
-    27.79,
-    24.94,
-    25.25,
-    24.33,
-    25.56,
-    29.48,
-    24.49,
-    20.78,
-    20.25,
-    20.03,
-    19.54,
-    18.68,
-    19.32,
-    20.32,
-    20.52,
-    19.74,
-    21.42,
-    20.99,
-    22.33,
-    21.67,
-    20.6,
-    19.39,
-    19.72
-   ],
-   "has_bars": true,
-   "about": "Life360, Inc. engages in the development of location sharing mobile applications.",
-   "news": [
-    {
-     "title": "Tracking Your Child Lets You Keep Tabs on Your Ex Too. Should You? \u2014 WSJ",
+     "title": "Zip's Bull Says Demerger Could Unlock Value \u2014 Market Talk",
      "source": "Dow Jones Newswires",
-     "published": 1796479200,
-     "url": "https://www.tradingview.com/news/DJN_DN20261205000993:0-tracking-your-child-lets-you-keep-tabs-on-your-ex-too-should-you-wsj/"
+     "published": 1796258040,
+     "url": "https://www.tradingview.com/news/DJN_DN20261202009164:0-zip-s-bull-says-demerger-could-unlock-value-market-talk/"
     },
     {
-     "title": "Life360 - Enters AWS Private Pricing Addendum With Amazon Web Services - SEC Filing",
-     "source": "Reuters",
-     "published": 1796423063,
-     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47F1YK:0-life360-enters-aws-private-pricing-addendum-with-amazon-web-services-sec-filing/"
-    },
-    {
-     "title": "Life360 Commits $260.4 Million to AWS Through 2031 for Discounted Cloud Services",
-     "source": "TradingView",
-     "published": 1796422981,
-     "url": "https://www.tradingview.com/news/tradingview:f1a6232c52df2:0-life360-commits-260-4-million-to-aws-through-2031-for-discounted-cloud-services/"
-    },
-    {
-     "title": "LIF: Subscriptions, advertising, and new use cases widen the growth and margin runway",
-     "source": "Quartr",
-     "published": 1796171469,
-     "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5005752:0-lif-subscriptions-advertising-and-new-use-cases-widen-the-growth-and-margin-runway/"
-    },
-    {
-     "title": "Life360 Director Sold Shares Worth Over $7.2M",
-     "source": "TradingView",
-     "published": 1795648803,
-     "url": "https://www.tradingview.com/news/tradingview:479d971b680d2:0-life360-director-sold-shares-worth-over-7-2m/"
-    },
-    {
-     "title": "Life360 Names Goines as Chairman, Succeeding Hulls",
+     "title": "Zip Price Target Raised to A$17.70/Share by Macquarie",
      "source": "Dow Jones Newswires",
-     "published": 1795445100,
-     "url": "https://www.tradingview.com/news/DJN_DN20261123005464:0-life360-names-goines-as-chairman-succeeding-hulls/"
-    }
-   ]
-  },
-  {
-   "ticker": "CAT",
-   "symbol": "ASX:CAT",
-   "name": "Catapult Sports Ltd.",
-   "sector": "Electronic Technology",
-   "industry": "Electronic Equipment/Instruments",
-   "price": 2.5,
-   "change_pct": 0,
-   "high_52w": 4.7,
-   "high_52w_date": "2025-12-08",
-   "low_52w": 2.48,
-   "drawdown_pct": 46.81,
-   "drawdown_vs_6m_high_pct": 35.9,
-   "market_cap": 773017731,
-   "revenue_fy": [
-    123380949.169184,
-    152059668.658023,
-    178700807.876793,
-    212993971.755483
-   ],
-   "revenue_yoy_pct": [
-    23.24,
-    17.52,
-    19.19
-   ],
-   "ebitda_fy": 23525400,
-   "ebitda_fy_hist": [
-    -17543310,
-    13698500,
-    28717640,
-    23525400
-   ],
-   "eps_fy_hist": [
-    -0.1964,
-    -0.1059,
-    -0.0524,
-    -0.1346
-   ],
-   "fy_end": "2026-03-31",
-   "next_earnings": "2027-05-26",
-   "perf": {
-    "W": -9.747292418772563,
-    "1M": -31.129476584022036,
-    "3M": -21.630094043887148,
-    "6M": -26.68621700879766,
-    "Y": -46.695095948827294
-   },
-   "ladder": [
-    {
-     "t": "1Y",
-     "p": 4.69
-    },
-    {
-     "t": "6M",
-     "p": 3.41
-    },
-    {
-     "t": "3M",
-     "p": 3.19
-    },
-    {
-     "t": "1M",
-     "p": 3.63
-    },
-    {
-     "t": "1W",
-     "p": 2.77
-    },
-    {
-     "t": "Now",
-     "p": 2.5
-    }
-   ],
-   "fragile": true,
-   "status": "Borderline",
-   "fails": [
-    {
-     "rule": "drawdown",
-     "detail": "46.8% below high, needs 50% (3.2 pts short)"
-    }
-   ],
-   "tv_url": "https://www.tradingview.com/symbols/ASX-CAT/",
-   "spark": [
-    4.71,
-    4.24,
-    4.3,
-    4.17,
-    4.14,
-    4.41,
-    3.94,
-    3.86,
-    3.53,
-    3.48,
-    3.49,
-    3.4,
-    3.53,
-    3.72,
-    3.36,
-    3.33,
-    2.99,
-    3.22,
-    3.0,
-    3.28,
-    3.4,
-    3.37,
-    3.34,
-    2.9,
-    3.35,
-    3.71,
-    3.65,
-    3.15,
-    2.95,
-    2.97,
-    3.1,
-    3.33,
-    3.35,
-    3.52,
-    3.31,
-    3.58,
-    3.6,
-    3.53,
-    3.23,
-    3.19,
-    2.9,
-    2.95,
-    3.15,
-    3.31,
-    3.19,
-    3.11,
-    3.26,
-    3.39,
-    3.76,
-    3.62,
-    2.64,
-    2.8,
-    2.5
-   ],
-   "has_bars": true,
-   "about": "Catapult Sports Ltd. engages in the development and supply of wearable athlete tracking and analytics solutions.",
-   "news": [
-    {
-     "title": "CAT: Scaled athlete data supports an illustrative path to US$1B+ ACV and 30% margin at scale",
-     "source": "Quartr",
-     "published": 1796079189,
-     "url": "https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4945052:0-cat-scaled-athlete-data-supports-an-illustrative-path-to-us-1b-acv-and-30-margin-at-scale/"
-    },
-    {
-     "title": "CAT: A widening data-and-platform moat underpins a path to ~$1B in ACV",
-     "source": "Quartr",
-     "published": 1795998433,
-     "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4957033:0-cat-a-widening-data-and-platform-moat-underpins-a-path-to-1b-in-acv/"
-    },
-    {
-     "title": "CAT: A scaled sports SaaS platform pairs 95% recurring revenue with 28% FY26 ACV growth",
-     "source": "Quartr",
-     "published": 1795638280,
-     "url": "https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4954294:0-cat-a-scaled-sports-saas-platform-pairs-95-recurring-revenue-with-28-fy26-acv-growth/"
-    },
-    {
-     "title": "Catapult's Bull Wants Demonstration of Opportunity \u2014 Market Talk",
-     "source": "Dow Jones Newswires",
-     "published": 1795393440,
-     "url": "https://www.tradingview.com/news/DJN_DN20261122001801:0-catapult-s-bull-wants-demonstration-of-opportunity-market-talk/"
-    },
-    {
-     "title": "Catapult Sports Target Price Cut 3.8% to A$5.00/Share by Morgan Stanley>CAT.AU",
-     "source": "Dow Jones Newswires",
-     "published": 1795390980,
-     "url": "https://www.tradingview.com/news/DJN_DN20261122001749_20261122001749:0-catapult-sports-target-price-cut-3-8-to-a-5-00-share-by-morgan-stanley-cat-au/"
-    },
-    {
-     "title": "Catapult Sports Price Target Cut 6.5% to A$5.05/Share by Morgans",
-     "source": "Dow Jones Newswires",
-     "published": 1795041360,
-     "url": "https://www.tradingview.com/news/DJN_DN20261118009309_20261118009309:0-catapult-sports-price-target-cut-6-5-to-a-5-05-share-by-morgans/"
+     "published": 1796248980,
+     "url": "https://www.tradingview.com/news/DJN_DN20261202008358_20261202008358:0-zip-price-target-raised-to-a-17-70-share-by-macquarie/"
     }
    ]
   },
@@ -4050,13 +3361,13 @@
    "name": "EQ Resources Limited",
    "sector": "Non-Energy Minerals",
    "industry": "Precious Metals",
-   "price": 0.29,
-   "change_pct": 0,
+   "price": 0.275,
+   "change_pct": -5.172413793103434,
    "high_52w": 0.545,
    "high_52w_date": "2026-09-20",
    "low_52w": 0.06,
-   "drawdown_pct": 46.79,
-   "drawdown_vs_6m_high_pct": 46.79,
+   "drawdown_pct": 49.54,
+   "drawdown_vs_6m_high_pct": 49.54,
    "market_cap": 1507893047,
    "revenue_fy": [
     5039906,
@@ -4085,24 +3396,24 @@
    "fy_end": "2026-06-30",
    "next_earnings": "2027-03-12",
    "perf": {
-    "W": 1.7543859649122824,
-    "1M": -1.6949152542372898,
-    "3M": -21.621621621621628,
-    "6M": 34.88372093023255,
-    "Y": 427.27272727272725
+    "W": -5.172413793103434,
+    "1M": -6.77966101694914,
+    "3M": -28.571428571428566,
+    "6M": 37.5,
+    "Y": 323.0769230769231
    },
    "ladder": [
     {
      "t": "1Y",
-     "p": 0.055
+     "p": 0.065
     },
     {
      "t": "6M",
-     "p": 0.215
+     "p": 0.2
     },
     {
      "t": "3M",
-     "p": 0.37
+     "p": 0.385
     },
     {
      "t": "1M",
@@ -4110,11 +3421,11 @@
     },
     {
      "t": "1W",
-     "p": 0.285
+     "p": 0.29
     },
     {
      "t": "Now",
-     "p": 0.29
+     "p": 0.275
     }
    ],
    "fragile": false,
@@ -4122,7 +3433,7 @@
    "fails": [
     {
      "rule": "drawdown",
-     "detail": "46.8% below high, needs 50% (3.2 pts short)"
+     "detail": "49.5% below high, needs 50% (0.5 pts short)"
     }
    ],
    "tv_url": "https://www.tradingview.com/symbols/ASX-EQR/",
@@ -4179,7 +3490,8 @@
     0.265,
     0.235,
     0.285,
-    0.29
+    0.29,
+    0.275
    ],
    "has_bars": true,
    "about": "EQ Resources Ltd. engages in mineral exploration, mining evaluation and development.",
@@ -4223,76 +3535,76 @@
    ]
   },
   {
-   "ticker": "CSC",
-   "symbol": "ASX:CSC",
-   "name": "Capstone Copper Corp. Shs Chess Depository Interests Repr 1 Sh",
+   "ticker": "CYL",
+   "symbol": "ASX:CYL",
+   "name": "Catalyst Metals Limited",
    "sector": "Non-Energy Minerals",
-   "industry": "Other Metals/Minerals",
-   "price": 9.54,
-   "change_pct": 0.2100840336134409,
-   "high_52w": 17.83,
-   "high_52w_date": "2026-01-29",
-   "low_52w": 8.45,
-   "drawdown_pct": 46.49,
-   "drawdown_vs_6m_high_pct": 43.16,
-   "market_cap": 7278500604.947943,
+   "industry": "Precious Metals",
+   "price": 4.95,
+   "change_pct": 4.210526315789478,
+   "high_52w": 9.8,
+   "high_52w_date": "2026-01-26",
+   "low_52w": 3.4,
+   "drawdown_pct": 49.49,
+   "drawdown_vs_6m_high_pct": 30.28,
+   "market_cap": 1253916794,
    "revenue_fy": [
-    1869542597.52742,
-    2027086313.9482799,
-    2424537116.3375497,
-    3659802153.51338
+    63944000,
+    241951000,
+    361412000,
+    631938000
    ],
    "revenue_yoy_pct": [
-    8.43,
-    19.61,
-    50.95
+    278.38,
+    49.37,
+    74.85
    ],
-   "ebitda_fy": 1517530170,
+   "ebitda_fy": 345386000,
    "ebitda_fy_hist": [
-    455522350,
-    321881500,
-    743993060,
-    1517530170
+    -1563000,
+    53959000,
+    157302000,
+    345386000
    ],
    "eps_fy_hist": [
-    0.2818,
-    -0.2209,
-    0.1674,
-    0.6425
+    -0.1266,
+    0.1069,
+    0.461,
+    0.6625
    ],
-   "fy_end": "2025-12-31",
-   "next_earnings": "2027-02-25",
+   "fy_end": "2026-06-30",
+   "next_earnings": "2027-03-16",
    "perf": {
-    "W": 0.5268703898840773,
-    "1M": -13.743218806509958,
-    "3M": -37.112722478576146,
-    "6M": -31.26801152737753,
-    "Y": -32.95853829936754
+    "W": 20.731707317073187,
+    "1M": 23.750000000000004,
+    "3M": -25.563909774436095,
+    "6M": 9.271523178807945,
+    "Y": -24.079754601226988
    },
    "ladder": [
     {
      "t": "1Y",
-     "p": 14.23
+     "p": 6.52
     },
     {
      "t": "6M",
-     "p": 13.88
+     "p": 4.53
     },
     {
      "t": "3M",
-     "p": 15.17
+     "p": 6.65
     },
     {
      "t": "1M",
-     "p": 11.06
+     "p": 4.0
     },
     {
      "t": "1W",
-     "p": 9.49
+     "p": 4.1
     },
     {
      "t": "Now",
-     "p": 9.54
+     "p": 4.95
     }
    ],
    "fragile": false,
@@ -4300,177 +3612,357 @@
    "fails": [
     {
      "rule": "drawdown",
-     "detail": "46.5% below high, needs 50% (3.5 pts short)"
+     "detail": "49.5% below high, needs 50% (0.5 pts short)"
     }
    ],
-   "tv_url": "https://www.tradingview.com/symbols/ASX-CSC/",
+   "tv_url": "https://www.tradingview.com/symbols/ASX-CYL/",
    "spark": [
-    14.44,
-    14.7,
-    14.76,
-    15.52,
-    15.13,
-    14.96,
-    15.54,
-    14.95,
-    15.92,
-    16.02,
-    16.13,
-    14.12,
-    14.47,
-    11.53,
-    11.51,
-    9.6,
-    10.27,
-    11.0,
-    11.9,
-    12.97,
-    11.92,
-    11.61,
-    13.02,
-    13.03,
-    13.95,
-    15.18,
-    14.87,
-    15.72,
-    14.89,
-    13.26,
-    13.25,
-    13.06,
-    12.44,
-    13.37,
-    13.63,
-    15.55,
-    15.57,
-    16.2,
-    16.24,
-    15.0,
-    14.08,
-    14.55,
-    14.11,
-    14.48,
-    13.91,
-    12.63,
-    11.45,
-    11.27,
-    11.52,
-    10.44,
-    8.9,
-    9.3,
-    9.54
+    6.6,
+    6.52,
+    7.67,
+    7.6,
+    7.36,
+    7.18,
+    9.64,
+    9.45,
+    7.93,
+    7.66,
+    7.55,
+    8.28,
+    8.73,
+    6.67,
+    6.15,
+    5.63,
+    5.95,
+    6.12,
+    6.59,
+    6.63,
+    6.29,
+    5.4,
+    5.38,
+    5.46,
+    5.53,
+    5.35,
+    5.19,
+    5.63,
+    6.1,
+    5.17,
+    6.07,
+    5.77,
+    5.44,
+    5.97,
+    5.76,
+    6.54,
+    6.55,
+    6.78,
+    6.52,
+    6.6,
+    6.77,
+    6.75,
+    5.66,
+    5.58,
+    5.67,
+    5.55,
+    4.94,
+    3.63,
+    4.44,
+    4.27,
+    3.64,
+    4.18,
+    4.75,
+    4.95
    ],
    "has_bars": true,
-   "about": "Capstone Copper Corp. is an exploration company that engages in copper mining.",
+   "about": "Catalyst Metals Ltd. engages in the acquisition, exploration, and development of mineral properties.",
    "news": [
     {
-     "title": "Better than Warren Buffett? The investing strategy you were never taught (but should have!)",
-     "source": "Market Index",
-     "published": 1796250618,
-     "url": "https://www.marketindex.com.au/news/better-than-warren-buffett-the-investing-strategy-you-were-never-taught-but-should-have"
+     "title": "Catalyst Metals Secures Final Approvals for First Gold Production from Old Highway Mine",
+     "source": "Small Caps",
+     "published": 1796690846,
+     "url": "https://smallcaps.com.au/article/catalyst-metals-secures-final-approvals-for-first-gold-production-from-old-highway-mine"
     },
     {
-     "title": "Capstone Copper Announces Exploration Results Across Chile",
-     "source": "Reuters",
-     "published": 1796076294,
-     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUA3ZFF7Q:0-capstone-copper-announces-exploration-results-across-chile/"
-    },
-    {
-     "title": "Capstone Copper Announces Exploration Results Across Chile",
-     "source": "BusinessWire",
-     "published": 1796076000,
-     "url": "https://www.tradingview.com/news/business_wire:bfbc517471086:0-capstone-copper-announces-exploration-results-across-chile/"
-    },
-    {
-     "title": "Capstone Copper Corp. (CS) Reports Exploration Supports Resource Growth Potential",
-     "source": "TradingView",
-     "published": 1796076000,
-     "url": "https://www.tradingview.com/news/tradingview:68bf06980e405:0-capstone-copper-corp-cs-reports-exploration-supports-resource-growth-potential/"
-    },
-    {
-     "title": "Capstone Copper Price Target Cut 8.9% to A$12.75/Share by Barrenjoey",
+     "title": "Catalyst Metals Target Price Cut 8.0% to A$5.75/Share by UBS>CYL.AU",
      "source": "Dow Jones Newswires",
-     "published": 1794776460,
-     "url": "https://www.tradingview.com/news/DJN_DN20261115000740_20261115000740:0-capstone-copper-price-target-cut-8-9-to-a-12-75-share-by-barrenjoey/"
+     "published": 1796169180,
+     "url": "https://www.tradingview.com/news/DJN_DN20261201009639_20261201009639:0-catalyst-metals-target-price-cut-8-0-to-a-5-75-share-by-ubs-cyl-au/"
     },
     {
-     "title": "Capstone Copper Corp. (CS) Cuts 2026 Copper Guidance Floor to 195K Tonnes",
-     "source": "TradingView",
-     "published": 1794488400,
-     "url": "https://www.tradingview.com/news/tradingview:e48dc66e40f6d:0-capstone-copper-corp-cs-cuts-2026-copper-guidance-floor-to-195k-tonnes/"
+     "title": "Catalyst Metals Price Target Cut 15% to A$9.66/Share by Morgans",
+     "source": "Dow Jones Newswires",
+     "published": 1793834100,
+     "url": "https://www.tradingview.com/news/DJN_DN20261104020357_20261104020357:0-catalyst-metals-price-target-cut-15-to-a-9-66-share-by-morgans/"
+    },
+    {
+     "title": "Catalyst Metals Announces Appointment Of Ben Mackinnon As CFO",
+     "source": "Reuters",
+     "published": 1793756791,
+     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUE5YHZY2:0-catalyst-metals-announces-appointment-of-ben-mackinnon-as-cfo/"
+    },
+    {
+     "title": "Catalyst Metals Price Target Cut 17% to A$9.75/Share by Canaccord Genuity",
+     "source": "Dow Jones Newswires",
+     "published": 1793596080,
+     "url": "https://www.tradingview.com/news/DJN_DN20261102000069_20261102000069:0-catalyst-metals-price-target-cut-17-to-a-9-75-share-by-canaccord-genuity/"
+    },
+    {
+     "title": "Catalyst Metals Price Target Cut 33% to A$6.50/Share by UBS",
+     "source": "Dow Jones Newswires",
+     "published": 1793574420,
+     "url": "https://www.tradingview.com/news/DJN_DN20261101001020_20261101001020:0-catalyst-metals-price-target-cut-33-to-a-6-50-share-by-ubs/"
     }
    ]
   },
   {
-   "ticker": "RPL",
-   "symbol": "ASX:RPL",
-   "name": "Regal Partners Limited",
-   "sector": "Finance",
-   "industry": "Investment Managers",
-   "price": 2.01,
-   "change_pct": 0.49999999999998934,
-   "high_52w": 3.7,
-   "high_52w_date": "2026-01-11",
-   "low_52w": 1.79,
-   "drawdown_pct": 45.68,
-   "drawdown_vs_6m_high_pct": 37.77,
-   "market_cap": 832346252,
+   "ticker": "360",
+   "symbol": "ASX:360",
+   "name": "Life360, Inc. Shs Chess Depository Interests Repr 3 Sh",
+   "sector": "Technology Services",
+   "industry": "Packaged Software",
+   "price": 19.28,
+   "change_pct": -2.2312373225152013,
+   "high_52w": 37.66,
+   "high_52w_date": "2025-12-09",
+   "low_52w": 16.9,
+   "drawdown_pct": 48.81,
+   "drawdown_vs_6m_high_pct": 36.31,
+   "market_cap": 4759284723.066635,
    "revenue_fy": [
-    84177000,
-    104451000,
-    253196000,
-    369026000
+    329334649.89987,
+    458773211.26140904,
+    563196888.5954131,
+    759104675.514506
    ],
    "revenue_yoy_pct": [
-    24.08,
-    142.41,
-    45.75
+    39.3,
+    22.76,
+    34.78
    ],
-   "ebitda_fy": 199014000,
+   "ebitda_fy": 52418260,
    "ebitda_fy_hist": [
-    25024000,
-    25640000,
-    119833000,
-    199014000
+    -123322520,
+    -24068730,
+    3465740,
+    52418260
    ],
    "eps_fy_hist": [
-    0.0747,
-    0.0063,
-    0.2244,
-    0.3713
+    -0.7082,
+    -0.2119,
+    -0.0319,
+    1.0093
    ],
    "fy_end": "2025-12-31",
-   "next_earnings": "2027-02-25",
+   "next_earnings": "2027-02-24",
    "perf": {
-    "W": 5.23560209424083,
-    "1M": -6.944444444444461,
-    "3M": -16.942148760330586,
-    "6M": -22.093023255813964,
-    "Y": -31.632653061224495
+    "W": -1.1788826242952353,
+    "1M": -12.363636363636358,
+    "3M": -3.5999999999999943,
+    "6M": -7.751196172248792,
+    "Y": -49.44939695857367
    },
    "ladder": [
     {
      "t": "1Y",
-     "p": 2.94
+     "p": 38.14
     },
     {
      "t": "6M",
-     "p": 2.58
+     "p": 20.9
     },
     {
      "t": "3M",
-     "p": 2.42
+     "p": 20.0
     },
     {
      "t": "1M",
-     "p": 2.16
+     "p": 22.0
     },
     {
      "t": "1W",
-     "p": 1.91
+     "p": 19.51
     },
     {
      "t": "Now",
-     "p": 2.01
+     "p": 19.28
+    }
+   ],
+   "fragile": true,
+   "status": "Borderline",
+   "fails": [
+    {
+     "rule": "drawdown",
+     "detail": "48.8% below high, needs 50% (1.2 pts short)"
+    }
+   ],
+   "tv_url": "https://www.tradingview.com/symbols/ASX-360/",
+   "spark": [
+    37.83,
+    34.7,
+    33.04,
+    33.18,
+    31.97,
+    31.64,
+    27.04,
+    33.79,
+    27.52,
+    25.74,
+    23.51,
+    22.75,
+    24.72,
+    20.4,
+    19.39,
+    18.81,
+    18.14,
+    18.7,
+    17.91,
+    22.48,
+    21.09,
+    21.23,
+    20.11,
+    18.21,
+    18.97,
+    20.37,
+    22.0,
+    22.08,
+    23.19,
+    26.27,
+    27.79,
+    24.94,
+    25.25,
+    24.33,
+    25.56,
+    29.48,
+    24.49,
+    20.78,
+    20.25,
+    20.03,
+    19.54,
+    18.68,
+    19.32,
+    20.32,
+    20.52,
+    19.74,
+    21.42,
+    20.99,
+    22.33,
+    21.67,
+    20.6,
+    19.39,
+    19.72,
+    19.28
+   ],
+   "has_bars": true,
+   "about": "Life360, Inc. engages in the development of location sharing mobile applications.",
+   "news": [
+    {
+     "title": "Life360 (LIF) Launches Apple Watch App for Children Without Smartphones",
+     "source": "TradingView",
+     "published": 1796738400,
+     "url": "https://www.tradingview.com/news/tradingview:ccf26c9541d58:0-life360-lif-launches-apple-watch-app-for-children-without-smartphones/"
+    },
+    {
+     "title": "Life360 for Apple Watch\u00ae Expands Connection and Safety Platform to Include Pre-Phone-Aged Family Members",
+     "source": "GlobeNewswire",
+     "published": 1796738400,
+     "url": "https://www.globenewswire.com/news-release/2026/12/08/3417287/0/en/life360-for-apple-watch-expands-connection-and-safety-platform-to-include-pre-phone-aged-family-members.html"
+    },
+    {
+     "title": "Tracking Your Child Lets You Keep Tabs on Your Ex Too. Should You? \u2014 WSJ",
+     "source": "Dow Jones Newswires",
+     "published": 1796479200,
+     "url": "https://www.tradingview.com/news/DJN_DN20261205000993:0-tracking-your-child-lets-you-keep-tabs-on-your-ex-too-should-you-wsj/"
+    },
+    {
+     "title": "Life360 - Enters AWS Private Pricing Addendum With Amazon Web Services - SEC Filing",
+     "source": "Reuters",
+     "published": 1796423063,
+     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47F1YK:0-life360-enters-aws-private-pricing-addendum-with-amazon-web-services-sec-filing/"
+    },
+    {
+     "title": "Life360 Commits $260.4 Million to AWS Through 2031 for Discounted Cloud Services",
+     "source": "TradingView",
+     "published": 1796422981,
+     "url": "https://www.tradingview.com/news/tradingview:f1a6232c52df2:0-life360-commits-260-4-million-to-aws-through-2031-for-discounted-cloud-services/"
+    },
+    {
+     "title": "LIF: Subscriptions, advertising, and new use cases widen the growth and margin runway",
+     "source": "Quartr",
+     "published": 1796171469,
+     "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5005752:0-lif-subscriptions-advertising-and-new-use-cases-widen-the-growth-and-margin-runway/"
+    }
+   ]
+  },
+  {
+   "ticker": "MP1",
+   "symbol": "ASX:MP1",
+   "name": "Megaport Ltd.",
+   "sector": "Technology Services",
+   "industry": "Data Processing Services",
+   "price": 12.09,
+   "change_pct": -14.13352272727273,
+   "high_52w": 23.2,
+   "high_52w_date": "2026-10-04",
+   "low_52w": 5.96214406,
+   "drawdown_pct": 47.89,
+   "drawdown_vs_6m_high_pct": 47.89,
+   "market_cap": 3346468322,
+   "revenue_fy": [
+    153083000,
+    195271000,
+    227060000,
+    312187000
+   ],
+   "revenue_yoy_pct": [
+    27.56,
+    16.28,
+    37.49
+   ],
+   "ebitda_fy": 43034000,
+   "ebitda_fy_hist": [
+    16774999.999999998,
+    41955000,
+    42819000,
+    43034000
+   ],
+   "eps_fy_hist": [
+    -0.0597,
+    0.0583,
+    -0.0018,
+    -0.2181
+   ],
+   "fy_end": "2026-06-30",
+   "next_earnings": "2027-02-18",
+   "perf": {
+    "W": -20.460526315789473,
+    "1M": -24.15307402760351,
+    "3M": -30.7163323782235,
+    "6M": -32.833333333333336,
+    "Y": 0.21530225696099872
+   },
+   "ladder": [
+    {
+     "t": "1Y",
+     "p": 12.064
+    },
+    {
+     "t": "6M",
+     "p": 18.0
+    },
+    {
+     "t": "3M",
+     "p": 17.45
+    },
+    {
+     "t": "1M",
+     "p": 15.94
+    },
+    {
+     "t": "1W",
+     "p": 15.2
+    },
+    {
+     "t": "Now",
+     "p": 12.09
     }
    ],
    "fragile": false,
@@ -4478,103 +3970,104 @@
    "fails": [
     {
      "rule": "drawdown",
-     "detail": "45.7% below high, needs 50% (4.3 pts short)"
+     "detail": "47.9% below high, needs 50% (2.1 pts short)"
     }
    ],
-   "tv_url": "https://www.tradingview.com/symbols/ASX-RPL/",
+   "tv_url": "https://www.tradingview.com/symbols/ASX-MP1/",
    "spark": [
-    3.01,
-    2.97,
-    3.23,
-    3.22,
-    3.31,
-    3.56,
-    3.52,
-    3.39,
-    3.05,
-    3.04,
-    2.95,
-    3.11,
-    3.11,
-    2.88,
-    2.47,
-    2.39,
-    2.45,
-    2.54,
-    2.54,
-    2.57,
-    2.37,
-    2.36,
-    2.63,
-    2.42,
-    2.52,
-    2.68,
-    2.52,
-    2.57,
-    2.91,
-    2.78,
-    3.09,
-    3.11,
-    2.97,
-    2.73,
-    2.78,
-    2.82,
-    2.89,
-    2.82,
-    2.59,
-    2.44,
-    2.34,
-    2.29,
-    2.31,
-    2.22,
-    2.18,
-    2.08,
-    2.01,
-    2.11,
-    2.18,
-    2.03,
-    1.825,
-    1.935,
-    2.01
+    12.5112,
+    11.7846,
+    12.0174,
+    11.5889,
+    11.207,
+    11.561,
+    11.1418,
+    11.5703,
+    10.5921,
+    10.0984,
+    10.1729,
+    7.4154,
+    7.7415,
+    7.3688,
+    6.9589,
+    6.9589,
+    6.549,
+    6.4279,
+    6.3907,
+    7.9837,
+    8.701,
+    8.3936,
+    9.409,
+    11.9895,
+    12.6043,
+    15.4736,
+    18.48,
+    19.29,
+    21.35,
+    20.29,
+    18.85,
+    19.95,
+    18.03,
+    18.96,
+    17.94,
+    19.92,
+    21.43,
+    17.46,
+    16.54,
+    17.13,
+    16.35,
+    18.85,
+    18.85,
+    22.28,
+    19.68,
+    15.93,
+    16.04,
+    17.71,
+    17.34,
+    17.97,
+    14.76,
+    15.03,
+    14.08,
+    12.09
    ],
    "has_bars": true,
-   "about": "Regal Partners Ltd. engages in the provision of investment management services.",
+   "about": "Megaport Ltd. engages in the provision of software-defined networking based elastic interconnection services.",
    "news": [
     {
-     "title": "Regal Partners Initiated at Outperform by Macquarie",
-     "source": "Dow Jones Newswires",
-     "published": 1794868800,
-     "url": "https://www.tradingview.com/news/DJN_DN20261116011318_20261116011318:0-regal-partners-initiated-at-outperform-by-macquarie/"
+     "title": "Australia Post says hack exposes data of 5 million customers",
+     "source": "Reuters",
+     "published": 1796727754,
+     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47J0KB:0-australia-post-says-hack-exposes-data-of-5-million-customers/"
     },
     {
-     "title": "Regal Partners Initiated with A$3.65/Share Price Target by Macquarie",
-     "source": "Dow Jones Newswires",
-     "published": 1794868800,
-     "url": "https://www.tradingview.com/news/DJN_DN20261116011318_20261116011322:0-regal-partners-initiated-with-a-3-65-share-price-target-by-macquarie/"
+     "title": "Australia's Megaport halts share trading after security incident at cloud computing platform",
+     "source": "Reuters",
+     "published": 1796703529,
+     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47J08F:0-australia-s-megaport-halts-share-trading-after-security-incident-at-cloud-computing-platform/"
     },
     {
-     "title": "Regal Partners Price Target Cut 5.9% to A$4.00/Share by Morgans",
-     "source": "Dow Jones Newswires",
-     "published": 1794781500,
-     "url": "https://www.tradingview.com/news/DJN_DN20261115000926_20261115000926:0-regal-partners-price-target-cut-5-9-to-a-4-00-share-by-morgans/"
+     "title": "Megaport Seeks Trading Halt Pending Announcement On Security Incident",
+     "source": "Reuters",
+     "published": 1796699336,
+     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47I1YC:0-megaport-seeks-trading-halt-pending-announcement-on-security-incident/"
     },
     {
-     "title": "Regal Partners Price Target Cut 22% to A$3.50/Share by Bell Potter",
-     "source": "Dow Jones Newswires",
-     "published": 1794781320,
-     "url": "https://www.tradingview.com/news/DJN_DN20261115000923_20261115000923:0-regal-partners-price-target-cut-22-to-a-3-50-share-by-bell-potter/"
+     "title": "Latitude.sh, Owned By Megaport, Says In X Post Aware Of Incident Affecting Platform",
+     "source": "Reuters",
+     "published": 1796698949,
+     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47I1YA:0-latitude-sh-owned-by-megaport-says-in-x-post-aware-of-incident-affecting-platform/"
     },
     {
-     "title": "Regal Partners Price Target Cut 13% to A$3.25/Share by Canaccord Genuity",
-     "source": "Dow Jones Newswires",
-     "published": 1794531060,
-     "url": "https://www.tradingview.com/news/DJN_DN20261112017409_20261112017409:0-regal-partners-price-target-cut-13-to-a-3-25-share-by-canaccord-genuity/"
+     "title": "ASX Says Trading In Megaport Securities Temporarily Paused",
+     "source": "Reuters",
+     "published": 1796696826,
+     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47I15I:0-asx-says-trading-in-megaport-securities-temporarily-paused/"
     },
     {
-     "title": "Regal Partners Price Target Cut 10% to A$4.40/Share by Barrenjoey",
-     "source": "Dow Jones Newswires",
-     "published": 1794474480,
-     "url": "https://www.tradingview.com/news/DJN_DN20261112003753_20261112003753:0-regal-partners-price-target-cut-10-to-a-4-40-share-by-barrenjoey/"
+     "title": "Weekly Wrap: Resources And Banks Lift ASX As Small Caps Outperform",
+     "source": "Small Caps",
+     "published": 1796369956,
+     "url": "https://smallcaps.com.au/article/weekly-wrap-2026-12-04-47029a3f-fc27-429f-b22c-6019308b4760"
     }
    ]
   },
@@ -4584,14 +4077,14 @@
    "name": "SKS Technologies Group Limited",
    "sector": "Electronic Technology",
    "industry": "Electronic Equipment/Instruments",
-   "price": 6.3,
-   "change_pct": 4.4776119402985,
+   "price": 6.09,
+   "change_pct": -3.3333333333333326,
    "high_52w": 11.55,
    "high_52w_date": "2026-10-05",
    "low_52w": 3.31,
-   "drawdown_pct": 45.45,
-   "drawdown_vs_6m_high_pct": 45.45,
-   "market_cap": 696135029,
+   "drawdown_pct": 47.27,
+   "drawdown_vs_6m_high_pct": 47.27,
+   "market_cap": 727305250,
    "revenue_fy": [
     83268128,
     136309155,
@@ -4619,24 +4112,24 @@
    "fy_end": "2026-06-30",
    "next_earnings": "2027-02-23",
    "perf": {
-    "W": 18.198874296435267,
-    "1M": 23.772102161100197,
-    "3M": -22.604422604422613,
-    "6M": -25.355450236966824,
-    "Y": 53.658536585365866
+    "W": 9.72972972972973,
+    "1M": 19.64636542239686,
+    "3M": -22.617534942820843,
+    "6M": -24.814814814814813,
+    "Y": 41.95804195804195
    },
    "ladder": [
     {
      "t": "1Y",
-     "p": 4.1
+     "p": 4.29
     },
     {
      "t": "6M",
-     "p": 8.44
+     "p": 8.1
     },
     {
      "t": "3M",
-     "p": 8.14
+     "p": 7.87
     },
     {
      "t": "1M",
@@ -4644,11 +4137,11 @@
     },
     {
      "t": "1W",
-     "p": 5.33
+     "p": 5.55
     },
     {
      "t": "Now",
-     "p": 6.3
+     "p": 6.09
     }
    ],
    "fragile": false,
@@ -4656,7 +4149,7 @@
    "fails": [
     {
      "rule": "drawdown",
-     "detail": "45.5% below high, needs 50% (4.5 pts short)"
+     "detail": "47.3% below high, needs 50% (2.7 pts short)"
     }
    ],
    "tv_url": "https://www.tradingview.com/symbols/ASX-SKS/",
@@ -4713,7 +4206,8 @@
     5.59,
     5.27,
     5.46,
-    6.3
+    6.3,
+    6.09
    ],
    "has_bars": true,
    "about": "SKS Technologies Group Ltd. engages in the development and distribution of technology products.",
@@ -4757,76 +4251,255 @@
    ]
   },
   {
-   "ticker": "CBO",
-   "symbol": "ASX:CBO",
-   "name": "Cobram Estate Olives Ltd.",
-   "sector": "Process Industries",
-   "industry": "Agricultural Commodities/Milling",
-   "price": 2.47,
-   "change_pct": -1.1999999999999922,
-   "high_52w": 4.44,
-   "high_52w_date": "2026-06-29",
-   "low_52w": 2.38,
-   "drawdown_pct": 44.37,
-   "drawdown_vs_6m_high_pct": 44.37,
-   "market_cap": 1201042099,
+   "ticker": "CAT",
+   "symbol": "ASX:CAT",
+   "name": "Catapult Sports Ltd.",
+   "sector": "Electronic Technology",
+   "industry": "Electronic Equipment/Instruments",
+   "price": 2.46,
+   "change_pct": -1.6000000000000014,
+   "high_52w": 4.64,
+   "high_52w_date": "2025-12-09",
+   "low_52w": 2.43,
+   "drawdown_pct": 46.98,
+   "drawdown_vs_6m_high_pct": 36.92,
+   "market_cap": 773017731,
    "revenue_fy": [
-    168954000,
-    227777000,
-    241659000,
-    268943000
+    123380949.169184,
+    152059668.658023,
+    178700807.876793,
+    212993971.755483
    ],
    "revenue_yoy_pct": [
-    34.82,
-    6.09,
-    11.29
+    23.24,
+    17.52,
+    19.19
    ],
-   "ebitda_fy": 16329999.999999998,
+   "ebitda_fy": 23525400,
    "ebitda_fy_hist": [
-    -6001000,
-    22585000,
-    24274000,
-    16329999.999999998
+    -17543310,
+    13698500,
+    28717640,
+    23525400
    ],
    "eps_fy_hist": [
-    0.0186,
-    0.0445,
-    0.1186,
-    -0.0091
+    -0.1964,
+    -0.1059,
+    -0.0524,
+    -0.1346
    ],
-   "fy_end": "2026-06-30",
-   "next_earnings": "2027-02-19",
+   "fy_end": "2026-03-31",
+   "next_earnings": "2027-05-26",
    "perf": {
-    "W": -1.1999999999999922,
-    "1M": -9.523809523809517,
-    "3M": -16.554054054054046,
-    "6M": -38.24999999999999,
-    "Y": -19.01639344262294
+    "W": -11.191335740072205,
+    "1M": -32.231404958677686,
+    "3M": -19.869706840390876,
+    "6M": -21.904761904761905,
+    "Y": -45.934065934065934
    },
    "ladder": [
     {
      "t": "1Y",
-     "p": 3.05
+     "p": 4.55
     },
     {
      "t": "6M",
-     "p": 4.0
+     "p": 3.15
     },
     {
      "t": "3M",
-     "p": 2.96
+     "p": 3.07
     },
     {
      "t": "1M",
-     "p": 2.73
+     "p": 3.63
     },
     {
      "t": "1W",
-     "p": 2.5
+     "p": 2.77
     },
     {
      "t": "Now",
-     "p": 2.47
+     "p": 2.46
+    }
+   ],
+   "fragile": true,
+   "status": "Borderline",
+   "fails": [
+    {
+     "rule": "drawdown",
+     "detail": "47.0% below high, needs 50% (3.0 pts short)"
+    }
+   ],
+   "tv_url": "https://www.tradingview.com/symbols/ASX-CAT/",
+   "spark": [
+    4.71,
+    4.24,
+    4.3,
+    4.17,
+    4.14,
+    4.41,
+    3.94,
+    3.86,
+    3.53,
+    3.48,
+    3.49,
+    3.4,
+    3.53,
+    3.72,
+    3.36,
+    3.33,
+    2.99,
+    3.22,
+    3.0,
+    3.28,
+    3.4,
+    3.37,
+    3.34,
+    2.9,
+    3.35,
+    3.71,
+    3.65,
+    3.15,
+    2.95,
+    2.97,
+    3.1,
+    3.33,
+    3.35,
+    3.52,
+    3.31,
+    3.58,
+    3.6,
+    3.53,
+    3.23,
+    3.19,
+    2.9,
+    2.95,
+    3.15,
+    3.31,
+    3.19,
+    3.11,
+    3.26,
+    3.39,
+    3.76,
+    3.62,
+    2.64,
+    2.8,
+    2.5,
+    2.46
+   ],
+   "has_bars": true,
+   "about": "Catapult Sports Ltd. engages in the development and supply of wearable athlete tracking and analytics solutions.",
+   "news": [
+    {
+     "title": "CAT: Scaled athlete data supports an illustrative path to US$1B+ ACV and 30% margin at scale",
+     "source": "Quartr",
+     "published": 1796079189,
+     "url": "https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4945052:0-cat-scaled-athlete-data-supports-an-illustrative-path-to-us-1b-acv-and-30-margin-at-scale/"
+    },
+    {
+     "title": "CAT: A widening data-and-platform moat underpins a path to ~$1B in ACV",
+     "source": "Quartr",
+     "published": 1795998433,
+     "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4957033:0-cat-a-widening-data-and-platform-moat-underpins-a-path-to-1b-in-acv/"
+    },
+    {
+     "title": "CAT: A scaled sports SaaS platform pairs 95% recurring revenue with 28% FY26 ACV growth",
+     "source": "Quartr",
+     "published": 1795638280,
+     "url": "https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4954294:0-cat-a-scaled-sports-saas-platform-pairs-95-recurring-revenue-with-28-fy26-acv-growth/"
+    },
+    {
+     "title": "Catapult's Bull Wants Demonstration of Opportunity \u2014 Market Talk",
+     "source": "Dow Jones Newswires",
+     "published": 1795393440,
+     "url": "https://www.tradingview.com/news/DJN_DN20261122001801:0-catapult-s-bull-wants-demonstration-of-opportunity-market-talk/"
+    },
+    {
+     "title": "Catapult Sports Target Price Cut 3.8% to A$5.00/Share by Morgan Stanley>CAT.AU",
+     "source": "Dow Jones Newswires",
+     "published": 1795390980,
+     "url": "https://www.tradingview.com/news/DJN_DN20261122001749_20261122001749:0-catapult-sports-target-price-cut-3-8-to-a-5-00-share-by-morgan-stanley-cat-au/"
+    },
+    {
+     "title": "Catapult Sports Price Target Cut 6.5% to A$5.05/Share by Morgans",
+     "source": "Dow Jones Newswires",
+     "published": 1795041360,
+     "url": "https://www.tradingview.com/news/DJN_DN20261118009309_20261118009309:0-catapult-sports-price-target-cut-6-5-to-a-5-05-share-by-morgans/"
+    }
+   ]
+  },
+  {
+   "ticker": "SLC",
+   "symbol": "ASX:SLC",
+   "name": "Superloop Ltd.",
+   "sector": "Industrial Services",
+   "industry": "Engineering & Construction",
+   "price": 2.06,
+   "change_pct": 1.980198019801982,
+   "high_52w": 3.87,
+   "high_52w_date": "2026-06-02",
+   "low_52w": 1.99,
+   "drawdown_pct": 46.77,
+   "drawdown_vs_6m_high_pct": 44.32,
+   "market_cap": 1044716644.0000001,
+   "revenue_fy": [
+    322174000,
+    416625000,
+    546464000,
+    664304000
+   ],
+   "revenue_yoy_pct": [
+    29.32,
+    31.16,
+    21.56
+   ],
+   "ebitda_fy": 107008000,
+   "ebitda_fy_hist": [
+    28978000,
+    45723000,
+    80041000,
+    107008000
+   ],
+   "eps_fy_hist": [
+    -0.0901,
+    -0.0308,
+    0.0024,
+    0.0341
+   ],
+   "fy_end": "2026-06-30",
+   "next_earnings": "2027-02-23",
+   "perf": {
+    "W": -3.738317757009349,
+    "1M": -26.950354609929068,
+    "3M": -23.134328358208958,
+    "6M": -44.77211796246649,
+    "Y": -21.37404580152672
+   },
+   "ladder": [
+    {
+     "t": "1Y",
+     "p": 2.62
+    },
+    {
+     "t": "6M",
+     "p": 3.73
+    },
+    {
+     "t": "3M",
+     "p": 2.68
+    },
+    {
+     "t": "1M",
+     "p": 2.82
+    },
+    {
+     "t": "1W",
+     "p": 2.14
+    },
+    {
+     "t": "Now",
+     "p": 2.06
     }
    ],
    "fragile": false,
@@ -4834,103 +4507,462 @@
    "fails": [
     {
      "rule": "drawdown",
-     "detail": "44.4% below high, needs 50% (5.6 pts short)"
+     "detail": "46.8% below high, needs 50% (3.2 pts short)"
     }
    ],
-   "tv_url": "https://www.tradingview.com/symbols/ASX-CBO/",
+   "tv_url": "https://www.tradingview.com/symbols/ASX-SLC/",
    "spark": [
-    2.89,
-    2.89,
-    2.94,
-    3.95,
-    3.88,
-    3.81,
-    3.68,
-    3.9,
-    3.77,
-    3.42,
-    3.19,
-    3.18,
-    2.98,
-    2.97,
-    3.03,
-    3.24,
-    3.27,
+    2.68,
+    2.53,
+    2.56,
+    2.53,
+    2.45,
+    2.45,
+    2.37,
+    2.42,
+    2.36,
+    2.33,
+    2.4,
+    2.73,
+    2.93,
+    2.86,
+    3.1,
+    3.17,
+    3.21,
+    3.12,
+    3.23,
+    3.4,
+    3.35,
     3.45,
-    3.6,
-    3.53,
-    3.72,
-    3.91,
-    3.72,
-    4.07,
-    3.96,
-    4.03,
-    3.97,
-    3.89,
-    3.79,
-    4.07,
-    4.0,
-    3.55,
-    3.25,
-    3.25,
-    3.28,
-    3.53,
+    3.45,
     3.51,
-    3.29,
-    2.89,
+    3.47,
+    3.5,
+    3.57,
+    3.62,
+    3.41,
+    3.28,
+    3.09,
+    3.1,
+    3.11,
+    3.04,
+    3.15,
+    3.19,
+    3.16,
     2.97,
-    2.87,
-    2.82,
-    2.78,
-    2.83,
-    2.94,
+    2.88,
+    2.74,
+    2.73,
+    2.7,
+    2.51,
+    2.54,
+    2.46,
+    2.64,
+    2.69,
+    2.74,
     2.75,
-    2.56,
-    2.71,
-    2.77,
-    2.62,
-    2.56,
-    2.44,
-    2.47
+    2.55,
+    2.21,
+    2.08,
+    2.02,
+    2.06
    ],
    "has_bars": true,
-   "about": "Cobram Estate Olives Ltd. engages in farming olives and producing olive oil.",
+   "about": "Superloop Ltd. engages in the provision of connectivity services in the Asia Pacific region.",
    "news": [
     {
-     "title": "Cobram Estate Olives Price Target Cut 2.8% to A$3.48/Share by Ord Minnett",
+     "title": "SLC: Profitability surged as SuperCharge29 targets over AUD 1bn revenue by FY2029",
+     "source": "Quartr",
+     "published": 1795064458,
+     "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4697625:0-slc-profitability-surged-as-supercharge29-targets-over-aud-1bn-revenue-by-fy2029/"
+    },
+    {
+     "title": "SLC: FY26 growth and FY27 guidance support ambitious, non-guidance FY29 targets",
+     "source": "Quartr",
+     "published": 1795043882,
+     "url": "https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4328341:0-slc-fy26-growth-and-fy27-guidance-support-ambitious-non-guidance-fy29-targets/"
+    },
+    {
+     "title": "Weekly Wrap: Financials Cushion ASX As Small Caps And Miners Fall",
+     "source": "Small Caps",
+     "published": 1794564093,
+     "url": "https://smallcaps.com.au/article/weekly-wrap-2026-11-13-5a448530-7f72-4575-8407-9efae2f1f140"
+    },
+    {
+     "title": "Superloop Price Target Cut 6% to A$3.90/Share by UBS",
      "source": "Dow Jones Newswires",
-     "published": 1793653680,
-     "url": "https://www.tradingview.com/news/DJN_DN20261102009372_20261102009372:0-cobram-estate-olives-price-target-cut-2-8-to-a-3-48-share-by-ord-minnett/"
+     "published": 1794436920,
+     "url": "https://www.tradingview.com/news/DJN_DN20261111009012_20261111009012:0-superloop-price-target-cut-6-to-a-3-90-share-by-ubs/"
     },
     {
-     "title": "CBO: COR integration and U.S. expansion underpin materially higher FY27 EBITDA expectations",
-     "source": "Quartr",
-     "published": 1793336110,
-     "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4389584:0-cbo-cor-integration-and-u-s-expansion-underpin-materially-higher-fy27-ebitda-expectations/"
+     "title": "Superloop Price Target Cut 0.3% to A$2.96/Share by Ord Minnett",
+     "source": "Dow Jones Newswires",
+     "published": 1794371580,
+     "url": "https://www.tradingview.com/news/DJN_DN20261110013989_20261110013989:0-superloop-price-target-cut-0-3-to-a-2-96-share-by-ord-minnett/"
     },
     {
-     "title": "Cobram Estate Olives Expects Group Earnings To Increase Materially In FY2027",
+     "title": "Superloop Adds Bull After Sustained Share-Price Weakness \u2014 Market Talk",
+     "source": "Dow Jones Newswires",
+     "published": 1794350040,
+     "url": "https://www.tradingview.com/news/DJN_DN20261110012989:0-superloop-adds-bull-after-sustained-share-price-weakness-market-talk/"
+    }
+   ]
+  },
+  {
+   "ticker": "CSC",
+   "symbol": "ASX:CSC",
+   "name": "Capstone Copper Corp. Shs Chess Depository Interests Repr 1 Sh",
+   "sector": "Non-Energy Minerals",
+   "industry": "Other Metals/Minerals",
+   "price": 9.79,
+   "change_pct": 2.620545073375262,
+   "high_52w": 17.83,
+   "high_52w_date": "2026-01-29",
+   "low_52w": 8.45,
+   "drawdown_pct": 45.09,
+   "drawdown_vs_6m_high_pct": 41.67,
+   "market_cap": 7350959983.321985,
+   "revenue_fy": [
+    1869542597.52742,
+    2027086313.9482799,
+    2424537116.3375497,
+    3659802153.51338
+   ],
+   "revenue_yoy_pct": [
+    8.43,
+    19.61,
+    50.95
+   ],
+   "ebitda_fy": 1517530170,
+   "ebitda_fy_hist": [
+    455522350,
+    321881500,
+    743993060,
+    1517530170
+   ],
+   "eps_fy_hist": [
+    0.2818,
+    -0.2209,
+    0.1674,
+    0.6425
+   ],
+   "fy_end": "2025-12-31",
+   "next_earnings": "2027-02-25",
+   "perf": {
+    "W": 5.155746509129953,
+    "1M": -11.482820976491874,
+    "3M": -39.003115264797515,
+    "6M": -25.26717557251909,
+    "Y": -32.01388888888889
+   },
+   "ladder": [
+    {
+     "t": "1Y",
+     "p": 14.4
+    },
+    {
+     "t": "6M",
+     "p": 13.1
+    },
+    {
+     "t": "3M",
+     "p": 16.05
+    },
+    {
+     "t": "1M",
+     "p": 11.06
+    },
+    {
+     "t": "1W",
+     "p": 9.31
+    },
+    {
+     "t": "Now",
+     "p": 9.79
+    }
+   ],
+   "fragile": false,
+   "status": "Borderline",
+   "fails": [
+    {
+     "rule": "drawdown",
+     "detail": "45.1% below high, needs 50% (4.9 pts short)"
+    }
+   ],
+   "tv_url": "https://www.tradingview.com/symbols/ASX-CSC/",
+   "spark": [
+    14.44,
+    14.7,
+    14.76,
+    15.52,
+    15.13,
+    14.96,
+    15.54,
+    14.95,
+    15.92,
+    16.02,
+    16.13,
+    14.12,
+    14.47,
+    11.53,
+    11.51,
+    9.6,
+    10.27,
+    11.0,
+    11.9,
+    12.97,
+    11.92,
+    11.61,
+    13.02,
+    13.03,
+    13.95,
+    15.18,
+    14.87,
+    15.72,
+    14.89,
+    13.26,
+    13.25,
+    13.06,
+    12.44,
+    13.37,
+    13.63,
+    15.55,
+    15.57,
+    16.2,
+    16.24,
+    15.0,
+    14.08,
+    14.55,
+    14.11,
+    14.48,
+    13.91,
+    12.63,
+    11.45,
+    11.27,
+    11.52,
+    10.44,
+    8.9,
+    9.3,
+    9.54,
+    9.79
+   ],
+   "has_bars": true,
+   "about": "Capstone Copper Corp. is an exploration company that engages in copper mining.",
+   "news": [
+    {
+     "title": "Capstone Copper Corp. (CS) Returns Pinto Valley to Normal Operations",
+     "source": "TradingView",
+     "published": 1796731200,
+     "url": "https://www.tradingview.com/news/tradingview:2cb5dcfe2f374:0-capstone-copper-corp-cs-returns-pinto-valley-to-normal-operations/"
+    },
+    {
+     "title": "Capstone Copper Returns to Normal Operations at Pinto Valley",
+     "source": "BusinessWire",
+     "published": 1796731200,
+     "url": "https://www.tradingview.com/news/business_wire:38c6379a4d1ab:0-capstone-copper-returns-to-normal-operations-at-pinto-valley/"
+    },
+    {
+     "title": "Better than Warren Buffett? The investing strategy you were never taught (but should have!)",
+     "source": "Market Index",
+     "published": 1796250618,
+     "url": "https://www.marketindex.com.au/news/better-than-warren-buffett-the-investing-strategy-you-were-never-taught-but-should-have"
+    },
+    {
+     "title": "Capstone Copper Announces Exploration Results Across Chile",
      "source": "Reuters",
-     "published": 1793322163,
-     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN46F35N:0-cobram-estate-olives-expects-group-earnings-to-increase-materially-in-fy2027/"
+     "published": 1796076294,
+     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUA3ZFF7Q:0-capstone-copper-announces-exploration-results-across-chile/"
     },
     {
-     "title": "CBO: FY26 earnings fell, while COR integration and FY27 growth plans anchor the outlook",
-     "source": "Quartr",
-     "published": 1793315084,
-     "url": "https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4265818:0-cbo-fy26-earnings-fell-while-cor-integration-and-fy27-growth-plans-anchor-the-outlook/"
+     "title": "Capstone Copper Announces Exploration Results Across Chile",
+     "source": "BusinessWire",
+     "published": 1796076000,
+     "url": "https://www.tradingview.com/news/business_wire:bfbc517471086:0-capstone-copper-announces-exploration-results-across-chile/"
     },
     {
-     "title": "CBO: COR acquisition boosts U.S. scale; FY 2027 EBITDA set for strong growth as synergies materialize",
-     "source": "Quartr",
-     "published": 1787911559,
-     "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4098439:0-cbo-cor-acquisition-boosts-u-s-scale-fy-2027-ebitda-set-for-strong-growth-as-synergies-materialize/"
+     "title": "Capstone Copper Corp. (CS) Reports Exploration Supports Resource Growth Potential",
+     "source": "TradingView",
+     "published": 1796076000,
+     "url": "https://www.tradingview.com/news/tradingview:68bf06980e405:0-capstone-copper-corp-cs-reports-exploration-supports-resource-growth-potential/"
+    }
+   ]
+  },
+  {
+   "ticker": "RPL",
+   "symbol": "ASX:RPL",
+   "name": "Regal Partners Limited",
+   "sector": "Finance",
+   "industry": "Investment Managers",
+   "price": 2.04,
+   "change_pct": 1.4925373134328483,
+   "high_52w": 3.7,
+   "high_52w_date": "2026-01-11",
+   "low_52w": 1.79,
+   "drawdown_pct": 44.86,
+   "drawdown_vs_6m_high_pct": 36.84,
+   "market_cap": 836507980,
+   "revenue_fy": [
+    84177000,
+    104451000,
+    253196000,
+    369026000
+   ],
+   "revenue_yoy_pct": [
+    24.08,
+    142.41,
+    45.75
+   ],
+   "ebitda_fy": 199014000,
+   "ebitda_fy_hist": [
+    25024000,
+    25640000,
+    119833000,
+    199014000
+   ],
+   "eps_fy_hist": [
+    0.0747,
+    0.0063,
+    0.2244,
+    0.3713
+   ],
+   "fy_end": "2025-12-31",
+   "next_earnings": "2027-02-25",
+   "perf": {
+    "W": 4.615384615384619,
+    "1M": -5.55555555555556,
+    "3M": -15.70247933884297,
+    "6M": -17.408906882591097,
+    "Y": -30.13698630136986
+   },
+   "ladder": [
+    {
+     "t": "1Y",
+     "p": 2.92
     },
     {
-     "title": "CBO: COR acquisition drove US growth, but higher costs and warrant expenses led to a net loss",
-     "source": "Quartr",
-     "published": 1787873960,
-     "url": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:3686264:0-cbo-cor-acquisition-drove-us-growth-but-higher-costs-and-warrant-expenses-led-to-a-net-loss/"
+     "t": "6M",
+     "p": 2.47
+    },
+    {
+     "t": "3M",
+     "p": 2.42
+    },
+    {
+     "t": "1M",
+     "p": 2.16
+    },
+    {
+     "t": "1W",
+     "p": 1.95
+    },
+    {
+     "t": "Now",
+     "p": 2.04
+    }
+   ],
+   "fragile": false,
+   "status": "Borderline",
+   "fails": [
+    {
+     "rule": "drawdown",
+     "detail": "44.9% below high, needs 50% (5.1 pts short)"
+    }
+   ],
+   "tv_url": "https://www.tradingview.com/symbols/ASX-RPL/",
+   "spark": [
+    3.01,
+    2.97,
+    3.23,
+    3.22,
+    3.31,
+    3.56,
+    3.52,
+    3.39,
+    3.05,
+    3.04,
+    2.95,
+    3.11,
+    3.11,
+    2.88,
+    2.47,
+    2.39,
+    2.45,
+    2.54,
+    2.54,
+    2.57,
+    2.37,
+    2.36,
+    2.63,
+    2.42,
+    2.52,
+    2.68,
+    2.52,
+    2.57,
+    2.91,
+    2.78,
+    3.09,
+    3.11,
+    2.97,
+    2.73,
+    2.78,
+    2.82,
+    2.89,
+    2.82,
+    2.59,
+    2.44,
+    2.34,
+    2.29,
+    2.31,
+    2.22,
+    2.18,
+    2.08,
+    2.01,
+    2.11,
+    2.18,
+    2.03,
+    1.825,
+    1.935,
+    2.01,
+    2.04
+   ],
+   "has_bars": true,
+   "about": "Regal Partners Ltd. engages in the provision of investment management services.",
+   "news": [
+    {
+     "title": "Regal Partners Initiated at Outperform by Macquarie",
+     "source": "Dow Jones Newswires",
+     "published": 1794868800,
+     "url": "https://www.tradingview.com/news/DJN_DN20261116011318_20261116011318:0-regal-partners-initiated-at-outperform-by-macquarie/"
+    },
+    {
+     "title": "Regal Partners Initiated with A$3.65/Share Price Target by Macquarie",
+     "source": "Dow Jones Newswires",
+     "published": 1794868800,
+     "url": "https://www.tradingview.com/news/DJN_DN20261116011318_20261116011322:0-regal-partners-initiated-with-a-3-65-share-price-target-by-macquarie/"
+    },
+    {
+     "title": "Regal Partners Price Target Cut 5.9% to A$4.00/Share by Morgans",
+     "source": "Dow Jones Newswires",
+     "published": 1794781500,
+     "url": "https://www.tradingview.com/news/DJN_DN20261115000926_20261115000926:0-regal-partners-price-target-cut-5-9-to-a-4-00-share-by-morgans/"
+    },
+    {
+     "title": "Regal Partners Price Target Cut 22% to A$3.50/Share by Bell Potter",
+     "source": "Dow Jones Newswires",
+     "published": 1794781320,
+     "url": "https://www.tradingview.com/news/DJN_DN20261115000923_20261115000923:0-regal-partners-price-target-cut-22-to-a-3-50-share-by-bell-potter/"
+    },
+    {
+     "title": "Regal Partners Price Target Cut 13% to A$3.25/Share by Canaccord Genuity",
+     "source": "Dow Jones Newswires",
+     "published": 1794531060,
+     "url": "https://www.tradingview.com/news/DJN_DN20261112017409_20261112017409:0-regal-partners-price-target-cut-13-to-a-3-25-share-by-canaccord-genuity/"
+    },
+    {
+     "title": "Regal Partners Price Target Cut 10% to A$4.40/Share by Barrenjoey",
+     "source": "Dow Jones Newswires",
+     "published": 1794474480,
+     "url": "https://www.tradingview.com/news/DJN_DN20261112003753_20261112003753:0-regal-partners-price-target-cut-10-to-a-4-40-share-by-barrenjoey/"
     }
    ]
   },
@@ -4940,14 +4972,14 @@
    "name": "Amplitude Energy Limited",
    "sector": "Energy Minerals",
    "industry": "Integrated Oil",
-   "price": 1.875,
-   "change_pct": 9.329446064139937,
+   "price": 1.86,
+   "change_pct": -0.7999999999999948,
    "high_52w": 3.3,
    "high_52w_date": "2026-02-01",
    "low_52w": 1.24,
-   "drawdown_pct": 43.18,
-   "drawdown_vs_6m_high_pct": 4.58,
-   "market_cap": 514295596.00000006,
+   "drawdown_pct": 43.64,
+   "drawdown_vs_6m_high_pct": 5.34,
+   "market_cap": 562276554,
    "revenue_fy": [
     196945000,
     219047000,
@@ -4975,16 +5007,16 @@
    "fy_end": "2026-06-30",
    "next_earnings": "2027-03-01",
    "perf": {
-    "W": 13.636363636363642,
-    "1M": 5.337078651685391,
-    "3M": 9.011627906976747,
-    "6M": 25,
-    "Y": -34.21052631578948
+    "W": 15.887850467289727,
+    "1M": 4.494382022471914,
+    "3M": -4.123711340206178,
+    "6M": 24.000000000000004,
+    "Y": -35.86206896551724
    },
    "ladder": [
     {
      "t": "1Y",
-     "p": 2.85
+     "p": 2.9
     },
     {
      "t": "6M",
@@ -4992,7 +5024,7 @@
     },
     {
      "t": "3M",
-     "p": 1.72
+     "p": 1.94
     },
     {
      "t": "1M",
@@ -5000,11 +5032,11 @@
     },
     {
      "t": "1W",
-     "p": 1.65
+     "p": 1.605
     },
     {
      "t": "Now",
-     "p": 1.875
+     "p": 1.86
     }
    ],
    "fragile": false,
@@ -5012,7 +5044,7 @@
    "fails": [
     {
      "rule": "drawdown",
-     "detail": "43.2% below high, needs 50% (6.8 pts short)"
+     "detail": "43.6% below high, needs 50% (6.4 pts short)"
     }
    ],
    "tv_url": "https://www.tradingview.com/symbols/ASX-AEL/",
@@ -5069,7 +5101,8 @@
     1.715,
     1.55,
     1.605,
-    1.875
+    1.875,
+    1.86
    ],
    "has_bars": true,
    "about": "Amplitude Energy Ltd.is an oil and gas exploration and development company.",
@@ -5119,13 +5152,13 @@
    "sector": "Technology Services",
    "industry": "Data Processing Services",
    "price": 9.54,
-   "change_pct": -1.750772399588071,
+   "change_pct": 0,
    "high_52w": 16.78,
    "high_52w_date": "2026-06-02",
    "low_52w": 5.07,
    "drawdown_pct": 43.15,
    "drawdown_vs_6m_high_pct": 38.23,
-   "market_cap": 7377199791,
+   "market_cap": 7248041756,
    "revenue_fy": [
     362369000,
     404337000,
@@ -5153,24 +5186,24 @@
    "fy_end": "2026-06-30",
    "next_earnings": "2027-03-02",
    "perf": {
-    "W": -0.10471204188483312,
+    "W": -2.6530612244898117,
     "1M": 1.4893617021276466,
-    "3M": -24.822695035461,
-    "6M": -37.64705882352942,
-    "Y": -33.21210700680607
+    "3M": -23.557692307692317,
+    "6M": -35.97315436241612,
+    "Y": -30.938476607037764
    },
    "ladder": [
     {
      "t": "1Y",
-     "p": 14.284
+     "p": 13.8138
     },
     {
      "t": "6M",
-     "p": 15.3
+     "p": 14.9
     },
     {
      "t": "3M",
-     "p": 12.69
+     "p": 12.48
     },
     {
      "t": "1M",
@@ -5178,7 +5211,7 @@
     },
     {
      "t": "1W",
-     "p": 9.55
+     "p": 9.8
     },
     {
      "t": "Now",
@@ -5247,6 +5280,7 @@
     9.82,
     9.0,
     9.78,
+    9.54,
     9.54
    ],
    "has_bars": true,
@@ -5289,193 +5323,16 @@
      "url": "https://www.tradingview.com/news/DJN_DN20261119011308:0-nextdc-s-bull-unsurprised-by-site-sale-market-talk/"
     }
    ]
-  },
-  {
-   "ticker": "PNR",
-   "symbol": "ASX:PNR",
-   "name": "Pantoro Gold Limited",
-   "sector": "Non-Energy Minerals",
-   "industry": "Precious Metals",
-   "price": 3.44,
-   "change_pct": 4.559270516717322,
-   "high_52w": 5.98,
-   "high_52w_date": "2026-03-01",
-   "low_52w": 1.715,
-   "drawdown_pct": 42.47,
-   "drawdown_vs_6m_high_pct": 3.78,
-   "market_cap": 1271224639,
-   "revenue_fy": [
-    98544119,
-    229431930,
-    357302451,
-    480744029
-   ],
-   "revenue_yoy_pct": [
-    132.82,
-    55.73,
-    34.55
-   ],
-   "ebitda_fy": 266924800,
-   "ebitda_fy_hist": [
-    -28759280,
-    22805520,
-    184463800,
-    266924800
-   ],
-   "eps_fy_hist": [
-    -0.6234,
-    -0.1593,
-    0.148,
-    0.2876
-   ],
-   "fy_end": "2026-06-30",
-   "next_earnings": "2027-03-15",
-   "perf": {
-    "W": 8.517350157728707,
-    "1M": 7.499999999999993,
-    "3M": 25.54744525547444,
-    "6M": 37.6,
-    "Y": -24.726477024070025
-   },
-   "ladder": [
-    {
-     "t": "1Y",
-     "p": 4.57
-    },
-    {
-     "t": "6M",
-     "p": 2.5
-    },
-    {
-     "t": "3M",
-     "p": 2.74
-    },
-    {
-     "t": "1M",
-     "p": 3.2
-    },
-    {
-     "t": "1W",
-     "p": 3.17
-    },
-    {
-     "t": "Now",
-     "p": 3.44
-    }
-   ],
-   "fragile": false,
-   "status": "Borderline",
-   "fails": [
-    {
-     "rule": "drawdown",
-     "detail": "42.5% below high, needs 50% (7.5 pts short)"
-    }
-   ],
-   "tv_url": "https://www.tradingview.com/symbols/ASX-PNR/",
-   "spark": [
-    4.77,
-    4.71,
-    5.01,
-    5.08,
-    5.24,
-    5.25,
-    5.44,
-    5.4,
-    4.77,
-    4.8,
-    4.98,
-    5.31,
-    5.89,
-    4.89,
-    3.41,
-    3.09,
-    3.18,
-    3.5,
-    3.72,
-    3.82,
-    3.81,
-    3.21,
-    3.41,
-    3.11,
-    3.26,
-    3.04,
-    2.64,
-    2.74,
-    2.79,
-    2.44,
-    2.39,
-    2.03,
-    1.995,
-    2.13,
-    2.02,
-    2.58,
-    2.51,
-    2.59,
-    2.71,
-    2.72,
-    2.62,
-    2.87,
-    2.85,
-    2.89,
-    3.01,
-    2.88,
-    2.74,
-    2.79,
-    3.28,
-    3.25,
-    2.98,
-    3.21,
-    3.44
-   ],
-   "has_bars": true,
-   "about": "Pantoro Gold Ltd. engages in the exploration and processing of gold mining.",
-   "news": [
-    {
-     "title": "Pantoro Gold Target Price Cut 2.1% to A$4.60/Share by UBS>PNR.AU",
-     "source": "Dow Jones Newswires",
-     "published": 1796169120,
-     "url": "https://www.tradingview.com/news/DJN_DN20261201009636_20261201009636:0-pantoro-gold-target-price-cut-2-1-to-a-4-60-share-by-ubs-pnr-au/"
-    },
-    {
-     "title": "PNR: A debt-free balance sheet backs expanded Norseman development and a 200,000 oz/year ambition",
-     "source": "Quartr",
-     "published": 1795489456,
-     "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4789535:0-pnr-a-debt-free-balance-sheet-backs-expanded-norseman-development-and-a-200-000-oz-year-ambition/"
-    },
-    {
-     "title": "Market Might Be Underestimating Some Australian Gold Miners \u2014 Market Talk",
-     "source": "Dow Jones Newswires",
-     "published": 1794961620,
-     "url": "https://www.tradingview.com/news/DJN_DN20261117009910:0-market-might-be-underestimating-some-australian-gold-miners-market-talk/"
-    },
-    {
-     "title": "Pantoro Gold Initiated at Outperform by BMO Capital Markets",
-     "source": "Dow Jones Newswires",
-     "published": 1793591040,
-     "url": "https://www.tradingview.com/news/DJN_DN20261101001487_20261101001487:0-pantoro-gold-initiated-at-outperform-by-bmo-capital-markets/"
-    },
-    {
-     "title": "Pantoro Gold Initiated with A$4.00/Share Price Target by BMO Capital Markets",
-     "source": "Dow Jones Newswires",
-     "published": 1793591040,
-     "url": "https://www.tradingview.com/news/DJN_DN20261101001487_20261101001488:0-pantoro-gold-initiated-with-a-4-00-share-price-target-by-bmo-capital-markets/"
-    },
-    {
-     "title": "Pantoro Gold Target Price Raised 8.9% to A$2.45/Share by Bell Potter>PNR.AU",
-     "source": "Dow Jones Newswires",
-     "published": 1793057820,
-     "url": "https://www.tradingview.com/news/DJN_DN20261026010164_20261026010164:0-pantoro-gold-target-price-raised-8-9-to-a-2-45-share-by-bell-potter-pnr-au/"
-    }
-   ]
   }
  ],
  "changes": {
-  "since": "2026-12-05T13:26:13+00:00",
+  "since": "2026-12-07T20:57:56+00:00",
   "added": [
-   "ZIP"
+   "RYM"
   ],
   "removed": [
-   "RYM"
+   "CYL",
+   "ZIP"
   ]
  }
 }

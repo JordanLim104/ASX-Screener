@@ -173,5 +173,26 @@
    "ZIP"
   ],
   "loosened": false
+ },
+ {
+  "date": "2026-12-08",
+  "matches": [
+   "APE",
+   "CIA",
+   "DRO",
+   "DVP",
+   "FML",
+   "GDG",
+   "GQG",
+   "MAF",
+   "OCL",
+   "PXA",
+   "RYM",
+   "SDR",
+   "SNZ",
+   "TPW",
+   "TUA"
+  ],
+  "loosened": false
  }
 ]
