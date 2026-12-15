@@ -259,5 +259,26 @@
    "TUA"
   ],
   "loosened": false
+ },
+ {
+  "date": "2026-12-15",
+  "matches": [
+   "CIA",
+   "CYL",
+   "DRO",
+   "DVP",
+   "FML",
+   "GDG",
+   "GQG",
+   "MAF",
+   "OCL",
+   "PXA",
+   "RYM",
+   "SDR",
+   "SNZ",
+   "TPW",
+   "TUA"
+  ],
+  "loosened": false
  }
 ]
