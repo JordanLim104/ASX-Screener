@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-17T14:33:51+00:00",
+ "run_at": "2026-12-17T23:09:49+00:00",
  "source": "TradingView screener (scanner.tradingview.com), delayed/end-of-day",
  "criteria": {
   "market_cap_min": 500000000,
@@ -10,7 +10,7 @@
   "ebitda_threshold": 0
  },
  "loosened": false,
- "universe_count": 341,
+ "universe_count": 340,
  "matches": [
   {
    "ticker": "TUA",
@@ -4015,6 +4015,24 @@
    "about": "Life360, Inc. engages in the development of location sharing mobile applications.",
    "news": [
     {
+     "title": "Life360 Chief Executive Officer Purchased Shares Worth Over $515K",
+     "source": "TradingView",
+     "published": 1797543044,
+     "url": "https://www.tradingview.com/news/tradingview:894237eb7b8e0:0-life360-chief-executive-officer-purchased-shares-worth-over-515k/"
+    },
+    {
+     "title": "Life360 Downgraded to Neutral from Overweight by Barrenjoey",
+     "source": "Dow Jones Newswires",
+     "published": 1797542520,
+     "url": "https://www.tradingview.com/news/DJN_DN20261217008754_20261217008754:0-life360-downgraded-to-neutral-from-overweight-by-barrenjoey/"
+    },
+    {
+     "title": "Life360 Price Target Cut 19% to A$22.00/Share by Barrenjoey",
+     "source": "Dow Jones Newswires",
+     "published": 1797542520,
+     "url": "https://www.tradingview.com/news/DJN_DN20261217008754_20261217008786:0-life360-price-target-cut-19-to-a-22-00-share-by-barrenjoey/"
+    },
+    {
      "title": "Life360 Keeps Bull Despite Moderated Growth Outlook \u2014 Market Talk",
      "source": "Dow Jones Newswires",
      "published": 1797467280,
@@ -4031,24 +4049,6 @@
      "source": "TradingView",
      "published": 1796946000,
      "url": "https://www.tradingview.com/news/tradingview:12a98ed76c7a4:0-life360-director-sold-shares-worth-over-821k/"
-    },
-    {
-     "title": "Life360 (LIF) Launches Apple Watch App for Children Without Smartphones",
-     "source": "TradingView",
-     "published": 1796738400,
-     "url": "https://www.tradingview.com/news/tradingview:ccf26c9541d58:0-life360-lif-launches-apple-watch-app-for-children-without-smartphones/"
-    },
-    {
-     "title": "Life360 for Apple Watch\u00ae Expands Connection and Safety Platform to Include Pre-Phone-Aged Family Members",
-     "source": "GlobeNewswire",
-     "published": 1796738400,
-     "url": "https://www.globenewswire.com/news-release/2026/12/08/3417287/0/en/life360-for-apple-watch-expands-connection-and-safety-platform-to-include-pre-phone-aged-family-members.html"
-    },
-    {
-     "title": "Tracking Your Child Lets You Keep Tabs on Your Ex Too. Should You? \u2014 WSJ",
-     "source": "Dow Jones Newswires",
-     "published": 1796479200,
-     "url": "https://www.tradingview.com/news/DJN_DN20261205000993:0-tracking-your-child-lets-you-keep-tabs-on-your-ex-too-should-you-wsj/"
     }
    ]
   },
@@ -5122,7 +5122,7 @@
   }
  ],
  "changes": {
-  "since": "2026-12-16T18:15:48+00:00",
+  "since": "2026-12-17T14:33:51+00:00",
   "added": [],
   "removed": []
  }
