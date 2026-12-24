@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-24T10:56:18+00:00",
+ "run_at": "2026-12-24T15:01:37+00:00",
  "source": "TradingView screener (scanner.tradingview.com), delayed/end-of-day",
  "criteria": {
   "market_cap_min": 500000000,
@@ -674,7 +674,7 @@
      "title": "Weekly Wrap: Large-Stock Selling Drives ASX 200 Down 3.13% For The Week",
      "source": "Small Caps",
      "published": 1796978235,
-     "url": "https://smallcaps.com.au/article/weekly-wrap-large-stock-selling-drives-asx-200-down-3-13-for-the-week"
+     "url": "https://smallcaps.com.au/article/asx-weekly-wrap-11-december-2026"
     },
     {
      "title": "DroneShield Appoints Richard Dammery As Non-Executive Director",
@@ -4726,10 +4726,8 @@
  ],
  "borderline_count": 18,
  "changes": {
-  "since": "2026-12-23T15:06:27+00:00",
+  "since": "2026-12-24T10:56:18+00:00",
   "added": [],
-  "removed": [
-   "CYL"
-  ]
+  "removed": []
  }
 }
