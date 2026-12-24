@@ -35,6 +35,14 @@ a{color:inherit}
 svg{display:block;max-width:100%}
 .wrap{max-width:720px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:8px calc(48px + env(safe-area-inset-bottom,0px))}
 
+/* market tabs */
+.tabs{display:flex;gap:24px;border-bottom:1px solid var(--line);padding-bottom:0}
+.tabs a{display:flex;align-items:baseline;gap:7px;padding:12px 0 11px;margin-bottom:-1px;font-size:15px;font-weight:500;color:var(--muted);text-decoration:none;border-bottom:2px solid transparent;white-space:nowrap}
+.tabs a:hover{color:var(--fg)}
+.tabs a[aria-current]{color:var(--fg);border-bottom-color:var(--fg)}
+.tabs b{font-size:12px;font-weight:700;color:var(--down)}
+.tabs + .wrap{padding-top:0}
+
 .head{padding:22px 0 18px}
 .ey{font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 .head h1{margin:6px 0 0;font-size:40px;font-weight:300;letter-spacing:-.025em;line-height:1.02;text-wrap:balance}
@@ -100,7 +108,8 @@ dialog.sheet::backdrop{background:rgba(10,12,16,.5)}
 .kv b{font-size:17px;font-weight:400}
 .kv b small{font-size:12px;color:var(--muted);font-weight:300}
 .sheet table{width:100%;border-collapse:collapse;font-size:13px;margin:14px 0}
-.sheet th,.sheet td{text-align:right;padding:7px 4px;border-bottom:1px solid var(--line)}
+.sheet td{white-space:nowrap}
+.sheet th,.sheet td{text-align:right;padding:7px 2px;border-bottom:1px solid var(--line)}
 .sheet th:first-child,.sheet td:first-child{text-align:left}
 .sheet th{font-weight:500;color:var(--muted);font-size:11px;letter-spacing:.06em;text-transform:uppercase}
 .note{font-size:13px;line-height:1.5;padding:10px 12px;border-radius:10px;background:var(--panel);margin:8px 0}
@@ -169,20 +178,30 @@ const LOGO = "monogram";
   setTimeout(hide, 1650);
 })();
 </script>
+<nav class="tabs wrap" aria-label="Market"><a href="#asx" data-m="asx">ASX</a><a href="#us" data-m="us">Wall Street <b>Experimental</b></a></nav>
 <div class="wrap" id="app" aria-live="polite"><p style="color:#888">Loading screen…</p></div>
 <dialog class="sheet" id="sheet" aria-label="Stock detail"><div class="in" id="sheetBody"></div></dialog>
 
 <script>
+/* ---------------- markets ---------------- */
+/* Same rules for both; each has its own data folder, currency and exchange time zone. */
+const MARKETS = {
+  asx: { key:"asx", dir:"data/", cur:"A$", code:"AUD", tz:"Australia/Sydney", label:"ASX", stocks:"ASX stocks" },
+  us:  { key:"us", dir:"data/us/", cur:"US$", code:"USD", tz:"America/New_York", label:"Wall Street", stocks:"NYSE, Nasdaq and NYSE American stocks" },
+};
+const fromHash = () => MARKETS[location.hash.slice(1)] || MARKETS.asx;
+let MK = fromHash();
+
 /* ---------------- helpers ---------------- */
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const cap = v => v == null ? "–" : v >= 1e9 ? `A$${(v/1e9).toFixed(v>=1e10?0:2)}bn` : `A$${Math.round(v/1e6)}m`;
-const money = v => v == null ? "–" : (v<0?"−":"") + (Math.abs(v)>=1e9 ? `A$${(Math.abs(v)/1e9).toFixed(2)}bn` : `A$${Math.round(Math.abs(v)/1e6)}m`);
+const cap = v => v == null ? "–" : v >= 1e9 ? `${MK.cur}${(v/1e9).toFixed(v>=1e10?0:2)}bn` : `${MK.cur}${Math.round(v/1e6)}m`;
+const money = v => v == null ? "–" : (v<0?"−":"") + (Math.abs(v)>=1e9 ? `${MK.cur}${(Math.abs(v)/1e9).toFixed(2)}bn` : `${MK.cur}${Math.round(Math.abs(v)/1e6)}m`);
 const px = v => v == null ? "–" : v < 1 ? v.toFixed(3) : v.toFixed(2);
 const pct = (v, d=1) => v == null ? "–" : `${v.toFixed(d)}%`;
 const spct = (v, d=1) => v == null ? "–" : `${v>0?"+":v<0?"−":""}${Math.abs(v).toFixed(d)}%`;
 const short = s => (s||"").replace(/\b(Limited|Ltd\.?|Group|Holdings|Inc\.?|Corporation|Shs Chess.*|Chess Depository.*)\b/gi,"").replace(/\s+/g," ").replace(/[ ,.]+$/,"").trim();
-const TZ = "Australia/Sydney";
+const TZ = "Australia/Sydney";   // refresh times; chart times use the market's own zone
 const sydDate = iso => new Date(iso).toLocaleDateString("en-AU",{timeZone:TZ,day:"numeric",month:"short",year:"numeric"});
 const sydStamp = iso => new Date(iso).toLocaleString("en-AU",{timeZone:TZ,weekday:"short",day:"numeric",month:"short",hour:"numeric",minute:"2-digit"});
 const dShort = s => s ? new Date(s+"T00:00:00Z").toLocaleDateString("en-AU",{day:"numeric",month:"short",year:"2-digit",timeZone:"UTC"}) : "–";
@@ -207,8 +226,9 @@ const RANGES = [
 ];
 const barCache = {};
 function loadBars(t) {
-  if (!(t in barCache)) barCache[t] = fetch(`data/bars/${t}.json`, {cache:"no-cache"}).then(r => r.ok ? r.json() : null).catch(() => null);
-  return barCache[t];
+  const k = MK.dir + t;
+  if (!(k in barCache)) barCache[k] = fetch(`${MK.dir}bars/${encodeURIComponent(t)}.json`, {cache:"no-cache"}).then(r => r.ok ? r.json() : null).catch(() => null);
+  return barCache[k];
 }
 function sliceRange(bars, src, days) {
   const rows = bars && bars[src] || [];
@@ -219,15 +239,15 @@ function sliceRange(bars, src, days) {
 const rangeRows = (bars, key) => { const [, src, days] = RANGES.find(r => r[0] === key); return sliceRange(bars, src, days); };
 function fmtT(t, key) {
   const d = new Date(t*1000);
-  if (key === "1D") return d.toLocaleTimeString("en-AU",{timeZone:TZ,hour:"numeric",minute:"2-digit"});
-  if (key === "1W" || key === "1M") return d.toLocaleString("en-AU",{timeZone:TZ,weekday:"short",day:"numeric",month:"short",hour:"numeric"});
-  return d.toLocaleDateString("en-AU",{timeZone:TZ,day:"numeric",month:"short",year:"2-digit"});
+  if (key === "1D") return d.toLocaleTimeString("en-AU",{timeZone:MK.tz,hour:"numeric",minute:"2-digit"});
+  if (key === "1W" || key === "1M") return d.toLocaleString("en-AU",{timeZone:MK.tz,weekday:"short",day:"numeric",month:"short",hour:"numeric"});
+  return d.toLocaleDateString("en-AU",{timeZone:MK.tz,day:"numeric",month:"short",year:"2-digit"});
 }
 const LABEL = {"1D":"since previous close","1W":"past week","1M":"past month","3M":"past 3 months","6M":"past 6 months","1Y":"past year","5Y":"past 5 years"};
 function setHeader(m, s, key) {
-  if (!s) { $("#px").textContent = `A$${px(m.price)}`; $("#rc").innerHTML = ""; return; }
+  if (!s) { $("#px").textContent = `${MK.cur}${px(m.price)}`; $("#rc").innerHTML = ""; return; }
   const ch = s.last - s.first, p = ch / s.first * 100;
-  $("#px").textContent = `A$${px(s.last)}`;
+  $("#px").textContent = `${MK.cur}${px(s.last)}`;
   $("#rc").innerHTML = `<b class="${ch>=0?"pos":"neg"}" style="font-weight:500">${ch>=0?"+":"−"}${px(Math.abs(ch))} (${spct(p,2)})</b> <span>${s.at ? fmtT(s.at, key) : LABEL[key]}</span>`;
 }
 /* "Nice" axis ticks (steps of 1, 2, 2.5 or 5 x 10^n) covering lo..hi. */
@@ -307,12 +327,12 @@ function newsBlock(m) {
     : `<p>No recent headlines on TradingView.</p>`}</section>`;
 }
 
-/* EPS in cents per share, the way ASX results report it. */
-const cents = v => { if (v == null) return "–"; const c = v * 100, a = Math.abs(c); return `${c < 0 ? "−" : ""}${a < 10 ? a.toFixed(1) : a.toFixed(0)}c`; };
+/* EPS the way each market reports it: cents per share on the ASX, dollars on Wall Street. */
+const eps = v => { if (v == null) return "–"; if (MK.key === "us") return `${v < 0 ? "−" : ""}$${Math.abs(v).toFixed(2)}`; const c = v * 100, a = Math.abs(c); return `${c < 0 ? "−" : ""}${a < 10 ? a.toFixed(1) : a.toFixed(0)}c`; };
 function epsCell(m, i, n) {
   const h = m.eps_fy_hist || [];
   const v = h.length >= n ? h[h.length - n + i] : null;   // align to the same fiscal years as revenue
-  return `<td class="${v != null && v < 0 ? "neg" : ""}">${cents(v)}</td>`;
+  return `<td class="${v != null && v < 0 ? "neg" : ""}">${eps(v)}</td>`;
 }
 
 /* ---------------- detail sheet ---------------- */
@@ -328,19 +348,19 @@ async function openSheet(m) {
   $("#sheetBody").innerHTML = `<div class="grab"></div>
     <div class="s-top"><div><h3>${esc(m.ticker)}</h3><div class="sub">${esc(short(m.name))} · ${esc(m.industry||m.sector||"")}</div></div><button class="x" id="closeSheet" aria-label="Close">×</button></div>
     ${m.about ? `<p class="about">${esc(m.about)}</p>` : ""}
-    <div class="px" id="px">A$${px(m.price)}</div><div class="rc" id="rc"></div>
+    <div class="px" id="px">${MK.cur}${px(m.price)}</div><div class="rc" id="rc"></div>
     <div class="ranges" role="group" aria-label="Time range">${RANGES.map(([k])=>`<button data-r="${k}" aria-pressed="${k===currentRange}">${k}</button>`).join("")}</div>
     <div class="chart" id="chart"><div class="msg">Loading chart…</div></div>
     <div class="axis" id="axis"></div>
     <div class="kv">
       <div><span>Below 52-week high</span><b class="neg">${pct(m.drawdown_pct)}</b></div>
-      <div><span>52-week high</span><b>A$${px(m.high_52w)} <small>${dShort(m.high_52w_date)}</small></b></div>
+      <div><span>52-week high</span><b>${MK.cur}${px(m.high_52w)} <small>${dShort(m.high_52w_date)}</small></b></div>
       <div><span>Market cap</span><b>${cap(m.market_cap)}</b></div>
       <div><span>EBITDA, latest FY</span><b>${money(m.ebitda_fy)}</b></div>
       <div><span>Status</span><b>${esc(m.status)}</b></div>
       <div><span>Next results</span><b>${dShort(m.next_earnings)}</b></div>
     </div>
-    <table><thead><tr><th>Fiscal year</th><th>Revenue</th><th>YoY</th><th title="Basic earnings per share, cents">EPS</th><th>EBITDA</th></tr></thead><tbody>${rows}</tbody></table>
+    <table><thead><tr><th>Fiscal year</th><th>Revenue</th><th>YoY</th><th title="Basic earnings per share, ${MK.key === "us" ? "US dollars" : "cents"}">EPS</th><th>EBITDA</th></tr></thead><tbody>${rows}</tbody></table>
     ${notes.join("")}
     <a class="tv" href="${m.tv_url}" target="_blank" rel="noopener">Open ${esc(m.ticker)} in TradingView ↗</a>
     ${newsBlock(m)}`;
@@ -402,9 +422,9 @@ async function enableAlerts() {
 }
 
 /* ---------------- page ---------------- */
-let D, BY = {};
+let D, BY = {}, entered = false;
 function render() {
-  const M = D.matches, B = D.borderline, c = D.criteria;
+  const M = D.matches, B = D.borderline, nB = D.borderline_count ?? B.length, c = D.criteria;
   const groups = {};
   M.forEach(m => (groups[m.sector||"Other"] ||= []).push(m));
   const order = Object.keys(groups).sort((a,b)=>groups[b].length-groups[a].length || a.localeCompare(b));
@@ -414,25 +434,25 @@ function render() {
     `${ch.added.length?`<b>In:</b> ${ch.added.join(", ")}. `:""}${ch.removed.length?`<b>Out:</b> ${ch.removed.join(", ")}.`:""}`;
   const row = m => `<button class="row" data-t="${m.ticker}">
       <div style="min-width:0"><div class="tk">${m.ticker}${m.is_new?"<em>New</em>":""}${m.fragile?'<em class="f">Fragile</em>':""}</div><div class="nm">${esc(short(m.name))}</div></div>
-      <div><div class="dd"><small>▼</small>${m.drawdown_pct.toFixed(1)}%</div><div class="meta">A$${px(m.price)} · ${cap(m.market_cap)}</div></div>
+      <div><div class="dd"><small>▼</small>${m.drawdown_pct.toFixed(1)}%</div><div class="meta">${MK.cur}${px(m.price)} · ${cap(m.market_cap)}</div></div>
       <div class="sp">${spark(m)}</div></button>`;
-  $("#app").innerHTML = `<header class="head"><div class="ey">ASX screen · ${sydStamp(D.run_at)}</div>
+  $("#app").innerHTML = `<header class="head"><div class="ey">${MK.label} screen · ${sydStamp(D.run_at)}</div>
     <h1><b>${M.length} wounded</b> mid-caps</h1>
-    <p>Down at least ${c.drawdown_min_pct}% from the 52-week high, revenue up in each of the last ${c.revenue_years} years, EBITDA above ${money(c.ebitda_threshold)}, market cap ${cap(c.market_cap_min)}–${cap(c.market_cap_max)}.${D.loosened?" <b>No stocks passed the standard rules, so this run used the loosened thresholds shown.</b>":""}</p></header>
-  <div class="figs"><div><b>${D.universe_count}</b>screened</div><div><b>${pct(avg,0)}</b>avg drawdown</div><div><b>${B.length}</b>near misses</div></div>
+    <p>Down at least ${c.drawdown_min_pct}% from the 52-week high, revenue up in each of the last ${c.revenue_years} years, EBITDA above ${money(c.ebitda_threshold)}, market cap ${cap(c.market_cap_min).replace(".00","")}–${cap(c.market_cap_max)}.${D.loosened?" <b>No stocks passed the standard rules, so this run used the loosened thresholds shown.</b>":""}</p></header>
+  <div class="figs"><div><b>${D.universe_count}</b>screened</div><div><b>${pct(avg,0)}</b>avg drawdown</div><div><b>${nB}</b>near misses</div></div>
   <div class="chg">${chText}</div>
   ${order.map(g=>`<section class="grp"><h2><span>${esc(g)}</span><span>${groups[g].length}</span></h2>${groups[g].map(row).join("")}</section>`).join("")}
-  <section class="grp"><h2><span>Near misses</span><span>missed one rule</span></h2>
+  <section class="grp"><h2><span>Near misses</span><span>missed one rule${nB > B.length ? ` · ${B.length} of ${nB} shown` : ""}</span></h2>
     <div class="pills">${B.map(m=>`<button data-t="${m.ticker}"><b>${m.ticker}</b><span>${RULE[m.fails[0].rule]} · ${pct(m.drawdown_pct,0)} off</span></button>`).join("")}</div></section>
   <div class="foot">
-    <p>Data from TradingView, delayed and end-of-day. Revenue and EBITDA are TradingView's standardised fiscal-year figures in AUD and can differ from company reports.</p>
-    <p>A mechanical screen of ${D.universe_count} ASX stocks, refreshed each weekday evening. Not financial advice.</p>
+    <p>${MK.key === "us" ? "Data from TradingView, delayed. Prices are as of the refresh time above, which can fall during US trading." : "Data from TradingView, delayed and end-of-day."} Revenue and EBITDA are TradingView's standardised fiscal-year figures in ${MK.code} and can differ from company reports.</p>
+    <p>A mechanical screen of ${D.universe_count} ${MK.stocks}, refreshed each weekday.${MK.key === "us" ? " New-stock alerts cover the ASX screen only." : ""} Not financial advice.</p>
     <div class="btns"><button class="install" id="installBtn" type="button" hidden>Install app</button><button class="install" id="alertBtn" type="button" hidden>Get alerts for new stocks</button></div>
     <div class="alerts" id="alertPanel" hidden></div></div>`;
   wireInstall();
   wireAlerts();
   $("#app").querySelectorAll("[data-t]").forEach(el => el.addEventListener("click", () => openSheet(BY[el.dataset.t])));
-  entrance();
+  if (!entered) { entered = true; entrance(); }
 }
 
 /* Staggered entrance; starts as the splash lifts. Skipped for reduced motion. */
@@ -462,18 +482,33 @@ function entrance() {
   });
   setTimeout(() => { app.classList.remove("anim"); els.forEach(el => el.removeAttribute("data-a")); }, base + 14 * 55 + 2000);
 }
-(async () => {
-  try { D = await (await fetch("data/latest.json", {cache:"no-cache"})).json(); }
-  catch (e) { $("#app").innerHTML = `<p>Couldn't load the screen data. If you opened this file directly, serve the folder over HTTP instead.</p>`; return; }
+async function showMarket() {
+  const mk = MK = fromHash();
+  document.querySelectorAll(".tabs a").forEach(a => a.dataset.m === mk.key ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+  if ($("#sheet").open) $("#sheet").close();
+  D = null; BY = {};
+  $("#app").innerHTML = `<p style="color:#888">Loading screen…</p>`;
+  let doc = null;
+  try { const r = await fetch(`${mk.dir}latest.json`, {cache:"no-cache"}); if (r.ok) doc = await r.json(); } catch (e) {}
+  if (mk !== MK) return;   // switched tabs while loading
+  if (!doc) {
+    $("#app").innerHTML = mk.key === "us"
+      ? `<p>No Wall Street results yet. They appear after the next weekday refresh.</p>`
+      : `<p>Couldn't load the screen data. If you opened this file directly, serve the folder over HTTP instead.</p>`;
+    return;
+  }
+  D = doc;
   [...D.matches, ...D.borderline].forEach(m => BY[m.ticker] = m);
   render();
+  // Tell the service worker which ASX refresh is on screen, so the background check doesn't re-announce it.
+  if (mk.key === "asx" && "serviceWorker" in navigator && location.protocol === "https:")
+    navigator.serviceWorker.ready.then(r => r.active && r.active.postMessage({ type: "seen", run_at: doc.run_at })).catch(() => {});
+}
+(async () => {
+  addEventListener("hashchange", showMarket);
   // Offline support and installability (ignored where service workers aren't allowed).
-  if ("serviceWorker" in navigator && location.protocol === "https:") {
-    navigator.serviceWorker.register("sw.js").catch(() => {});
-    // Tell the service worker which refresh is on screen, so the background check doesn't re-announce it.
-    navigator.serviceWorker.ready.then(r => r.active && r.active.postMessage({ type: "seen", run_at: D.run_at })).catch(() => {});
-    wireAlerts();
-  }
+  if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
+  await showMarket();
   let rt; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { if (openTicker) loadBars(openTicker).then(b => b && openTicker && drawChart(BY[openTicker], b, currentRange)); }, 150); });
 })();
 </script>

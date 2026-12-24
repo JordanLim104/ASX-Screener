@@ -22,7 +22,7 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -40,6 +40,15 @@ jobs:
       - name: Fetch company descriptions and headlines
         continue-on-error: true
         run: python tv_details.py docs/data
+
+      # Wall Street is experimental: a failure here never holds up the ASX refresh.
+      - name: Wall Street screen, price history and headlines
+        continue-on-error: true
+        timeout-minutes: 15
+        run: |
+          python tv_screen.py --market us --config criteria.yaml --out docs/data/us
+          python tv_bars.py docs/data/us || echo "::warning::Wall Street price history failed"
+          python tv_details.py docs/data/us || echo "::warning::Wall Street details failed"
 
       - name: Commit screen results (price history is deployed, not committed)
         continue-on-error: true   # never block the deploy over a git race
