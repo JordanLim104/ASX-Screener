@@ -19,12 +19,15 @@ import re
 import string
 import sys
 import time
+from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import websocket  # websocket-client
 
 WS_URL = "wss://data.tradingview.com/socket.io/websocket?type=chart"
 SERIES = [("i5", "5", 160), ("h1", "60", 170), ("d1", "1D", 1300)]
+SYDNEY, NEW_YORK = ZoneInfo("Australia/Sydney"), ZoneInfo("America/New_York")
 PAUSE = 0.6          # seconds between tickers
 TIMEOUT = 20         # seconds per series
 
@@ -95,12 +98,17 @@ class Feed:
             pass
 
 
-def _last_session(rows):
+def _day(t, tz):
+    """Trading date of a timestamp in the exchange's own time zone."""
+    return datetime.fromtimestamp(t, tz).date()
+
+
+def _last_session(rows, tz):
     """5-minute bars of the most recent trading day only."""
     if not rows:
         return []
-    last_day = time.strftime("%Y-%m-%d", time.gmtime(rows[-1][0] + 10 * 3600))
-    return [r for r in rows if time.strftime("%Y-%m-%d", time.gmtime(r[0] + 10 * 3600)) == last_day]
+    last_day = _day(rows[-1][0], tz)
+    return [r for r in rows if _day(r[0], tz) == last_day]
 
 
 def _weekly(rows):
@@ -128,6 +136,7 @@ def main(data_dir="docs/data"):
     try:
         for s in stocks:
             sym = s["symbol"]
+            tz = SYDNEY if sym.startswith("ASX:") else NEW_YORK
             try:
                 got = {k: feed.bars(sym, res, n) for k, res, n in SERIES}
             except (websocket.WebSocketException, OSError) as e:
@@ -139,10 +148,9 @@ def main(data_dir="docs/data"):
                 print(f"  {s['ticker']}: no bars", file=sys.stderr)
                 continue
             cut_1y = daily[-1][0] - 366 * 86400
-            intraday = _last_session(got["i5"])
-            day = lambda t: time.strftime("%Y-%m-%d", time.gmtime(t + 10 * 3600))
+            intraday = _last_session(got["i5"], tz)
             prev_close = daily[-1][1]
-            if intraday and day(daily[-1][0]) == day(intraday[-1][0]):
+            if intraday and _day(daily[-1][0], tz) == _day(intraday[-1][0], tz):
                 prev_close = daily[-2][1] if len(daily) > 1 else None
                 # 5-minute bars stop before the closing auction; add the official close.
                 if intraday[-1][1] != daily[-1][1]:

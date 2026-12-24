@@ -1,6 +1,6 @@
-# ASX wounded mid-cap screener
+# Wounded mid-cap screener
 
-Finds ASX mid-caps that have sold off hard but are still growing revenue and
+Finds ASX mid-caps (and, experimentally, Wall Street ones) that have sold off hard but are still growing revenue and
 EBITDA-positive. Two ways to run it:
 
 - **`tv_screen.py` + `tv_bars.py` + dashboard (recommended).** `tv_screen.py`
@@ -19,6 +19,12 @@ EBITDA-positive. Two ways to run it:
 2. Price ≥ 50% below its 52-week high
 3. Revenue grew YoY in each of the last 3 fiscal years
 4. Latest-FY EBITDA > 0
+
+**Wall Street tab (experimental).** Same rules in US dollars, with a US$2bn–US$50bn
+market cap band (`markets.us` in `criteria.yaml`). Covers NYSE, Nasdaq and NYSE
+American; no OTC stocks or preferred shares, and one line per company. Run it with
+`--market us`; its data lives in `docs/data/us`. If it fails, the ASX refresh still
+goes ahead. New-stock alerts cover the ASX screen only.
 
 If nothing passes, the run loosens to 48% drawdown and EBITDA > −A$50m and says so.
 Names that miss exactly one rule by a small margin are listed as borderline. A pass
@@ -54,11 +60,13 @@ The site is then at `https://jordanlim104.github.io/ASX-Screener/`.
 ### Refresh cadence and rate limits
 TradingView has no official free API; `scanner.tradingview.com` and its chart
 websocket are the endpoints its public pages use. Each run makes **one screener
-POST** for ~400 rows and **one chart connection** with three series per
+POST per market** (~400 ASX rows, ~2,500 US) and **one chart connection per market** with three series per
 dashboard stock, pausing between stocks. The screener retries with backoff on 429/5xx, and refuses to overwrite data on a short
 response. One run per weekday (07:30 UTC, after the ASX close) is a tiny load.
 Fundamentals only move at reporting season (Feb/Aug), so the daily run is really
-refreshing prices and drawdowns. Weekly is also reasonable; edit the cron.
+refreshing prices and drawdowns. Weekly is also reasonable; edit the cron. The US
+market is closed at the scheduled time, but GitHub often starts runs hours late, so
+Wall Street prices can be mid-session.
 
 ---
 
