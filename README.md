@@ -20,7 +20,7 @@ EBITDA-positive. Two ways to run it:
 3. Revenue grew YoY in each of the last 3 fiscal years
 4. Latest-FY EBITDA > 0
 
-**Wall Street tab (experimental).** Same rules in US dollars, with a US$1bn–US$50bn
+**Wall Street tab (experimental).** Same rules in US dollars, with a US$2bn–US$50bn
 market cap band (`markets.us` in `criteria.yaml`). Covers NYSE, Nasdaq and NYSE
 American; no OTC stocks or preferred shares, and one line per company. Run it with
 `--market us`; its data lives in `docs/data/us`. If it fails, the ASX refresh still

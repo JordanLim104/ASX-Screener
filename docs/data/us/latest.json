@@ -1,8 +1,8 @@
 {
- "run_at": "2026-12-24T10:51:44+00:00",
+ "run_at": "2026-12-24T10:54:01+00:00",
  "source": "TradingView screener (scanner.tradingview.com), delayed/end-of-day",
  "criteria": {
-  "market_cap_min": 1000000000,
+  "market_cap_min": 2000000000,
   "market_cap_max": 50000000000,
   "drawdown_min_pct": 50,
   "revenue_mode": "each_year",
@@ -10,87 +10,8 @@
   "ebitda_threshold": 0
  },
  "loosened": false,
- "universe_count": 2118,
+ "universe_count": 1648,
  "matches": [
-  {
-   "ticker": "UWMC",
-   "symbol": "NYSE:UWMC",
-   "name": "UWM Holdings Corporation",
-   "sector": "Finance",
-   "industry": "Finance/Rental/Leasing",
-   "price": 0.9803,
-   "change_pct": -5.740384615384624,
-   "high_52w": 6.15,
-   "high_52w_date": "2026-01-16",
-   "low_52w": 0.9303,
-   "drawdown_pct": 84.06,
-   "drawdown_vs_6m_high_pct": 58.81,
-   "market_cap": 1575425934,
-   "revenue_fy": [
-    2088522000,
-    2165475000,
-    2458690000,
-    3458695000
-   ],
-   "revenue_yoy_pct": [
-    3.68,
-    13.54,
-    40.67
-   ],
-   "ebitda_fy": 1897611000,
-   "ebitda_fy_hist": [
-    1033209000.0000001,
-    1138192000,
-    1170497000,
-    1897611000
-   ],
-   "eps_fy_hist": [
-    0.4511,
-    -0.1419,
-    0.1293,
-    0.1295
-   ],
-   "fy_end": "2025-12-31",
-   "next_earnings": "2027-03-03",
-   "perf": {
-    "W": -8.383177570093467,
-    "1M": -15.491379310344827,
-    "3M": -19.64754098360656,
-    "6M": -53.31904761904762,
-    "Y": -79.66182572614107
-   },
-   "ladder": [
-    {
-     "t": "1Y",
-     "p": 4.82
-    },
-    {
-     "t": "6M",
-     "p": 2.1
-    },
-    {
-     "t": "3M",
-     "p": 1.22
-    },
-    {
-     "t": "1M",
-     "p": 1.16
-    },
-    {
-     "t": "1W",
-     "p": 1.07
-    },
-    {
-     "t": "Now",
-     "p": 0.9803
-    }
-   ],
-   "fragile": false,
-   "status": "Pass",
-   "fails": [],
-   "tv_url": "https://www.tradingview.com/symbols/NYSE-UWMC/",
-   "is_new": false
-  },
   {
    "ticker": "IREN",
    "symbol": "NASDAQ:IREN",
@@ -250,85 +171,6 @@
    "is_new": false
   },
   {
-   "ticker": "LEU",
-   "symbol": "NYSE:LEU",
-   "name": "Centrus Energy Corp.",
-   "sector": "Non-Energy Minerals",
-   "industry": "Other Metals/Minerals",
-   "price": 79.49,
-   "change_pct": 2.753360910031018,
-   "high_52w": 345.6,
-   "high_52w_date": "2026-01-21",
-   "low_52w": 66.59,
-   "drawdown_pct": 77.0,
-   "drawdown_vs_6m_high_pct": 61.89,
-   "market_cap": 1638960549,
-   "revenue_fy": [
-    293800000,
-    320200000,
-    442000000,
-    448700000
-   ],
-   "revenue_yoy_pct": [
-    8.99,
-    38.04,
-    1.52
-   ],
-   "ebitda_fy": 60100000,
-   "ebitda_fy_hist": [
-    69800000,
-    63100000,
-    59100000,
-    60100000
-   ],
-   "eps_fy_hist": [
-    3.4724,
-    5.5482,
-    4.4883,
-    4.3302
-   ],
-   "fy_end": "2025-12-31",
-   "next_earnings": "2027-02-11",
-   "perf": {
-    "W": 11.784559133736458,
-    "1M": -14.563628546861576,
-    "3M": -46.56134453781513,
-    "6M": -52.292641939743135,
-    "Y": -68.82745098039216
-   },
-   "ladder": [
-    {
-     "t": "1Y",
-     "p": 255.0
-    },
-    {
-     "t": "6M",
-     "p": 166.62
-    },
-    {
-     "t": "3M",
-     "p": 148.75
-    },
-    {
-     "t": "1M",
-     "p": 93.04
-    },
-    {
-     "t": "1W",
-     "p": 71.11
-    },
-    {
-     "t": "Now",
-     "p": 79.49
-    }
-   ],
-   "fragile": false,
-   "status": "Pass",
-   "fails": [],
-   "tv_url": "https://www.tradingview.com/symbols/NYSE-LEU/",
-   "is_new": false
-  },
-  {
    "ticker": "KTOS",
    "symbol": "NASDAQ:KTOS",
    "name": "Kratos Defense & Security Solutions, Inc.",
@@ -405,85 +247,6 @@
    "status": "Pass",
    "fails": [],
    "tv_url": "https://www.tradingview.com/symbols/NASDAQ-KTOS/",
-   "is_new": false
-  },
-  {
-   "ticker": "INOD",
-   "symbol": "NASDAQ:INOD",
-   "name": "Innodata Inc.",
-   "sector": "Technology Services",
-   "industry": "Data Processing Services",
-   "price": 31.67,
-   "change_pct": -1.7070142768466703,
-   "high_52w": 125.14,
-   "high_52w_date": "2026-06-04",
-   "low_52w": 27.84,
-   "drawdown_pct": 74.69,
-   "drawdown_vs_6m_high_pct": 60.13,
-   "market_cap": 1089849991,
-   "revenue_fy": [
-    79001000,
-    86775000,
-    170461000,
-    251663000
-   ],
-   "revenue_yoy_pct": [
-    9.84,
-    96.44,
-    47.64
-   ],
-   "ebitda_fy": 47111000,
-   "ebitda_fy_hist": [
-    -6389000,
-    5655000,
-    30390000,
-    47111000
-   ],
-   "eps_fy_hist": [
-    -0.4375,
-    -0.0323,
-    0.9828,
-    1.0118
-   ],
-   "fy_end": "2025-12-31",
-   "next_earnings": "2027-02-25",
-   "perf": {
-    "W": 8.663578658431986,
-    "1M": -1.9504643962848158,
-    "3M": -55.07164136756986,
-    "6M": -56.00777885817474,
-    "Y": -40.7150879820292
-   },
-   "ladder": [
-    {
-     "t": "1Y",
-     "p": 53.42
-    },
-    {
-     "t": "6M",
-     "p": 71.99
-    },
-    {
-     "t": "3M",
-     "p": 70.49
-    },
-    {
-     "t": "1M",
-     "p": 32.3
-    },
-    {
-     "t": "1W",
-     "p": 29.145
-    },
-    {
-     "t": "Now",
-     "p": 31.67
-    }
-   ],
-   "fragile": false,
-   "status": "Pass",
-   "fails": [],
-   "tv_url": "https://www.tradingview.com/symbols/NASDAQ-INOD/",
    "is_new": false
   },
   {
@@ -961,85 +724,6 @@
    "is_new": false
   },
   {
-   "ticker": "UNIT",
-   "symbol": "NASDAQ:UNIT",
-   "name": "Uniti Group Inc.",
-   "sector": "Communications",
-   "industry": "Major Telecommunications",
-   "price": 4.22,
-   "change_pct": -4.74040632054176,
-   "high_52w": 12.938,
-   "high_52w_date": "2026-06-15",
-   "low_52w": 3.46,
-   "drawdown_pct": 67.38,
-   "drawdown_vs_6m_high_pct": 63.77,
-   "market_cap": 1024729098.9999999,
-   "revenue_fy": [
-    1128847000,
-    1149831000,
-    1166927000,
-    2234500000
-   ],
-   "revenue_yoy_pct": [
-    1.86,
-    1.49,
-    91.49
-   ],
-   "ebitda_fy": 1140400000,
-   "ebitda_fy_hist": [
-    873813000,
-    888910000,
-    882797000,
-    1140400000
-   ],
-   "eps_fy_hist": [
-    -0.0664,
-    -0.5819,
-    0.6382,
-    6.6069
-   ],
-   "fy_end": "2025-12-31",
-   "next_earnings": "2027-02-19",
-   "perf": {
-    "W": 14.67391304347825,
-    "1M": 12.834224598930469,
-    "3M": -53.575357535753575,
-    "6M": -63.144104803493455,
-    "Y": -41.14365411436541
-   },
-   "ladder": [
-    {
-     "t": "1Y",
-     "p": 7.17
-    },
-    {
-     "t": "6M",
-     "p": 11.45
-    },
-    {
-     "t": "3M",
-     "p": 9.09
-    },
-    {
-     "t": "1M",
-     "p": 3.74
-    },
-    {
-     "t": "1W",
-     "p": 3.68
-    },
-    {
-     "t": "Now",
-     "p": 4.22
-    }
-   ],
-   "fragile": false,
-   "status": "Pass",
-   "fails": [],
-   "tv_url": "https://www.tradingview.com/symbols/NASDAQ-UNIT/",
-   "is_new": false
-  },
-  {
    "ticker": "AVAV",
    "symbol": "NASDAQ:AVAV",
    "name": "AeroVironment, Inc.",
@@ -1274,85 +958,6 @@
    "status": "Pass",
    "fails": [],
    "tv_url": "https://www.tradingview.com/symbols/NYSE-HL/",
-   "is_new": false
-  },
-  {
-   "ticker": "ATEC",
-   "symbol": "NASDAQ:ATEC",
-   "name": "Alphatec Holdings, Inc.",
-   "sector": "Health Technology",
-   "industry": "Medical Specialties",
-   "price": 8.08,
-   "change_pct": 2.408111533586824,
-   "high_52w": 23.29,
-   "high_52w_date": "2026-01-08",
-   "low_52w": 6.54,
-   "drawdown_pct": 65.31,
-   "drawdown_vs_6m_high_pct": 33.74,
-   "market_cap": 1253529827,
-   "revenue_fy": [
-    350867000,
-    482262000,
-    611562000,
-    764155000
-   ],
-   "revenue_yoy_pct": [
-    37.45,
-    26.81,
-    24.95
-   ],
-   "ebitda_fy": 24597000,
-   "ebitda_fy_hist": [
-    -77174000,
-    -88594000,
-    -39593000,
-    24597000
-   ],
-   "eps_fy_hist": [
-    -1.4636,
-    -1.5394,
-    -1.1342,
-    -0.9553
-   ],
-   "fy_end": "2025-12-31",
-   "next_earnings": "2027-03-02",
-   "perf": {
-    "W": 6.526038233355308,
-    "1M": 16.091954022988507,
-    "3M": -19.42560829676905,
-    "6M": -8.493771234428086,
-    "Y": -60.58536585365854
-   },
-   "ladder": [
-    {
-     "t": "1Y",
-     "p": 20.5
-    },
-    {
-     "t": "6M",
-     "p": 8.83
-    },
-    {
-     "t": "3M",
-     "p": 10.028
-    },
-    {
-     "t": "1M",
-     "p": 6.96
-    },
-    {
-     "t": "1W",
-     "p": 7.585
-    },
-    {
-     "t": "Now",
-     "p": 8.08
-    }
-   ],
-   "fragile": false,
-   "status": "Pass",
-   "fails": [],
-   "tv_url": "https://www.tradingview.com/symbols/NASDAQ-ATEC/",
    "is_new": false
   },
   {
@@ -2304,85 +1909,6 @@
    "is_new": false
   },
   {
-   "ticker": "FLO",
-   "symbol": "NYSE:FLO",
-   "name": "Flowers Foods, Inc.",
-   "sector": "Consumer Non-Durables",
-   "industry": "Food: Specialty/Candy",
-   "price": 4.99,
-   "change_pct": -6.378986866791742,
-   "high_52w": 12.135,
-   "high_52w_date": "2026-02-06",
-   "low_52w": 3.92,
-   "drawdown_pct": 58.88,
-   "drawdown_vs_6m_high_pct": 44.03,
-   "market_cap": 1058286317.9999999,
-   "revenue_fy": [
-    4805822000,
-    5090830000,
-    5103487000,
-    5256479000
-   ],
-   "revenue_yoy_pct": [
-    5.93,
-    0.25,
-    3.0
-   ],
-   "ebitda_fy": 535842000,
-   "ebitda_fy_hist": [
-    494227000,
-    499550000,
-    539625000,
-    535842000
-   ],
-   "eps_fy_hist": [
-    1.0779,
-    0.5832,
-    1.1758,
-    0.3966
-   ],
-   "fy_end": "2025-12-31",
-   "next_earnings": "2027-02-11",
-   "perf": {
-    "W": 25.692695214105793,
-    "1M": 2.4640657084188935,
-    "3M": -15.280135823429532,
-    "6M": -34.60026212319789,
-    "Y": -54.34583714547118
-   },
-   "ladder": [
-    {
-     "t": "1Y",
-     "p": 10.93
-    },
-    {
-     "t": "6M",
-     "p": 7.63
-    },
-    {
-     "t": "3M",
-     "p": 5.89
-    },
-    {
-     "t": "1M",
-     "p": 4.87
-    },
-    {
-     "t": "1W",
-     "p": 3.97
-    },
-    {
-     "t": "Now",
-     "p": 4.99
-    }
-   ],
-   "fragile": false,
-   "status": "Pass",
-   "fails": [],
-   "tv_url": "https://www.tradingview.com/symbols/NYSE-FLO/",
-   "is_new": false
-  },
-  {
    "ticker": "MTZ",
    "symbol": "NYSE:MTZ",
    "name": "MasTec, Inc.",
@@ -2538,85 +2064,6 @@
    "status": "Pass",
    "fails": [],
    "tv_url": "https://www.tradingview.com/symbols/NASDAQ-ALAB/",
-   "is_new": false
-  },
-  {
-   "ticker": "AMSC",
-   "symbol": "NASDAQ:AMSC",
-   "name": "American Superconductor Corporation",
-   "sector": "Producer Manufacturing",
-   "industry": "Electrical Products",
-   "price": 25.64,
-   "change_pct": -0.38850038850038027,
-   "high_52w": 60.18,
-   "high_52w_date": "2026-05-11",
-   "low_52w": 18.7001,
-   "drawdown_pct": 57.39,
-   "drawdown_vs_6m_high_pct": 38.47,
-   "market_cap": 1242387685,
-   "revenue_fy": [
-    105984000,
-    145639000,
-    222818000,
-    299155000
-   ],
-   "revenue_yoy_pct": [
-    37.42,
-    52.99,
-    34.26
-   ],
-   "ebitda_fy": 25314000,
-   "ebitda_fy_hist": [
-    -26530000,
-    -1966000,
-    13236000,
-    25314000
-   ],
-   "eps_fy_hist": [
-    -1.2583,
-    -0.3725,
-    0.1631,
-    3.1158
-   ],
-   "fy_end": "2026-03-31",
-   "next_earnings": "2027-02-03",
-   "perf": {
-    "W": 5.211325400082067,
-    "1M": 16.43960036330609,
-    "3M": -15.155526141628055,
-    "6M": -34.18891170431211,
-    "Y": -18.83507439062994
-   },
-   "ladder": [
-    {
-     "t": "1Y",
-     "p": 31.59
-    },
-    {
-     "t": "6M",
-     "p": 38.96
-    },
-    {
-     "t": "3M",
-     "p": 30.22
-    },
-    {
-     "t": "1M",
-     "p": 22.02
-    },
-    {
-     "t": "1W",
-     "p": 24.37
-    },
-    {
-     "t": "Now",
-     "p": 25.64
-    }
-   ],
-   "fragile": false,
-   "status": "Pass",
-   "fails": [],
-   "tv_url": "https://www.tradingview.com/symbols/NASDAQ-AMSC/",
    "is_new": false
   },
   {
@@ -3331,85 +2778,6 @@
    "is_new": false
   },
   {
-   "ticker": "SVM",
-   "symbol": "AMEX:SVM",
-   "name": "Silvercorp Metals Inc.",
-   "sector": "Non-Energy Minerals",
-   "industry": "Precious Metals",
-   "price": 7.02,
-   "change_pct": 2.18340611353711,
-   "high_52w": 15.77,
-   "high_52w_date": "2026-05-13",
-   "low_52w": 6.125,
-   "drawdown_pct": 55.49,
-   "drawdown_vs_6m_high_pct": 48.63,
-   "market_cap": 1550612770.102,
-   "revenue_fy": [
-    203579356.1991511,
-    214263052.86923155,
-    288875854.6999287,
-    435338189.8732594
-   ],
-   "revenue_yoy_pct": [
-    5.25,
-    34.82,
-    50.7
-   ],
-   "ebitda_fy": 268008192.5868,
-   "ebitda_fy_hist": [
-    85003324.25799999,
-    95052115.78199999,
-    134160867.5828,
-    268008192.5868
-   ],
-   "eps_fy_hist": [
-    0.11394153999999998,
-    0.20425994,
-    0.275643028,
-    -0.045004392000000004
-   ],
-   "fy_end": "2026-03-31",
-   "next_earnings": "2027-02-11",
-   "perf": {
-    "W": 1.445086705202307,
-    "1M": -5.135135135135146,
-    "3M": -37.87610619469027,
-    "6M": -34.81894150417828,
-    "Y": -23.1106243154436
-   },
-   "ladder": [
-    {
-     "t": "1Y",
-     "p": 9.13
-    },
-    {
-     "t": "6M",
-     "p": 10.77
-    },
-    {
-     "t": "3M",
-     "p": 11.3
-    },
-    {
-     "t": "1M",
-     "p": 7.4
-    },
-    {
-     "t": "1W",
-     "p": 6.92
-    },
-    {
-     "t": "Now",
-     "p": 7.02
-    }
-   ],
-   "fragile": false,
-   "status": "Pass",
-   "fails": [],
-   "tv_url": "https://www.tradingview.com/symbols/AMEX-SVM/",
-   "is_new": false
-  },
-  {
    "ticker": "SOFI",
    "symbol": "NASDAQ:SOFI",
    "name": "SoFi Technologies, Inc.",
@@ -3568,85 +2936,6 @@
    "is_new": false
   },
   {
-   "ticker": "BL",
-   "symbol": "NASDAQ:BL",
-   "name": "BlackLine, Inc.",
-   "sector": "Technology Services",
-   "industry": "Packaged Software",
-   "price": 26.09,
-   "change_pct": -2.138034508627158,
-   "high_52w": 58.25,
-   "high_52w_date": "2026-01-12",
-   "low_52w": 23.63,
-   "drawdown_pct": 55.21,
-   "drawdown_vs_6m_high_pct": 26.03,
-   "market_cap": 1489971062,
-   "revenue_fy": [
-    522938000,
-    589996000,
-    653336000,
-    700427000
-   ],
-   "revenue_yoy_pct": [
-    12.82,
-    10.74,
-    7.21
-   ],
-   "ebitda_fy": 92321000,
-   "ebitda_fy_hist": [
-    -46571000,
-    108960000,
-    70601000,
-    92321000
-   ],
-   "eps_fy_hist": [
-    -0.4936,
-    0.8683,
-    2.5942,
-    0.3991
-   ],
-   "fy_end": "2025-12-31",
-   "next_earnings": "2027-02-16",
-   "perf": {
-    "W": 9.163179916317997,
-    "1M": 4.276578737010393,
-    "3M": -7.053794086213041,
-    "6M": -2.9389880952380922,
-    "Y": -54.986197377501725
-   },
-   "ladder": [
-    {
-     "t": "1Y",
-     "p": 57.96
-    },
-    {
-     "t": "6M",
-     "p": 26.88
-    },
-    {
-     "t": "3M",
-     "p": 28.07
-    },
-    {
-     "t": "1M",
-     "p": 25.02
-    },
-    {
-     "t": "1W",
-     "p": 23.9
-    },
-    {
-     "t": "Now",
-     "p": 26.09
-    }
-   ],
-   "fragile": false,
-   "status": "Pass",
-   "fails": [],
-   "tv_url": "https://www.tradingview.com/symbols/NASDAQ-BL/",
-   "is_new": false
-  },
-  {
    "ticker": "CDE",
    "symbol": "NYSE:CDE",
    "name": "Coeur Mining, Inc.",
@@ -3726,164 +3015,6 @@
    "is_new": false
   },
   {
-   "ticker": "MLCO",
-   "symbol": "NASDAQ:MLCO",
-   "name": "Melco Resorts & Entertainment Limited",
-   "sector": "Consumer Services",
-   "industry": "Hotels/Resorts/Cruise lines",
-   "price": 3.63,
-   "change_pct": 0.276243093922646,
-   "high_52w": 8.0701,
-   "high_52w_date": "2025-12-26",
-   "low_52w": 3.53,
-   "drawdown_pct": 55.02,
-   "drawdown_vs_6m_high_pct": 37.84,
-   "market_cap": 1299233496,
-   "revenue_fy": [
-    1348372944.8019202,
-    3771965302.60121,
-    4640539426.72828,
-    5176954561.14273
-   ],
-   "revenue_yoy_pct": [
-    179.74,
-    23.03,
-    11.56
-   ],
-   "ebitda_fy": 1237294690,
-   "ebitda_fy_hist": [
-    -227971800,
-    857370070,
-    1060769780.0000001,
-    1237294690
-   ],
-   "eps_fy_hist": [
-    -2.0043,
-    -0.7454,
-    0.1008,
-    0.4662
-   ],
-   "fy_end": "2025-12-31",
-   "next_earnings": "2027-03-04",
-   "perf": {
-    "W": -11.463414634146336,
-    "1M": -10.810810810810821,
-    "3M": -23.25581395348838,
-    "6M": -30.592734225621424,
-    "Y": -54.39698492462312
-   },
-   "ladder": [
-    {
-     "t": "1Y",
-     "p": 7.96
-    },
-    {
-     "t": "6M",
-     "p": 5.23
-    },
-    {
-     "t": "3M",
-     "p": 4.73
-    },
-    {
-     "t": "1M",
-     "p": 4.07
-    },
-    {
-     "t": "1W",
-     "p": 4.1
-    },
-    {
-     "t": "Now",
-     "p": 3.63
-    }
-   ],
-   "fragile": true,
-   "status": "Pass (fragile)",
-   "fails": [],
-   "tv_url": "https://www.tradingview.com/symbols/NASDAQ-MLCO/",
-   "is_new": false
-  },
-  {
-   "ticker": "AORT",
-   "symbol": "NYSE:AORT",
-   "name": "Artivion, Inc.",
-   "sector": "Health Technology",
-   "industry": "Medical Specialties",
-   "price": 21.19,
-   "change_pct": -1.3959981386691351,
-   "high_52w": 47.06,
-   "high_52w_date": "2025-12-26",
-   "low_52w": 18.115,
-   "drawdown_pct": 54.97,
-   "drawdown_vs_6m_high_pct": 29.69,
-   "market_cap": 1033855295.0000001,
-   "revenue_fy": [
-    313789000,
-    354004000,
-    388537000,
-    441330000
-   ],
-   "revenue_yoy_pct": [
-    12.82,
-    9.75,
-    13.59
-   ],
-   "ebitda_fy": 56643000,
-   "ebitda_fy_hist": [
-    37426000,
-    37864000,
-    51693000,
-    56643000
-   ],
-   "eps_fy_hist": [
-    -0.477,
-    -0.7502,
-    -0.32,
-    0.2152
-   ],
-   "fy_end": "2025-12-31",
-   "next_earnings": "2027-02-18",
-   "perf": {
-    "W": 1.0491177873152238,
-    "1M": 13.741277509393464,
-    "3M": -10.173802458668922,
-    "6M": -6.072695035460982,
-    "Y": -54.74156343442973
-   },
-   "ladder": [
-    {
-     "t": "1Y",
-     "p": 46.82
-    },
-    {
-     "t": "6M",
-     "p": 22.56
-    },
-    {
-     "t": "3M",
-     "p": 23.59
-    },
-    {
-     "t": "1M",
-     "p": 18.63
-    },
-    {
-     "t": "1W",
-     "p": 20.97
-    },
-    {
-     "t": "Now",
-     "p": 21.19
-    }
-   ],
-   "fragile": true,
-   "status": "Pass (fragile)",
-   "fails": [],
-   "tv_url": "https://www.tradingview.com/symbols/NYSE-AORT/",
-   "is_new": false
-  },
-  {
    "ticker": "SYM",
    "symbol": "NASDAQ:SYM",
    "name": "Symbotic Inc.",
@@ -3960,85 +3091,6 @@
    "status": "Pass",
    "fails": [],
    "tv_url": "https://www.tradingview.com/symbols/NASDAQ-SYM/",
-   "is_new": false
-  },
-  {
-   "ticker": "BLBD",
-   "symbol": "NASDAQ:BLBD",
-   "name": "Blue Bird Corporation",
-   "sector": "Consumer Durables",
-   "industry": "Motor Vehicles",
-   "price": 38.01,
-   "change_pct": 3.0360531309297842,
-   "high_52w": 83.39,
-   "high_52w_date": "2026-07-21",
-   "low_52w": 36.21,
-   "drawdown_pct": 54.42,
-   "drawdown_vs_6m_high_pct": 54.42,
-   "market_cap": 1190498800,
-   "revenue_fy": [
-    1132793000,
-    1347154000,
-    1480099000,
-    1805866000
-   ],
-   "revenue_yoy_pct": [
-    18.92,
-    9.87,
-    22.01
-   ],
-   "ebitda_fy": 233724000,
-   "ebitda_fy_hist": [
-    68757000,
-    153431000,
-    182466000,
-    233724000
-   ],
-   "eps_fy_hist": [
-    0.7425,
-    3.2707,
-    4.0086,
-    8.9249
-   ],
-   "fy_end": "2026-09-30",
-   "next_earnings": "2027-02-10",
-   "perf": {
-    "W": -0.31471282454761224,
-    "1M": -35.16970834044005,
-    "3M": -34.07908428720083,
-    "6M": -51.344086021505376,
-    "Y": -27.197854817084853
-   },
-   "ladder": [
-    {
-     "t": "1Y",
-     "p": 52.21
-    },
-    {
-     "t": "6M",
-     "p": 78.12
-    },
-    {
-     "t": "3M",
-     "p": 57.66
-    },
-    {
-     "t": "1M",
-     "p": 58.63
-    },
-    {
-     "t": "1W",
-     "p": 38.13
-    },
-    {
-     "t": "Now",
-     "p": 38.01
-    }
-   ],
-   "fragile": false,
-   "status": "Pass",
-   "fails": [],
-   "tv_url": "https://www.tradingview.com/symbols/NASDAQ-BLBD/",
    "is_new": false
   },
   {
@@ -4437,85 +3489,6 @@
    "is_new": false
   },
   {
-   "ticker": "CMPR",
-   "symbol": "NASDAQ:CMPR",
-   "name": "Cimpress plc",
-   "sector": "Commercial Services",
-   "industry": "Commercial Printing/Forms",
-   "price": 50.305,
-   "change_pct": -1.5942879499217484,
-   "high_52w": 106.575,
-   "high_52w_date": "2026-07-16",
-   "low_52w": 48,
-   "drawdown_pct": 52.8,
-   "drawdown_vs_6m_high_pct": 52.8,
-   "market_cap": 1238558276,
-   "revenue_fy": [
-    3079627000.01622,
-    3291856000.03518,
-    3403079000.01018,
-    3736643000.03479
-   ],
-   "revenue_yoy_pct": [
-    6.89,
-    3.38,
-    9.8
-   ],
-   "ebitda_fy": 409124000,
-   "ebitda_fy_hist": [
-    269103000,
-    399538000,
-    372929000,
-    409124000
-   ],
-   "eps_fy_hist": [
-    -7.0841,
-    6.6413,
-    0.5999,
-    3.9252
-   ],
-   "fy_end": "2026-06-30",
-   "next_earnings": "2027-02-03",
-   "perf": {
-    "W": -0.6811451135241834,
-    "1M": -9.245895724337002,
-    "3M": -35.473319651103125,
-    "6M": -43.79957546642834,
-    "Y": -29.839609483960952
-   },
-   "ladder": [
-    {
-     "t": "1Y",
-     "p": 71.7
-    },
-    {
-     "t": "6M",
-     "p": 89.51
-    },
-    {
-     "t": "3M",
-     "p": 77.96
-    },
-    {
-     "t": "1M",
-     "p": 55.43
-    },
-    {
-     "t": "1W",
-     "p": 50.65
-    },
-    {
-     "t": "Now",
-     "p": 50.305
-    }
-   ],
-   "fragile": false,
-   "status": "Pass",
-   "fails": [],
-   "tv_url": "https://www.tradingview.com/symbols/NASDAQ-CMPR/",
-   "is_new": false
-  },
-  {
    "ticker": "AGX",
    "symbol": "NYSE:AGX",
    "name": "Argan, Inc.",
@@ -4911,85 +3884,6 @@
    "is_new": false
   },
   {
-   "ticker": "ALVO",
-   "symbol": "NASDAQ:ALVO",
-   "name": "Alvotech",
-   "sector": "Health Technology",
-   "industry": "Biotechnology",
-   "price": 3.13,
-   "change_pct": 1.9543973941368098,
-   "high_52w": 6.53,
-   "high_52w_date": "2026-10-05",
-   "low_52w": 2.445,
-   "drawdown_pct": 52.07,
-   "drawdown_vs_6m_high_pct": 52.07,
-   "market_cap": 1117723060,
-   "revenue_fy": [
-    83029000,
-    91434000,
-    489682000,
-    586321000
-   ],
-   "revenue_yoy_pct": [
-    10.12,
-    435.56,
-    19.74
-   ],
-   "ebitda_fy": 113475000,
-   "ebitda_fy_hist": [
-    -325266000,
-    -330819000,
-    98649000,
-    113475000
-   ],
-   "eps_fy_hist": [
-    -2.5975,
-    -2.4278,
-    -0.8654,
-    0.0964
-   ],
-   "fy_end": "2025-12-31",
-   "next_earnings": "2027-03-10",
-   "perf": {
-    "W": 18.11320754716981,
-    "1M": -27.039627039627042,
-    "3M": -45.56521739130435,
-    "6M": -12.078651685393263,
-    "Y": -37.4
-   },
-   "ladder": [
-    {
-     "t": "1Y",
-     "p": 5.0
-    },
-    {
-     "t": "6M",
-     "p": 3.56
-    },
-    {
-     "t": "3M",
-     "p": 5.75
-    },
-    {
-     "t": "1M",
-     "p": 4.29
-    },
-    {
-     "t": "1W",
-     "p": 2.65
-    },
-    {
-     "t": "Now",
-     "p": 3.13
-    }
-   ],
-   "fragile": false,
-   "status": "Pass",
-   "fails": [],
-   "tv_url": "https://www.tradingview.com/symbols/NASDAQ-ALVO/",
-   "is_new": false
-  },
-  {
    "ticker": "CLS",
    "symbol": "NYSE:CLS",
    "name": "Celestica, Inc.",
@@ -5306,85 +4200,6 @@
    "is_new": false
   },
   {
-   "ticker": "PDFS",
-   "symbol": "NASDAQ:PDFS",
-   "name": "PDF Solutions, Inc.",
-   "sector": "Technology Services",
-   "industry": "Information Technology Services",
-   "price": 34.95,
-   "change_pct": 2.4626209322779347,
-   "high_52w": 71.685,
-   "high_52w_date": "2026-06-30",
-   "low_52w": 26.585,
-   "drawdown_pct": 51.25,
-   "drawdown_vs_6m_high_pct": 51.25,
-   "market_cap": 1476687529,
-   "revenue_fy": [
-    148549000,
-    165835000,
-    179465000,
-    219024000
-   ],
-   "revenue_yoy_pct": [
-    11.64,
-    8.22,
-    22.04
-   ],
-   "ebitda_fy": 17187000,
-   "ebitda_fy_hist": [
-    6818000,
-    8385999.999999999,
-    7794000,
-    17187000
-   ],
-   "eps_fy_hist": [
-    -0.0919,
-    0.0817,
-    0.1051,
-    -0.0163
-   ],
-   "fy_end": "2025-12-31",
-   "next_earnings": "2027-02-18",
-   "perf": {
-    "W": -1.5215553677092113,
-    "1M": 2.1332554061952194,
-    "3M": -26.744917208132463,
-    "6M": -46.819841752891044,
-    "Y": 20.475698035160292
-   },
-   "ladder": [
-    {
-     "t": "1Y",
-     "p": 29.01
-    },
-    {
-     "t": "6M",
-     "p": 65.72
-    },
-    {
-     "t": "3M",
-     "p": 47.71
-    },
-    {
-     "t": "1M",
-     "p": 34.22
-    },
-    {
-     "t": "1W",
-     "p": 35.49
-    },
-    {
-     "t": "Now",
-     "p": 34.95
-    }
-   ],
-   "fragile": false,
-   "status": "Pass",
-   "fails": [],
-   "tv_url": "https://www.tradingview.com/symbols/NASDAQ-PDFS/",
-   "is_new": false
-  },
-  {
    "ticker": "ROAD",
    "symbol": "NASDAQ:ROAD",
    "name": "Construction Partners, Inc.",
@@ -5628,89 +4443,6 @@
    "tv_url": "https://www.tradingview.com/symbols/NASDAQ-APLD/"
   },
   {
-   "ticker": "CHRN",
-   "symbol": "NASDAQ:CHRN",
-   "name": "ChronoScale Holdings Corporation",
-   "sector": "Technology Services",
-   "industry": "Data Processing Services",
-   "price": 7.1,
-   "change_pct": -0.9762900976290136,
-   "high_52w": 30,
-   "high_52w_date": "2026-07-15",
-   "low_52w": 5.35,
-   "drawdown_pct": 76.33,
-   "drawdown_vs_6m_high_pct": 76.33,
-   "market_cap": 1172595167,
-   "revenue_fy": [
-    12912000,
-    18279000,
-    17925000,
-    71604000
-   ],
-   "revenue_yoy_pct": [
-    41.57,
-    -1.94,
-    299.46
-   ],
-   "ebitda_fy": 23441000,
-   "ebitda_fy_hist": [
-    -14669000,
-    -13414000,
-    -8852000,
-    23441000
-   ],
-   "eps_fy_hist": [
-    -17.451,
-    -16.4397,
-    -8.4297,
-    -0.3628
-   ],
-   "fy_end": "2026-05-31",
-   "next_earnings": "2026-12-29",
-   "perf": {
-    "W": -17.05607476635515,
-    "1M": -21.546961325966862,
-    "3M": -64.97286630488406,
-    "6M": -66.7758540009359,
-    "Y": 35.238095238095234
-   },
-   "ladder": [
-    {
-     "t": "1Y",
-     "p": 5.25
-    },
-    {
-     "t": "6M",
-     "p": 21.37
-    },
-    {
-     "t": "3M",
-     "p": 20.27
-    },
-    {
-     "t": "1M",
-     "p": 9.05
-    },
-    {
-     "t": "1W",
-     "p": 8.56
-    },
-    {
-     "t": "Now",
-     "p": 7.1
-    }
-   ],
-   "fragile": false,
-   "status": "Borderline",
-   "fails": [
-    {
-     "rule": "revenue",
-     "detail": "revenue fell or was flat in 1 of 3 years (worst -1.9%)"
-    }
-   ],
-   "tv_url": "https://www.tradingview.com/symbols/NASDAQ-CHRN/"
-  },
-  {
    "ticker": "PL",
    "symbol": "NYSE:PL",
    "name": "Planet Labs PBC",
@@ -5875,255 +4607,6 @@
     }
    ],
    "tv_url": "https://www.tradingview.com/symbols/NASDAQ-GDS/"
-  },
-  {
-   "ticker": "MARA",
-   "symbol": "NASDAQ:MARA",
-   "name": "MARA Holdings, Inc.",
-   "sector": "Technology Services",
-   "industry": "Data Processing Services",
-   "price": 4.77,
-   "change_pct": 4.8351648351648295,
-   "high_52w": 16.43,
-   "high_52w_date": "2026-06-22",
-   "low_52w": 4.04,
-   "drawdown_pct": 70.97,
-   "drawdown_vs_6m_high_pct": 67.97,
-   "market_cap": 1847928533,
-   "revenue_fy": [
-    117753000,
-    387508000,
-    656378000,
-    907093000
-   ],
-   "revenue_yoy_pct": [
-    229.09,
-    69.38,
-    38.2
-   ],
-   "ebitda_fy": -47396000,
-   "ebitda_fy_hist": [
-    11080000,
-    68940000,
-    -40974000,
-    -47396000
-   ],
-   "eps_fy_hist": [
-    -6.1165,
-    1.409,
-    1.8666,
-    -3.6926
-   ],
-   "fy_end": "2025-12-31",
-   "next_earnings": "2027-03-03",
-   "perf": {
-    "W": 10.161662817551951,
-    "1M": -18.80851063829788,
-    "3M": -63.50420811017598,
-    "6M": -64.87481590574374,
-    "Y": -52.25225225225226
-   },
-   "ladder": [
-    {
-     "t": "1Y",
-     "p": 9.99
-    },
-    {
-     "t": "6M",
-     "p": 13.58
-    },
-    {
-     "t": "3M",
-     "p": 13.07
-    },
-    {
-     "t": "1M",
-     "p": 5.875
-    },
-    {
-     "t": "1W",
-     "p": 4.33
-    },
-    {
-     "t": "Now",
-     "p": 4.77
-    }
-   ],
-   "fragile": false,
-   "status": "Borderline",
-   "fails": [
-    {
-     "rule": "ebitda",
-     "detail": "latest-FY EBITDA US$-47m, needs > US$0m"
-    }
-   ],
-   "tv_url": "https://www.tradingview.com/symbols/NASDAQ-MARA/"
-  },
-  {
-   "ticker": "UPWK",
-   "symbol": "NASDAQ:UPWK",
-   "name": "Upwork Inc.",
-   "sector": "Commercial Services",
-   "industry": "Personnel Services",
-   "price": 6.98,
-   "change_pct": -3.32409972299168,
-   "high_52w": 22.8399,
-   "high_52w_date": "2026-01-26",
-   "low_52w": 6.785,
-   "drawdown_pct": 69.44,
-   "drawdown_vs_6m_high_pct": 34.06,
-   "market_cap": 877924424,
-   "revenue_fy": [
-    618318000,
-    689136000,
-    769325000,
-    787784000
-   ],
-   "revenue_yoy_pct": [
-    11.45,
-    11.64,
-    2.4
-   ],
-   "ebitda_fy": 156558000,
-   "ebitda_fy_hist": [
-    -80738000,
-    2258000,
-    83656000,
-    156558000
-   ],
-   "eps_fy_hist": [
-    -0.6887,
-    0.3479,
-    1.6134,
-    0.8712
-   ],
-   "fy_end": "2025-12-31",
-   "next_earnings": "2027-02-17",
-   "perf": {
-    "W": 0.9837962962963036,
-    "1M": -19.99999999999999,
-    "3M": -14.355828220858895,
-    "6M": -10.969387755102034,
-    "Y": -67.01323251417769
-   },
-   "ladder": [
-    {
-     "t": "1Y",
-     "p": 21.16
-    },
-    {
-     "t": "6M",
-     "p": 7.84
-    },
-    {
-     "t": "3M",
-     "p": 8.15
-    },
-    {
-     "t": "1M",
-     "p": 8.725
-    },
-    {
-     "t": "1W",
-     "p": 6.912
-    },
-    {
-     "t": "Now",
-     "p": 6.98
-    }
-   ],
-   "fragile": false,
-   "status": "Borderline",
-   "fails": [
-    {
-     "rule": "mcap",
-     "detail": "US$878m, below US$1,000m floor"
-    }
-   ],
-   "tv_url": "https://www.tradingview.com/symbols/NASDAQ-UPWK/"
-  },
-  {
-   "ticker": "AMPX",
-   "symbol": "NYSE:AMPX",
-   "name": "Amprius Technologies, Inc.",
-   "sector": "Producer Manufacturing",
-   "industry": "Electrical Products",
-   "price": 7.99,
-   "change_pct": -4.196642685851315,
-   "high_52w": 24.225,
-   "high_52w_date": "2026-06-02",
-   "low_52w": 5.1514,
-   "drawdown_pct": 67.02,
-   "drawdown_vs_6m_high_pct": 45.2,
-   "market_cap": 1171682456,
-   "revenue_fy": [
-    4409000,
-    9053000,
-    24167000,
-    73011000
-   ],
-   "revenue_yoy_pct": [
-    105.33,
-    166.95,
-    202.11
-   ],
-   "ebitda_fy": -19756000,
-   "ebitda_fy_hist": [
-    -15946000,
-    -33846000,
-    -39346000,
-    -19756000
-   ],
-   "eps_fy_hist": [
-    -0.2048,
-    -0.4266,
-    -0.4456,
-    -0.3532
-   ],
-   "fy_end": "2025-12-31",
-   "next_earnings": "2027-03-25",
-   "perf": {
-    "W": 13.25301204819278,
-    "1M": 25.43171114599686,
-    "3M": -15.983175604626704,
-    "6M": -34.02146985962015,
-    "Y": -9.101251422070522
-   },
-   "ladder": [
-    {
-     "t": "1Y",
-     "p": 8.79
-    },
-    {
-     "t": "6M",
-     "p": 12.11
-    },
-    {
-     "t": "3M",
-     "p": 9.51
-    },
-    {
-     "t": "1M",
-     "p": 6.37
-    },
-    {
-     "t": "1W",
-     "p": 7.055
-    },
-    {
-     "t": "Now",
-     "p": 7.99
-    }
-   ],
-   "fragile": false,
-   "status": "Borderline",
-   "fails": [
-    {
-     "rule": "ebitda",
-     "detail": "latest-FY EBITDA US$-20m, needs > US$0m"
-    }
-   ],
-   "tv_url": "https://www.tradingview.com/symbols/NYSE-AMPX/"
   },
   {
    "ticker": "CRCL",
@@ -6541,76 +5024,242 @@
    "tv_url": "https://www.tradingview.com/symbols/NASDAQ-CAMT/"
   },
   {
-   "ticker": "QUBT",
-   "symbol": "NASDAQ:QUBT",
-   "name": "Quantum Computing Inc.",
-   "sector": "Technology Services",
-   "industry": "Information Technology Services",
-   "price": 5.505,
-   "change_pct": -3.7587412587412565,
-   "high_52w": 14.45,
-   "high_52w_date": "2026-05-12",
-   "low_52w": 3.98,
-   "drawdown_pct": 61.9,
-   "drawdown_vs_6m_high_pct": 45.5,
-   "market_cap": 1249259380,
+   "ticker": "BGSI",
+   "symbol": "NYSE:BGSI",
+   "name": "Boyd Group Services Inc.",
+   "sector": "Consumer Services",
+   "industry": "Other Consumer Services",
+   "price": 77.07,
+   "change_pct": -0.14252396994041674,
+   "high_52w": 183.1,
+   "high_52w_date": "2026-02-11",
+   "low_52w": 67.36,
+   "drawdown_pct": 57.91,
+   "drawdown_vs_6m_high_pct": 33.31,
+   "market_cap": 2133512563.0776,
    "revenue_fy": [
-    136000,
-    358000,
-    373000,
-    682000
+    2335943038.2718663,
+    3000013929.154713,
+    2922923532.7061057,
+    3197810286.2265706
    ],
    "revenue_yoy_pct": [
-    163.24,
-    4.19,
-    82.84
+    28.43,
+    -2.57,
+    9.4
    ],
-   "ebitda_fy": -46134000,
+   "ebitda_fy": 382893443.856,
    "ebitda_fy_hist": [
-    -26782000,
-    -22936000,
-    -22139000,
-    -46134000
+    262663197.261,
+    375000209.265,
+    318743097.284,
+    382893443.856
    ],
    "eps_fy_hist": [
-    -0.7325,
-    -0.4186,
-    -0.7301,
-    -0.1135
+    1.83207795,
+    4.109761499999999,
+    1.0881439099999999,
+    0.8344443799999999
    ],
    "fy_end": "2025-12-31",
-   "next_earnings": "2027-03-31",
+   "next_earnings": "2027-03-24",
    "perf": {
-    "W": 4.26136363636363,
-    "1M": 11.776649746192895,
-    "3M": -37.8668171557562,
-    "6M": -38.49162011173184,
-    "Y": -54.010025062656645
+    "W": 7.745002097022217,
+    "1M": 4.092382495948118,
+    "3M": -2.8366111951588504,
+    "6M": -19.50913838120105,
+    "Y": -52.02912983941243
    },
    "ladder": [
     {
      "t": "1Y",
-     "p": 11.97
+     "p": 160.66
     },
     {
      "t": "6M",
-     "p": 8.95
+     "p": 95.75
     },
     {
      "t": "3M",
-     "p": 8.86
+     "p": 79.32
     },
     {
      "t": "1M",
-     "p": 4.925
+     "p": 74.04
     },
     {
      "t": "1W",
-     "p": 5.28
+     "p": 71.53
     },
     {
      "t": "Now",
-     "p": 5.505
+     "p": 77.07
+    }
+   ],
+   "fragile": false,
+   "status": "Borderline",
+   "fails": [
+    {
+     "rule": "revenue",
+     "detail": "revenue fell or was flat in 1 of 3 years (worst -2.6%)"
+    }
+   ],
+   "tv_url": "https://www.tradingview.com/symbols/NYSE-BGSI/"
+  },
+  {
+   "ticker": "MKSI",
+   "symbol": "NASDAQ:MKSI",
+   "name": "MKS Inc.",
+   "sector": "Producer Manufacturing",
+   "industry": "Industrial Machinery",
+   "price": 194.63,
+   "change_pct": -0.2562394301235074,
+   "high_52w": 447.62,
+   "high_52w_date": "2026-06-30",
+   "low_52w": 159.56,
+   "drawdown_pct": 56.52,
+   "drawdown_vs_6m_high_pct": 56.52,
+   "market_cap": 13160973529,
+   "revenue_fy": [
+    3547000000,
+    3622000000,
+    3586000000,
+    3931000000
+   ],
+   "revenue_yoy_pct": [
+    2.11,
+    -0.99,
+    9.62
+   ],
+   "ebitda_fy": 907000000,
+   "ebitda_fy_hist": [
+    870000000,
+    774000000,
+    860000000,
+    907000000
+   ],
+   "eps_fy_hist": [
+    5.5779,
+    -27.5599,
+    2.8232,
+    4.3834
+   ],
+   "fy_end": "2025-12-31",
+   "next_earnings": "2027-01-27",
+   "perf": {
+    "W": -4.3305151395989,
+    "1M": -9.789107763615297,
+    "3M": -24.162250623441395,
+    "6M": -50.61906936621505,
+    "Y": 21.416094822208347
+   },
+   "ladder": [
+    {
+     "t": "1Y",
+     "p": 160.3
+    },
+    {
+     "t": "6M",
+     "p": 394.14
+    },
+    {
+     "t": "3M",
+     "p": 256.64
+    },
+    {
+     "t": "1M",
+     "p": 215.75
+    },
+    {
+     "t": "1W",
+     "p": 203.44
+    },
+    {
+     "t": "Now",
+     "p": 194.63
+    }
+   ],
+   "fragile": false,
+   "status": "Borderline",
+   "fails": [
+    {
+     "rule": "revenue",
+     "detail": "revenue fell or was flat in 1 of 3 years (worst -1.0%)"
+    }
+   ],
+   "tv_url": "https://www.tradingview.com/symbols/NASDAQ-MKSI/"
+  },
+  {
+   "ticker": "OUST",
+   "symbol": "NASDAQ:OUST",
+   "name": "Ouster, Inc.",
+   "sector": "Electronic Technology",
+   "industry": "Semiconductors",
+   "price": 28.79,
+   "change_pct": -2.867746288798925,
+   "high_52w": 63.79,
+   "high_52w_date": "2026-06-30",
+   "low_52w": 16.4,
+   "drawdown_pct": 54.87,
+   "drawdown_vs_6m_high_pct": 54.87,
+   "market_cap": 2101588577,
+   "revenue_fy": [
+    41029000,
+    83279000,
+    111101000,
+    169384000
+   ],
+   "revenue_yoy_pct": [
+    102.98,
+    33.41,
+    52.46
+   ],
+   "ebitda_fy": -69110000,
+   "ebitda_fy_hist": [
+    -133237000,
+    -161735000,
+    -89437000,
+    -69110000
+   ],
+   "eps_fy_hist": [
+    -7.7876,
+    -10.0996,
+    -2.0832,
+    -1.0718
+   ],
+   "fy_end": "2025-12-31",
+   "next_earnings": "2027-03-25",
+   "perf": {
+    "W": 8.43691148775894,
+    "1M": 3.7477477477477446,
+    "3M": -25.12353706111834,
+    "6M": -28.025,
+    "Y": 27.785175321793155
+   },
+   "ladder": [
+    {
+     "t": "1Y",
+     "p": 22.53
+    },
+    {
+     "t": "6M",
+     "p": 40.0
+    },
+    {
+     "t": "3M",
+     "p": 38.45
+    },
+    {
+     "t": "1M",
+     "p": 27.75
+    },
+    {
+     "t": "1W",
+     "p": 26.55
+    },
+    {
+     "t": "Now",
+     "p": 28.79
     }
    ],
    "fragile": false,
@@ -6618,82 +5267,82 @@
    "fails": [
     {
      "rule": "ebitda",
-     "detail": "latest-FY EBITDA US$-46m, needs > US$0m"
+     "detail": "latest-FY EBITDA US$-69m, needs > US$0m"
     }
    ],
-   "tv_url": "https://www.tradingview.com/symbols/NASDAQ-QUBT/"
+   "tv_url": "https://www.tradingview.com/symbols/NASDAQ-OUST/"
   },
   {
-   "ticker": "ETOR",
-   "symbol": "NASDAQ:ETOR",
-   "name": "eToro Group Ltd.",
-   "sector": "Technology Services",
-   "industry": "Packaged Software",
-   "price": 17.83,
-   "change_pct": 2.0022883295194385,
-   "high_52w": 43.315,
-   "high_52w_date": "2026-05-29",
-   "low_52w": 16.8,
-   "drawdown_pct": 58.84,
-   "drawdown_vs_6m_high_pct": 57.83,
-   "market_cap": 1444410578,
+   "ticker": "APTV",
+   "symbol": "NYSE:APTV",
+   "name": "Aptiv PLC",
+   "sector": "Producer Manufacturing",
+   "industry": "Electrical Products",
+   "price": 37.31,
+   "change_pct": 1.3583265417006247,
+   "high_52w": 78.49,
+   "high_52w_date": "2026-06-03",
+   "low_52w": 33.75,
+   "drawdown_pct": 52.47,
+   "drawdown_vs_6m_high_pct": 40.75,
+   "market_cap": 7552666721,
    "revenue_fy": [
-    602298000.000819,
-    589452000.0003179,
-    837494000.00159,
-    925726000.0020479
+    17489000000,
+    20051000000,
+    19713000000,
+    20398000000
    ],
    "revenue_yoy_pct": [
-    -2.13,
-    42.08,
-    10.54
+    14.65,
+    -1.69,
+    3.47
    ],
-   "ebitda_fy": 271837000,
+   "ebitda_fy": 2883000000,
    "ebitda_fy_hist": [
-    -186680000,
-    43772000,
-    260970000.00000003,
-    271837000
+    2119000000,
+    2562000000,
+    3026000000,
+    2883000000
    ],
    "eps_fy_hist": [
-    -2.6599,
-    0.1888,
-    2.3803,
-    2.5831
+    1.9601,
+    10.5048,
+    6.9701,
+    0.75
    ],
    "fy_end": "2025-12-31",
-   "next_earnings": "2027-02-23",
+   "next_earnings": "2027-02-10",
    "perf": {
-    "W": 4.944084755738669,
-    "1M": -9.584178498985805,
-    "3M": -33.47014925373135,
-    "6M": -52.68046709129512,
-    "Y": -51.02993683054106
+    "W": 10.058997050147504,
+    "1M": 1.3307984790874579,
+    "3M": -17.033577940849447,
+    "6M": -38.42218187819772,
+    "Y": -42.83091781411786
    },
    "ladder": [
     {
      "t": "1Y",
-     "p": 36.41
+     "p": 65.2625
     },
     {
      "t": "6M",
-     "p": 37.68
+     "p": 60.59
     },
     {
      "t": "3M",
-     "p": 26.8
+     "p": 44.97
     },
     {
      "t": "1M",
-     "p": 19.72
+     "p": 36.82
     },
     {
      "t": "1W",
-     "p": 16.99
+     "p": 33.9
     },
     {
      "t": "Now",
-     "p": 17.83
+     "p": 37.31
     }
    ],
    "fragile": false,
@@ -6701,96 +5350,262 @@
    "fails": [
     {
      "rule": "revenue",
-     "detail": "revenue fell or was flat in 1 of 3 years (worst -2.1%)"
+     "detail": "revenue fell or was flat in 1 of 3 years (worst -1.7%)"
     }
    ],
-   "tv_url": "https://www.tradingview.com/symbols/NASDAQ-ETOR/"
+   "tv_url": "https://www.tradingview.com/symbols/NYSE-APTV/"
   },
   {
-   "ticker": "XIFR",
-   "symbol": "NYSE:XIFR",
-   "name": "XPLR Infrastructure, LP",
-   "sector": "Utilities",
-   "industry": "Alternative Power Generation",
-   "price": 5.51,
-   "change_pct": 0.18181818181817794,
-   "high_52w": 13.25,
-   "high_52w_date": "2026-06-02",
-   "low_52w": 5.045,
-   "drawdown_pct": 58.42,
-   "drawdown_vs_6m_high_pct": 57.32,
-   "market_cap": 1063731041.9999999,
+   "ticker": "GRAB",
+   "symbol": "NASDAQ:GRAB",
+   "name": "Grab Holdings Limited",
+   "sector": "Transportation",
+   "industry": "Air Freight/Couriers",
+   "price": 2.68,
+   "change_pct": -1.1070110701106939,
+   "high_52w": 5.3595,
+   "high_52w_date": "2026-01-06",
+   "low_52w": 2.64,
+   "drawdown_pct": 50.0,
+   "drawdown_vs_6m_high_pct": 33.99,
+   "market_cap": 10819160269,
    "revenue_fy": [
-    967000000,
-    1098000000,
-    1212000000,
-    1188000000
+    1433000000,
+    2359000000,
+    2797000000,
+    3370000000
    ],
    "revenue_yoy_pct": [
-    13.55,
-    10.38,
-    -1.98
+    64.62,
+    18.57,
+    20.49
    ],
-   "ebitda_fy": 705000000,
+   "ebitda_fy": 379000000,
    "ebitda_fy_hist": [
-    579000000,
-    627000000,
-    717000000,
-    705000000
+    -1182000000,
+    -259000000,
+    75000000,
+    379000000
    ],
    "eps_fy_hist": [
-    5.6184,
-    -1.9105,
-    -0.246,
-    -0.2982
+    -0.4412,
+    -0.1114,
+    -0.0263,
+    0.0655
    ],
    "fy_end": "2025-12-31",
-   "next_earnings": "2027-01-26",
+   "next_earnings": "2027-02-25",
    "perf": {
-    "W": 7.617187499999995,
-    "1M": -18.127786032689457,
-    "3M": -48.067860508953814,
-    "6M": -52.86569717707442,
-    "Y": -42.90155440414508
+    "W": -1.4705882352941189,
+    "1M": -6.620209059233447,
+    "3M": -15.987460815047015,
+    "6M": -21.75182481751824,
+    "Y": -48.16247582205028
    },
    "ladder": [
     {
      "t": "1Y",
-     "p": 9.65
+     "p": 5.17
     },
     {
      "t": "6M",
-     "p": 11.69
+     "p": 3.425
     },
     {
      "t": "3M",
-     "p": 10.61
+     "p": 3.19
     },
     {
      "t": "1M",
-     "p": 6.73
+     "p": 2.87
     },
     {
      "t": "1W",
-     "p": 5.12
+     "p": 2.72
     },
     {
      "t": "Now",
-     "p": 5.51
+     "p": 2.68
+    }
+   ],
+   "fragile": true,
+   "status": "Borderline",
+   "fails": [
+    {
+     "rule": "drawdown",
+     "detail": "50.0% below high, needs 50% (0.0 pts short)"
+    }
+   ],
+   "tv_url": "https://www.tradingview.com/symbols/NASDAQ-GRAB/"
+  },
+  {
+   "ticker": "PLNT",
+   "symbol": "NYSE:PLNT",
+   "name": "Planet Fitness, Inc.",
+   "sector": "Consumer Services",
+   "industry": "Other Consumer Services",
+   "price": 55.31,
+   "change_pct": 0.3629105425512663,
+   "high_52w": 110.53,
+   "high_52w_date": "2026-01-02",
+   "low_52w": 37.03,
+   "drawdown_pct": 49.96,
+   "drawdown_vs_6m_high_pct": 12.88,
+   "market_cap": 4121618050,
+   "revenue_fy": [
+    936772000,
+    1071326000,
+    1181654000,
+    1324144000
+   ],
+   "revenue_yoy_pct": [
+    14.36,
+    10.3,
+    12.06
+   ],
+   "ebitda_fy": 551111000,
+   "ebitda_fy_hist": [
+    354100000,
+    422277000,
+    484544000,
+    551111000
+   ],
+   "eps_fy_hist": [
+    1.1814,
+    1.6292,
+    2.0093,
+    2.6234
+   ],
+   "fy_end": "2025-12-31",
+   "next_earnings": "2027-02-25",
+   "perf": {
+    "W": 7.02399380804954,
+    "1M": -6.222448287555094,
+    "3M": 33.24500120452904,
+    "6M": 6.079785193709248,
+    "Y": -50.372364288918796
+   },
+   "ladder": [
+    {
+     "t": "1Y",
+     "p": 111.45
+    },
+    {
+     "t": "6M",
+     "p": 52.14
+    },
+    {
+     "t": "3M",
+     "p": 41.51
+    },
+    {
+     "t": "1M",
+     "p": 58.98
+    },
+    {
+     "t": "1W",
+     "p": 51.68
+    },
+    {
+     "t": "Now",
+     "p": 55.31
+    }
+   ],
+   "fragile": true,
+   "status": "Borderline",
+   "fails": [
+    {
+     "rule": "drawdown",
+     "detail": "50.0% below high, needs 50% (0.0 pts short)"
+    }
+   ],
+   "tv_url": "https://www.tradingview.com/symbols/NYSE-PLNT/"
+  },
+  {
+   "ticker": "CCJ",
+   "symbol": "NYSE:CCJ",
+   "name": "Cameco Corporation",
+   "sector": "Non-Energy Minerals",
+   "industry": "Other Metals/Minerals",
+   "price": 67.7,
+   "change_pct": 1.5144699355225748,
+   "high_52w": 135.24,
+   "high_52w_date": "2026-01-29",
+   "low_52w": 56.7516,
+   "drawdown_pct": 49.94,
+   "drawdown_vs_6m_high_pct": 39.3,
+   "market_cap": 29444364965.7732,
+   "revenue_fy": [
+    1378025813.1000001,
+    1952463410.9999998,
+    2179047962.7999997,
+    2535543610.6
+   ],
+   "revenue_yoy_pct": [
+    41.69,
+    11.61,
+    16.36
+   ],
+   "ebitda_fy": 645199764,
+   "ebitda_fy_hist": [
+    160361226,
+    375638388,
+    524076207.5,
+    645199764
+   ],
+   "eps_fy_hist": [
+    0.16258908000000002,
+    0.6281966999999999,
+    0.27462448,
+    0.98612844
+   ],
+   "fy_end": "2025-12-31",
+   "next_earnings": "2027-02-12",
+   "perf": {
+    "W": 5.271341937490282,
+    "1M": 6.7318303641809925,
+    "3M": -24.441964285714278,
+    "6M": -33.96410456496292,
+    "Y": -26.18035110674953
+   },
+   "ladder": [
+    {
+     "t": "1Y",
+     "p": 91.71
+    },
+    {
+     "t": "6M",
+     "p": 102.52
+    },
+    {
+     "t": "3M",
+     "p": 89.6
+    },
+    {
+     "t": "1M",
+     "p": 63.43
+    },
+    {
+     "t": "1W",
+     "p": 64.31
+    },
+    {
+     "t": "Now",
+     "p": 67.7
     }
    ],
    "fragile": false,
    "status": "Borderline",
    "fails": [
     {
-     "rule": "revenue",
-     "detail": "revenue fell or was flat in 1 of 3 years (worst -2.0%)"
+     "rule": "drawdown",
+     "detail": "49.9% below high, needs 50% (0.1 pts short)"
     }
    ],
-   "tv_url": "https://www.tradingview.com/symbols/NYSE-XIFR/"
+   "tv_url": "https://www.tradingview.com/symbols/NYSE-CCJ/"
   }
  ],
- "borderline_count": 92,
+ "borderline_count": 66,
  "changes": {
   "since": null,
   "added": [],

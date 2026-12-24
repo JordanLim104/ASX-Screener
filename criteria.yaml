@@ -10,7 +10,7 @@ market_cap:
 markets:
   us:
     market_cap:
-      min: 1000000000      # US$1bn
+      min: 2000000000      # US$2bn (usual US mid-cap floor)
       max: 50000000000     # US$50bn
 
 drawdown:

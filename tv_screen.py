@@ -14,7 +14,7 @@ backoff on 429/5xx, and a plain, honest User-Agent. That is far below what a
 single person browsing the screener page generates.
 
 Rules (from criteria.yaml; mirrors the asx-wounded-midcap-screener skill):
-  1. Market cap A$500m to A$50bn (Wall Street: US$1bn to US$50bn)
+  1. Market cap A$500m to A$50bn (Wall Street: US$2bn to US$50bn)
   2. Price >= 50% below 52-week high
   3. Revenue grew YoY in EACH of the last 3 fiscal years
   4. Latest-FY EBITDA > 0
