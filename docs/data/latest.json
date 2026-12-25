@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-24T15:01:37+00:00",
+ "run_at": "2026-12-25T15:03:30+00:00",
  "source": "TradingView screener (scanner.tradingview.com), delayed/end-of-day",
  "criteria": {
   "market_cap_min": 500000000,
@@ -10,7 +10,7 @@
   "ebitda_threshold": 0
  },
  "loosened": false,
- "universe_count": 344,
+ "universe_count": 343,
  "matches": [
   {
    "ticker": "TUA",
@@ -25,7 +25,7 @@
    "low_52w": 1.092,
    "drawdown_pct": 77.77,
    "drawdown_vs_6m_high_pct": 30.32,
-   "market_cap": 943241444,
+   "market_cap": 951467379,
    "revenue_fy": [
     94265468.1001959,
     132461195.93674502,
@@ -199,7 +199,7 @@
    "low_52w": 0.41,
    "drawdown_pct": 76.08,
    "drawdown_vs_6m_high_pct": 68.56,
-   "market_cap": 1345890534,
+   "market_cap": 1390260508,
    "revenue_fy": [
     630133358.649439,
     779770432.4563301,
@@ -373,7 +373,7 @@
    "low_52w": 1.612,
    "drawdown_pct": 72.77,
    "drawdown_vs_6m_high_pct": 55.93,
-   "market_cap": 988482834,
+   "market_cap": 1019285386,
    "revenue_fy": [
     1542380216.86662,
     1718336407.12478,
@@ -547,7 +547,7 @@
    "low_52w": 1.01,
    "drawdown_pct": 68.09,
    "drawdown_vs_6m_high_pct": 40.96,
-   "market_cap": 1454494643,
+   "market_cap": 1422069744,
    "revenue_fy": [
     16806723.000158597,
     54088928.0000321,
@@ -721,7 +721,7 @@
    "low_52w": 2.18,
    "drawdown_pct": 67.97,
    "drawdown_vs_6m_high_pct": 63.82,
-   "market_cap": 807513981,
+   "market_cap": 801001778,
    "revenue_fy": [
     67755184,
     147229949,
@@ -895,7 +895,7 @@
    "low_52w": 4.51,
    "drawdown_pct": 59.97,
    "drawdown_vs_6m_high_pct": 34.24,
-   "market_cap": 1194027390.436056,
+   "market_cap": 1185203279.068394,
    "revenue_fy": [
     220778057.42673066,
     250952808.7781662,
@@ -1069,7 +1069,7 @@
    "low_52w": 2.42,
    "drawdown_pct": 58.93,
    "drawdown_vs_6m_high_pct": 46.28,
-   "market_cap": 1053186030.0000001,
+   "market_cap": 1049150742.9999999,
    "revenue_fy": [
     46816000,
     109161000,
@@ -1243,7 +1243,7 @@
    "low_52w": 4.75,
    "drawdown_pct": 57.77,
    "drawdown_vs_6m_high_pct": 31.08,
-   "market_cap": 739217358,
+   "market_cap": 714576758,
    "revenue_fy": [
     108919000,
     114804000,
@@ -1417,7 +1417,7 @@
    "low_52w": 3.97,
    "drawdown_pct": 56.19,
    "drawdown_vs_6m_high_pct": 32.5,
-   "market_cap": 961499348,
+   "market_cap": 972945758,
    "revenue_fy": [
     778148000,
     916890000,
@@ -1591,7 +1591,7 @@
    "low_52w": 6.15,
    "drawdown_pct": 55.51,
    "drawdown_vs_6m_high_pct": 35.62,
-   "market_cap": 1257943868,
+   "market_cap": 1256184466,
    "revenue_fy": [
     281688000,
     340057000,
@@ -1765,7 +1765,7 @@
    "low_52w": 4.03,
    "drawdown_pct": 54.12,
    "drawdown_vs_6m_high_pct": 11.23,
-   "market_cap": 756388301,
+   "market_cap": 745899132,
    "revenue_fy": [
     395513000,
     497841000,
@@ -1927,6 +1927,131 @@
    ]
   },
   {
+   "ticker": "RGS",
+   "symbol": "ASX:RGS",
+   "name": "Ramsay Generale de Sante SA Shs Chess Depository Interests Repr 1 Sh",
+   "sector": "Health Services",
+   "industry": "Hospital/Nursing Management",
+   "price": 4,
+   "change_pct": 5.263157894736848,
+   "high_52w": 8.6,
+   "high_52w_date": "2026-11-30",
+   "low_52w": 2.85,
+   "drawdown_pct": 53.49,
+   "drawdown_vs_6m_high_pct": 53.49,
+   "market_cap": 514979609.14173186,
+   "revenue_fy": [
+    7307440563.20636,
+    8260586992.55566,
+    8743071471.58089,
+    9262551533.39816
+   ],
+   "revenue_yoy_pct": [
+    13.04,
+    5.84,
+    5.94
+   ],
+   "ebitda_fy": 1102156020,
+   "ebitda_fy_hist": [
+    965673260,
+    999718300,
+    1041029710,
+    1102156020
+   ],
+   "eps_fy_hist": [
+    0.6957,
+    -0.8058,
+    -0.823,
+    -0.7533
+   ],
+   "fy_end": "2026-06-30",
+   "next_earnings": null,
+   "perf": {
+    "W": 15.94202898550724,
+    "1M": 39900,
+    "3M": 39900,
+    "6M": 39900,
+    "Y": 39900
+   },
+   "ladder": [
+    {
+     "t": "1Y",
+     "p": 0.01
+    },
+    {
+     "t": "6M",
+     "p": 0.01
+    },
+    {
+     "t": "3M",
+     "p": 0.01
+    },
+    {
+     "t": "1M",
+     "p": 0.01
+    },
+    {
+     "t": "1W",
+     "p": 3.45
+    },
+    {
+     "t": "Now",
+     "p": 4
+    }
+   ],
+   "fragile": false,
+   "status": "Pass",
+   "fails": [],
+   "tv_url": "https://www.tradingview.com/symbols/ASX-RGS/",
+   "is_new": true,
+   "spark": [
+    3.45,
+    3.45,
+    3.54,
+    4.0
+   ],
+   "has_bars": true,
+   "about": "Ramsay G\u00e9n\u00e9rale de Sant\u00e9 SA engages in the provision of health care services.",
+   "news": [
+    {
+     "title": "Ramsay Generale De Sante Enters Agreement For Buyback Of Up To 1.6 Million Shares",
+     "source": "Reuters",
+     "published": 1797384190,
+     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Q1KJ:0-ramsay-generale-de-sante-enters-agreement-for-buyback-of-up-to-1-6-million-shares/"
+    },
+    {
+     "title": "Ramsay Sant\u00e9 launches a share buyback program",
+     "source": "GlobeNewswire",
+     "published": 1797375840,
+     "url": "https://www.globenewswire.com/news-release/2026/12/15/3422237/0/en/ramsay-sant%C3%A9-launches-a-share-buyback-program.html"
+    },
+    {
+     "title": "Information regarding the total number of voting rights and shares",
+     "source": "GlobeNewswire",
+     "published": 1796828760,
+     "url": "https://www.globenewswire.com/news-release/2026/12/09/3418415/0/en/information-regarding-the-total-number-of-voting-rights-and-shares.html"
+    },
+    {
+     "title": "Ramsay Sante Says Distribution of Ramsay Health Care's Stake In Co Is Now Complete",
+     "source": "Reuters",
+     "published": 1796811846,
+     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47K0P8:0-ramsay-sante-says-distribution-of-ramsay-health-care-s-stake-in-co-is-now-complete/"
+    },
+    {
+     "title": "Ramsay G\u00e9n\u00e9rale de Sant\u00e9 (GDS) Completes 52.29% Stake Distribution and Board Changes",
+     "source": "TradingView",
+     "published": 1796802000,
+     "url": "https://www.tradingview.com/news/tradingview:fb697958d3a88:0-ramsay-g-n-rale-de-sant-gds-completes-52-29-stake-distribution-and-board-changes/"
+    },
+    {
+     "title": "Ramsay Sant\u00e9 enters a new phase of its development, with a broader shareholder base and a renewed governance structure",
+     "source": "GlobeNewswire",
+     "published": 1796802000,
+     "url": "https://www.globenewswire.com/news-release/2026/12/09/3417976/0/en/ramsay-sant%C3%A9-enters-a-new-phase-of-its-development-with-a-broader-shareholder-base-and-a-renewed-governance-structure.html"
+    }
+   ]
+  },
+  {
    "ticker": "SDR",
    "symbol": "ASX:SDR",
    "name": "SiteMinder Limited",
@@ -1939,7 +2064,7 @@
    "low_52w": 2.47,
    "drawdown_pct": 50.4,
    "drawdown_vs_6m_high_pct": 27.17,
-   "market_cap": 868335520,
+   "market_cap": 876793326,
    "revenue_fy": [
     151384000,
     190673000,
@@ -2115,7 +2240,7 @@
    "low_52w": 2.02,
    "drawdown_pct": 71.66,
    "drawdown_vs_6m_high_pct": 57.11,
-   "market_cap": 1314590633,
+   "market_cap": 1302418510,
    "revenue_fy": [
     718581,
     3754256,
@@ -2293,7 +2418,7 @@
    "low_52w": 2.375,
    "drawdown_pct": 68.38,
    "drawdown_vs_6m_high_pct": 47.79,
-   "market_cap": 881038652,
+   "market_cap": 889402935,
    "revenue_fy": [
     6838804,
     6868445,
@@ -2649,7 +2774,7 @@
    "low_52w": 0.31,
    "drawdown_pct": 57.75,
    "drawdown_vs_6m_high_pct": 42.75,
-   "market_cap": 561639697,
+   "market_cap": 576267309,
    "revenue_fy": [
     16148,
     44055,
@@ -2815,135 +2940,6 @@
    ]
   },
   {
-   "ticker": "RGS",
-   "symbol": "ASX:RGS",
-   "name": "Ramsay Generale de Sante SA Shs Chess Depository Interests Repr 1 Sh",
-   "sector": "Health Services",
-   "industry": "Hospital/Nursing Management",
-   "price": 4,
-   "change_pct": 5.263157894736848,
-   "high_52w": 8.6,
-   "high_52w_date": "2026-11-30",
-   "low_52w": 2.85,
-   "drawdown_pct": 53.49,
-   "drawdown_vs_6m_high_pct": 53.49,
-   "market_cap": 445542132.276161,
-   "revenue_fy": [
-    7307440563.20636,
-    8260586992.55566,
-    8743071471.58089,
-    9262551533.39816
-   ],
-   "revenue_yoy_pct": [
-    13.04,
-    5.84,
-    5.94
-   ],
-   "ebitda_fy": 1102156020,
-   "ebitda_fy_hist": [
-    965673260,
-    999718300,
-    1041029710,
-    1102156020
-   ],
-   "eps_fy_hist": [
-    0.6957,
-    -0.8058,
-    -0.823,
-    -0.7533
-   ],
-   "fy_end": "2026-06-30",
-   "next_earnings": null,
-   "perf": {
-    "W": 15.94202898550724,
-    "1M": 39900,
-    "3M": 39900,
-    "6M": 39900,
-    "Y": 39900
-   },
-   "ladder": [
-    {
-     "t": "1Y",
-     "p": 0.01
-    },
-    {
-     "t": "6M",
-     "p": 0.01
-    },
-    {
-     "t": "3M",
-     "p": 0.01
-    },
-    {
-     "t": "1M",
-     "p": 0.01
-    },
-    {
-     "t": "1W",
-     "p": 3.45
-    },
-    {
-     "t": "Now",
-     "p": 4
-    }
-   ],
-   "fragile": false,
-   "status": "Borderline",
-   "fails": [
-    {
-     "rule": "mcap",
-     "detail": "A$446m, below A$500m floor"
-    }
-   ],
-   "tv_url": "https://www.tradingview.com/symbols/ASX-RGS/",
-   "spark": [
-    3.45,
-    3.45,
-    3.54,
-    4.0
-   ],
-   "has_bars": true,
-   "about": "Ramsay G\u00e9n\u00e9rale de Sant\u00e9 SA engages in the provision of health care services.",
-   "news": [
-    {
-     "title": "Ramsay Generale De Sante Enters Agreement For Buyback Of Up To 1.6 Million Shares",
-     "source": "Reuters",
-     "published": 1797384190,
-     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Q1KJ:0-ramsay-generale-de-sante-enters-agreement-for-buyback-of-up-to-1-6-million-shares/"
-    },
-    {
-     "title": "Ramsay Sant\u00e9 launches a share buyback program",
-     "source": "GlobeNewswire",
-     "published": 1797375840,
-     "url": "https://www.globenewswire.com/news-release/2026/12/15/3422237/0/en/ramsay-sant%C3%A9-launches-a-share-buyback-program.html"
-    },
-    {
-     "title": "Information regarding the total number of voting rights and shares",
-     "source": "GlobeNewswire",
-     "published": 1796828760,
-     "url": "https://www.globenewswire.com/news-release/2026/12/09/3418415/0/en/information-regarding-the-total-number-of-voting-rights-and-shares.html"
-    },
-    {
-     "title": "Ramsay Sante Says Distribution of Ramsay Health Care's Stake In Co Is Now Complete",
-     "source": "Reuters",
-     "published": 1796811846,
-     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47K0P8:0-ramsay-sante-says-distribution-of-ramsay-health-care-s-stake-in-co-is-now-complete/"
-    },
-    {
-     "title": "Ramsay G\u00e9n\u00e9rale de Sant\u00e9 (GDS) Completes 52.29% Stake Distribution and Board Changes",
-     "source": "TradingView",
-     "published": 1796802000,
-     "url": "https://www.tradingview.com/news/tradingview:fb697958d3a88:0-ramsay-g-n-rale-de-sant-gds-completes-52-29-stake-distribution-and-board-changes/"
-    },
-    {
-     "title": "Ramsay Sant\u00e9 enters a new phase of its development, with a broader shareholder base and a renewed governance structure",
-     "source": "GlobeNewswire",
-     "published": 1796802000,
-     "url": "https://www.globenewswire.com/news-release/2026/12/09/3417976/0/en/ramsay-sant%C3%A9-enters-a-new-phase-of-its-development-with-a-broader-shareholder-base-and-a-renewed-governance-structure.html"
-    }
-   ]
-  },
-  {
    "ticker": "CYL",
    "symbol": "ASX:CYL",
    "name": "Catalyst Metals Limited",
@@ -2956,7 +2952,7 @@
    "low_52w": 3.4,
    "drawdown_pct": 49.18,
    "drawdown_vs_6m_high_pct": 29.86,
-   "market_cap": 1261836198,
+   "market_cap": 1314632770,
    "revenue_fy": [
     63944000,
     241951000,
@@ -3134,7 +3130,7 @@
    "low_52w": 2.75,
    "drawdown_pct": 48.89,
    "drawdown_vs_6m_high_pct": 46.3,
-   "market_cap": 1068610615,
+   "market_cap": 1049596209,
    "revenue_fy": [
     139400000,
     249400000,
@@ -3312,7 +3308,7 @@
    "low_52w": 1.26,
    "drawdown_pct": 47.92,
    "drawdown_vs_6m_high_pct": 30.56,
-   "market_cap": 1337413829.5633445,
+   "market_cap": 1351467819.8367093,
    "revenue_fy": [
     524249554.22587883,
     596264640.0858763,
@@ -3490,7 +3486,7 @@
    "low_52w": 13.45,
    "drawdown_pct": 46.41,
    "drawdown_vs_6m_high_pct": 38.22,
-   "market_cap": 4418577064,
+   "market_cap": 4435549950,
    "revenue_fy": [
     8541502000,
     9851681000,
@@ -3668,7 +3664,7 @@
    "low_52w": 8.45,
    "drawdown_pct": 45.93,
    "drawdown_vs_6m_high_pct": 42.57,
-   "market_cap": 7300749447.157064,
+   "market_cap": 7376704380.925941,
    "revenue_fy": [
     1869542597.52742,
     2027086313.9482799,
@@ -3846,7 +3842,7 @@
    "low_52w": 0.078,
    "drawdown_pct": 44.04,
    "drawdown_vs_6m_high_pct": 44.04,
-   "market_cap": 1560789466,
+   "market_cap": 1586802598,
    "revenue_fy": [
     5039906,
     26480740,
@@ -4024,7 +4020,7 @@
    "low_52w": 1.79,
    "drawdown_pct": 43.51,
    "drawdown_vs_6m_high_pct": 35.29,
-   "market_cap": 861478343,
+   "market_cap": 869801798,
    "revenue_fy": [
     84177000,
     104451000,
@@ -4202,7 +4198,7 @@
    "low_52w": 5.125,
    "drawdown_pct": 42.05,
    "drawdown_vs_6m_high_pct": 32.79,
-   "market_cap": 2746095128,
+   "market_cap": 2751078843,
    "revenue_fy": [
     671582000,
     874022000,
@@ -4380,7 +4376,7 @@
    "low_52w": 3.41,
    "drawdown_pct": 41.69,
    "drawdown_vs_6m_high_pct": 24.78,
-   "market_cap": 1116605605,
+   "market_cap": 1140590014,
    "revenue_fy": [
     27337000,
     133091000.00000001,
@@ -4722,12 +4718,192 @@
      "url": "https://smallcaps.com.au/article/weekly-wrap-2026-11-13-5a448530-7f72-4575-8407-9efae2f1f140"
     }
    ]
+  },
+  {
+   "ticker": "NGI",
+   "symbol": "ASX:NGI",
+   "name": "Navigator Global Investments Ltd",
+   "sector": "Finance",
+   "industry": "Investment Managers",
+   "price": 1.965,
+   "change_pct": 0.2551020408163324,
+   "high_52w": 3.30445188,
+   "high_52w_date": "2026-01-19",
+   "low_52w": 1.73,
+   "drawdown_pct": 40.53,
+   "drawdown_vs_6m_high_pct": 27.22,
+   "market_cap": 1199039374,
+   "revenue_fy": [
+    374562670.069368,
+    533282452.63580596,
+    688456864.008452,
+    714528643.32407
+   ],
+   "revenue_yoy_pct": [
+    42.37,
+    29.1,
+    3.79
+   ],
+   "ebitda_fy": 94524550,
+   "ebitda_fy_hist": [
+    134776850,
+    155292770,
+    229014670,
+    94524550
+   ],
+   "eps_fy_hist": [
+    0.2089,
+    0.2527,
+    0.3339,
+    0.0537
+   ],
+   "fy_end": "2026-06-30",
+   "next_earnings": "2027-02-25",
+   "perf": {
+    "W": 4.800000000000003,
+    "1M": 9.166666666666668,
+    "3M": -16.382978723404253,
+    "6M": -22.63779527559055,
+    "Y": -34.015323193349964
+   },
+   "ladder": [
+    {
+     "t": "1Y",
+     "p": 2.978
+    },
+    {
+     "t": "6M",
+     "p": 2.54
+    },
+    {
+     "t": "3M",
+     "p": 2.35
+    },
+    {
+     "t": "1M",
+     "p": 1.8
+    },
+    {
+     "t": "1W",
+     "p": 1.875
+    },
+    {
+     "t": "Now",
+     "p": 1.965
+    }
+   ],
+   "fragile": false,
+   "status": "Borderline",
+   "fails": [
+    {
+     "rule": "drawdown",
+     "detail": "40.5% below high, needs 50% (9.5 pts short)"
+    }
+   ],
+   "tv_url": "https://www.tradingview.com/symbols/ASX-NGI/",
+   "spark": [
+    2.8889,
+    2.7999,
+    2.9285,
+    3.2154,
+    3.1956,
+    3.1956,
+    2.9582,
+    2.9186,
+    2.7702,
+    2.414,
+    2.2755,
+    2.0875,
+    1.9787,
+    2.048,
+    2.0282,
+    2.0776,
+    2.4041,
+    2.3745,
+    2.4536,
+    2.66,
+    2.53,
+    2.49,
+    2.53,
+    2.41,
+    2.41,
+    2.47,
+    2.52,
+    2.5,
+    2.41,
+    2.38,
+    2.43,
+    2.39,
+    2.58,
+    2.57,
+    2.4,
+    2.43,
+    2.38,
+    2.22,
+    2.4,
+    2.27,
+    2.26,
+    2.25,
+    2.09,
+    2.04,
+    2.14,
+    2.03,
+    1.96,
+    1.815,
+    1.8,
+    1.91,
+    1.89,
+    1.93,
+    1.965
+   ],
+   "has_bars": true,
+   "about": "Navigator Global Investments Ltd. operates as a fund management company.",
+   "news": [
+    {
+     "title": "Navigator's Bull Sanguine on Performance Fee Outlook \u2014 Market Talk",
+     "source": "Dow Jones Newswires",
+     "published": 1796081820,
+     "url": "https://www.tradingview.com/news/DJN_DN20261130008978:0-navigator-s-bull-sanguine-on-performance-fee-outlook-market-talk/"
+    },
+    {
+     "title": "Navigator Global Investments Target Price Cut 5.2% to A$3.07/Share by Macquarie>NGI.AU",
+     "source": "Dow Jones Newswires",
+     "published": 1796074920,
+     "url": "https://www.tradingview.com/news/DJN_DN20261130008260_20261130008260:0-navigator-global-investments-target-price-cut-5-2-to-a-3-07-share-by-macquarie-ngi-au/"
+    },
+    {
+     "title": "NGI: AUM rose 21%; FY27 growth centers on Stable integration and diversified earnings",
+     "source": "Quartr",
+     "published": 1795735698,
+     "url": "https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4271843:0-ngi-aum-rose-21-fy27-growth-centers-on-stable-integration-and-diversified-earnings/"
+    },
+    {
+     "title": "NGI: FY 2027 growth hinges on NGI Stable integration and broader portfolio diversification",
+     "source": "Quartr",
+     "published": 1795661366,
+     "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4880051:0-ngi-fy-2027-growth-hinges-on-ngi-stable-integration-and-broader-portfolio-diversification/"
+    },
+    {
+     "title": "Navigator Global's Bull Mulls Mixed September Quarter \u2014 Market Talk",
+     "source": "Dow Jones Newswires",
+     "published": 1792455060,
+     "url": "https://www.tradingview.com/news/DJN_DN20261019008551:0-navigator-global-s-bull-mulls-mixed-september-quarter-market-talk/"
+    },
+    {
+     "title": "Navigator Global Investments Price Target Cut 5.6% to A$3.40/Share by UBS",
+     "source": "Dow Jones Newswires",
+     "published": 1792105080,
+     "url": "https://www.tradingview.com/news/DJN_DN20261015010021_20261015010021:0-navigator-global-investments-price-target-cut-5-6-to-a-3-40-share-by-ubs/"
+    }
+   ]
   }
  ],
- "borderline_count": 18,
+ "borderline_count": 17,
  "changes": {
-  "since": "2026-12-24T10:56:18+00:00",
-  "added": [],
+  "since": "2026-12-24T15:01:37+00:00",
+  "added": [
+   "RGS"
+  ],
   "removed": []
  }
 }
